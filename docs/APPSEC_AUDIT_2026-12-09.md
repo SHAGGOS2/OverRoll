@@ -12,7 +12,7 @@ Se revisaron fuentes web y Python/QML, herramientas de actualización, dependenc
 
 Los estados de los 14 puntos describen el resultado después de corregir el código. `[NO APLICA]` significa que esa función no existe en esta arquitectura, no que se haya certificado un backend inexistente. `[SEGURO]` se limita al control concreto comprobado y al alcance disponible.
 
-**Límite de infraestructura:** el panel de Cloudflare redirigió a inicio de sesión. No se pudo inspeccionar la configuración de la zona, reglas WAF, límites de tasa, TLS de la cuenta, permisos ni secretos del proceso de despliegue. No se afirma que esos controles estén activados. Las cabeceras de `web/public/_headers` se aplican a respuestas estáticas de Pages; no protegerían automáticamente futuras Pages Functions.
+**Infraestructura revisada:** después del acceso autorizado a Cloudflare se inspeccionó la zona real. El CNAME raíz está proxied hacia `overroll.pages.dev` y no tiene un Worker conectado. Se verificaron el certificado, WAF gratuito, mitigación DDoS y reglas; se aplicaron Full (strict), TLS mínimo 1.2, una regla de tasa y un bloqueo de sondeos a archivos sensibles. La configuración observada y sus comprobaciones HTTP se registran en `docs/cloudflare-security.json`. No se inspeccionaron valores privados de secretos de despliegue ni se certificaron todos los permisos IAM de la cuenta. Las cabeceras de `web/public/_headers` se aplican a respuestas estáticas de Pages; no protegerían automáticamente futuras Pages Functions.
 
 ## Inventario de superficies
 
@@ -294,9 +294,9 @@ El campo `games` de esas filas se normaliza de nuevo mediante `_normalize_profil
 
 **Ubicación exacta:** `source/owrp/local_helper.py:18–19,45,79–86`; `web/src/rouletteModel.ts:15–20`; `web/public/_headers:2`.
 
-**Riesgo en OverRoll:** No hay login, OTP, PIN de acceso o recuperación de cuentas en la web. Los códigos de temas del escritorio son cosméticos; no autorizan acceso. El helper usa 32 bytes aleatorios por instancia y no está expuesto en Internet. No corresponde añadir un bloqueo de cuentas inexistentes. Los límites de tráfico de Cloudflare son una revisión de infraestructura distinta y siguen pendientes de acceso a la cuenta.
+**Riesgo en OverRoll:** No hay login, OTP, PIN de acceso o recuperación de cuentas en la web. Los códigos de temas del escritorio son cosméticos; no autorizan acceso. El helper usa 32 bytes aleatorios por instancia y no está expuesto en Internet. No corresponde añadir un bloqueo de cuentas inexistentes. Los límites de tráfico son una capa distinta: se activó en Cloudflare una regla de 30 solicitudes a `/` por IP cada 10 segundos, con bloqueo de 10 segundos y exclusión de bots verificados. No sustituye un límite de intentos de login si se añade autenticación en el futuro.
 
-**Solución exacta:** Se mantiene `secrets.token_urlsafe(32)` con `hmac.compare_digest` y rechazo de Host/Origin inesperados. No se sustituyen por códigos cortos o valores predecibles. La propuesta de rate limiting para tráfico público figura al final y no está aplicada todavía.
+**Solución exacta:** Se mantiene `secrets.token_urlsafe(32)` con `hmac.compare_digest` y rechazo de Host/Origin inesperados. No se sustituyen por códigos cortos o valores predecibles. La regla de tráfico público figura al final y está aplicada; no incluye imágenes, audio ni catálogos y no se ha sometido a una prueba de carga del umbral.
 
 ## 10. Prompt Injection
 
@@ -413,9 +413,9 @@ export function canvasToPng(canvas: HTMLCanvasElement): Promise<Blob> {
 
 **Estado:** [PARCIAL / RIESGO MEDIO]
 
-**Ubicación exacta:** `web/public/_headers:1–9`; `web/vite.config.ts:1–8`; `web/package.json:25` y lockfile; `web/src/main.tsx:12–45`; `web/src/RosterModule.tsx:513–573`; `source/owrp/local_helper.py:55–103,130–154,206–226`; `.gitignore:1–10`.
+**Ubicación exacta:** `web/public/_headers:1–9`; `web/vite.config.ts:1–8`; `web/package.json:25` y lockfile; `web/src/main.tsx:12–45`; `web/src/RosterModule.tsx:513–573`; `source/owrp/local_helper.py:55–103,130–154,206–222`; `.gitignore:1–10`; `docs/cloudflare-security.json:1–50` (configuración observada en el panel).
 
-**Riesgo en OverRoll:** La dependencia Vite 8.2.0 tenía avisos de severidad alta asociados al servidor de desarrollo, entre ellos GHSA-587h-7wmj-h5pm. El sitio se publica como archivos estáticos, por lo que no se demostró ese vector contra el servidor de producción. El helper devolvía `str(exc)`, que podía revelar rutas locales o detalles del proveedor. Faltaban algunas restricciones explícitas de CSP y aislamiento entre orígenes. El estado real del WAF, rate limiting, permisos y configuración de TLS del panel no puede deducirse desde el repositorio. No hay cookies de sesión de aplicación que marcar HttpOnly; cookies que agregue Cloudflare dependen de sus funciones y configuración.
+**Riesgo en OverRoll:** La dependencia Vite 8.2.0 tenía avisos de severidad alta asociados al servidor de desarrollo, entre ellos GHSA-587h-7wmj-h5pm. El sitio se publica como archivos estáticos, por lo que no se demostró ese vector contra el servidor de producción. El helper devolvía `str(exc)`, que podía revelar rutas locales o detalles del proveedor. Faltaban algunas restricciones explícitas de CSP y aislamiento entre orígenes. La zona aceptaba TLS 1.0 y usaba modo Full, que cifra sin validar el certificado del origen. Esto amplía las opciones de protocolo y reduce la verificación de identidad del origen; no se demostró una intercepción activa. No había reglas personalizadas ni rate limiting. El WAF gratuito ya estaba activo automáticamente. Los permisos IAM y secretos privados del despliegue no se deducen del repositorio ni quedaron certificados por esta revisión. No hay cookies de sesión de aplicación que marcar HttpOnly; cookies que agregue Cloudflare dependen de sus funciones y configuración.
 
 **Solución exacta:** Vite actualizado a 8.4.2 con lockfile; auditoría npm sin avisos conocidos. Se elimina el fallback remoto obsoleto de Doctrine: el navegador carga catálogos locales y la CSP permite conexiones solo al mismo origen. Se añaden restricciones de base, formularios, marcos, workers, COOP y CORP, conservando la ruta concreta del beacon de Cloudflare que ya usaba el sitio. El helper exige Host/Origin y token, devuelve errores genéricos, no identifica la versión de Python y restringe redirecciones al proveedor HTTPS y rutas de jugadores. No se habilita CORS `*` con credenciales. El CORS `null` del helper se conserva por el origen opaco de QML y siempre requiere token para datos.
 
@@ -452,7 +452,35 @@ Dependencia corregida en `web/package.json:25`:
 "vite": "^8.4.2"
 ```
 
-El lockfile forma parte de la corrección; instalar mediante `npm ci`, no editando solo esa línea. La configuración de Cloudflare permanece pendiente hasta iniciar sesión en la cuenta del dominio.
+El lockfile forma parte de la corrección; instalar mediante `npm ci`, no editando solo esa línea.
+
+En Cloudflare se aplicaron estos ajustes del dominio (estado observado, no credenciales):
+
+```json
+{
+  "ssl": "strict",
+  "min_tls_version": "1.2",
+  "always_use_https": "on",
+  "tls_1_3": "on"
+}
+```
+
+`always_use_https` y `tls_1_3` ya estaban activos; se conservaron. Se añadieron estas reglas mediante el editor de expresiones, ambas con estado **Active**:
+
+```text
+Regla: OverRoll: navegación repetitiva
+Expresión: (http.request.uri.path eq "/" and not cf.client.bot)
+Contador: IP
+Umbral: 30 solicitudes / 10 segundos
+Acción: Block
+Duración: 10 segundos
+
+Regla: OverRoll: archivos sensibles
+Expresión: (starts_with(lower(http.request.uri.path), "/.git") or starts_with(lower(http.request.uri.path), "/.env") or starts_with(lower(http.request.uri.path), "/.svn") or starts_with(lower(http.request.uri.path), "/.hg"))
+Acción: Block
+```
+
+Las ubicaciones operativas son SSL/TLS → Overview y Edge Certificates; Security → Security rules y Settings → Web application exploits. Los valores completos, expresiones y comprobaciones se conservan en `docs/cloudflare-security.json`. El estado parcial de este punto corresponde a la cobertura pendiente de IAM/secretos privados del proveedor y al despliegue Workers separado que falla; no significa que esas dos reglas o TLS sigan pendientes. No se ha confirmado una vulnerabilidad de esos permisos ni una exposición de secretos.
 
 ## Correcciones priorizadas
 
@@ -460,25 +488,37 @@ No se confirmó un hallazgo crítico. La prioridad refleja el riesgo comprobado,
 
 | Prioridad | Severidad / alcance | Corrección y estado |
 | --- | --- | --- |
-| 1 | Alta, entorno de desarrollo | **Aplicada:** Vite 8.2.0 → 8.4.2 y lockfile. Evitar exponer el dev server como servidor de producción. |
-| 2 | Media, escritorio / archivo abierto por el usuario | **Aplicada:** JSON de perfiles con tipos anidados inválidos, tamaño excesivo, duplicación de IDs y nombres sin límites. Lectura y normalización centralizadas, listas acotadas. |
-| 3 | Media, escritorio | **Aplicada:** evitar interpretación rich text de nombres y detalles internos en respuestas de error. `Text.PlainText`, nombres normalizados, errores genéricos. |
-| 4 | Media, verificación de infraestructura | **Pendiente:** comprobar WAF, rate limiting, TLS, reglas y permisos de Cloudflare. Falta sesión de la cuenta; no se ha comprobado una mala configuración. |
-| 5 | Baja / defensa adicional, web | **Aplicada:** JSON de catálogos acotado por bytes reales, MIME/UTF-8/esquema, IDs y rutas locales; timeout y cancelación; límites de almacenamiento y perfiles. |
-| 6 | Baja / defensa adicional, navegador y helper | **Aplicada:** CSP más estricta, COOP/CORP, Host/Origin, redirecciones controladas, token constante, escrituras atómicas con temporal único. |
-| 7 | Preventiva, repositorio | **Aplicada:** exclusión de entornos, claves y resultados de compilación; escaneo de secretos y revisión de artefactos. |
+| 1 | Alta, desarrollo | **Aplicada:** Vite 8.2.0 → 8.4.2 y lockfile. El dev server no debe utilizarse como servidor público de producción. |
+| 2 | Media, transporte público | **Aplicada:** modo Full → Full (strict), validación del certificado del origen; TLS mínimo 1.0 → 1.2. HTTPS y TLS 1.3 verificados activos. |
+| 3 | Media, escritorio / archivo abierto por el usuario | **Aplicada:** perfiles JSON con tipos anidados inválidos o colecciones sin límites. Lectura y normalización centralizadas, IDs únicos y límites de tamaño. |
+| 4 | Media, escritorio | **Aplicada:** nombres como `Text.PlainText` y errores genéricos sin rutas locales o detalles del proveedor. |
+| 5 | Baja / defensa adicional, web | **Aplicada:** JSON acotado por bytes reales, MIME/UTF-8/esquema, IDs y rutas locales; timeouts, cancelación y límites de almacenamiento. |
+| 6 | Baja / defensa adicional, perímetro | **Aplicada:** rate limiting solo para `/`; bloqueo de sondeos a `.env`, `.git`, `.svn` y `.hg`. WAF gratuito y DDoS verificados activos. |
+| 7 | Baja / defensa adicional, navegador y helper | **Aplicada:** CSP más estricta, COOP/CORP, Host/Origin, redirecciones controladas, token constante y temporales únicos con reemplazo atómico. |
+| 8 | Preventiva, repositorio | **Aplicada:** exclusión de entornos y claves, escaneo de secretos y revisión de artefactos. |
 
-## Cloudflare: configuración concreta que falta verificar
+Pendiente operativo: el check independiente `Workers Builds: overroll` falla, aunque no hay Worker conectado al dominio y Pages publica correctamente. No se deshabilitó ni eliminó ese recurso sin investigar su uso histórico. La revisión de IAM de la cuenta y de valores privados de secretos de despliegue queda fuera de lo certificado; no se solicita compartirlos por chat.
 
-Esta sección es una propuesta revisable, **no un cambio ya realizado en la cuenta**. El acceso disponible muestra la página de inicio de sesión. No hacen falta contraseñas ni tokens en el chat.
+## Cloudflare: configuración aplicada y comprobada
 
-1. Confirmar la zona y el proyecto Pages que publica `web-version`, sin sustituir el hosting actual; revisar permisos del proyecto y acceso al repositorio.
-2. Confirmar TLS correcto y redirección HTTP → HTTPS; comprobar que ninguna regla de transformación sobrescriba la CSP o duplique cabeceras de forma contradictoria.
-3. Revisar los Managed Rules disponibles para el plan, activar el conjunto gratuito si la zona lo admite y confirmar sus eventos antes de añadir bloqueos generales.
-4. Probar una regla de tasa dirigida a navegación HTML, no a cada retrato/audio/JSON. El sitio precarga muchos recursos legítimos. Propuesta inicial para el plan Free: expresión `(http.request.uri.path eq "/" and not cf.client.bot)`, contar por IP, 30 solicitudes / 10 segundos, bloqueo de 10 segundos. Ajustar con tráfico real antes de ampliar rutas; usuarios tras una IP compartida pueden generar falsos positivos. La regla no cubriría por sí sola todas las rutas SPA. No es una defensa de OTP ni un límite de API porque esas funciones no existen.
-5. Confirmar que no se publique `vite --host`, un servicio Python ni un túnel del helper como origen web. Comprobar que no haya una segunda ruta de despliegue con configuración diferente.
+| Control | Antes / observado | Estado final |
+| --- | --- | --- |
+| DNS del dominio | CNAME proxied a `overroll.pages.dev`; sin Worker conectado | Conservado, verificado |
+| Certificado de borde | Universal activo, gestionado por Cloudflare | Conservado |
+| Cifrado al origen | Full, automático | **Full (strict)** |
+| TLS mínimo | 1.0 | **1.2**, comprobado tras recargar el panel |
+| Redirección HTTPS | Activa | Conservada |
+| TLS 1.3 | Activo | Conservado |
+| WAF | Cloudflare Managed Free Ruleset, 48 reglas, siempre activo | Verificado; no se adquirió un plan de pago |
+| DDoS | Protecciones de red y SSL/TLS activas; HTTP siempre habilitado | Verificado, sin overrides |
+| Tasa de navegación | Sin reglas | **30 solicitudes / 10 segundos / IP** a `/`, bloqueo de 10 segundos, bots verificados excluidos |
+| Sondeos de archivos | Sin reglas personalizadas; fallback HTML | **Block** para prefijos `.env`, `.git`, `.svn`, `.hg` en la raíz |
 
-No se propone bloquear países, JavaScript, agentes de usuario o métodos de forma indiscriminada. Tampoco se activa HSTS preload para subdominios ajenos a esta revisión.
+Las dos reglas se guardaron y se observaron **Active** en el panel. Solicitudes de lectura posteriores obtuvieron 403 para `/.env`, `/.git/config`, `/.svn/entries` y `/.hg/hgrc`; `/`, el catálogo y el retrato de Hudson conservaron HTTP 200. El navegador volvió a cargar la web y generó un equipo, incluido Hudson con ventajas en español, sin errores de aplicación o CSP observados.
+
+El límite solo evalúa la página raíz y no pretende cubrir todas las rutas posibles del fallback SPA ni todo ataque distribuido. Se eligió ese alcance para no limitar las precargas de imágenes, audio y JSON. Conviene revisar eventos y ajustar el umbral si aparecen falsos positivos por IPs compartidas. No se ejecutó una prueba de carga ni se provocó intencionadamente el umbral de bloqueo.
+
+Las expresiones del bloqueo no sustituyen excluir secretos del artefacto ni controles de autorización si se añade un backend. No se modificaron DNS de correo, países permitidos, permisos de aplicaciones, credenciales o suscripciones de pago.
 
 ## Verificación realizada
 
@@ -490,8 +530,8 @@ No se propone bloquear países, JavaScript, agentes de usuario o métodos de for
 - Consulta OSV para la dependencia directa `PySide6==6.11.1`: sin advisories devueltos. No se instaló ni ejecutó la interfaz Qt completa en este entorno; sus pruebas de integración previas que requieren PySide6 no se afirman aprobadas. El test nuevo usa stdlib.
 - Escaneo de secretos por patrones sobre fuentes, historial disponible (85 commits / 464 blobs de texto) y bundle compilado: sin coincidencias. No evalúa secretos de la cuenta de despliegue ni elimina la necesidad de protección de secretos en GitHub.
 - 22 SVG públicos revisados: sin scripts, foreignObject, manejadores inline o referencias activas externas de los patrones buscados. Build sin `.map`, `.env`, claves privadas, PHP o fuentes Python publicados.
-- Solicitudes de lectura a `/admin`, `/dashboard`, `/api/users/1`, `/.env`, `/.git/config` y un `.map` inexistente: devolvieron shell HTML de la SPA, no secretos ni endpoints. El fallback 200 no debe confundirse con un panel administrativo.
-- Prueba visual en navegador: Hudson aparece en ruleta y se genera como Daño/Especialista; ventajas cambian entre inglés y español sin quedar fijadas al idioma del catálogo base. Comprobación posterior al despliegue `5565b0df9b1cae1d49cc26f51e67d396b02d39f6`: CSP, HSTS, nosniff, COOP y CORP entregados por el dominio; JS `index-D3Oukm9-.js` y CSS `index-CUpzgE7X.css` corresponden al build revisado. Los 31 archivos públicos modificados y los dos bundles se compararon byte a byte con el build local. En navegador, Hudson, Nightcrawler y Hush aparecen con sus roles; se generan equipos y se muestran ventajas en español, sin errores de aplicación o CSP observados. El estado del panel sigue pendiente de inicio de sesión.
+- Lectura inicial de `/admin`, `/dashboard`, `/api/users/1`, `/.env`, `/.git/config` y un `.map` inexistente: shell HTML de la SPA, sin secretos ni endpoints. Después de la regla de Cloudflare, las rutas sensibles `.env` y `.git` devuelven 403. El fallback 200 de otras rutas no demuestra un panel administrativo.
+- Prueba visual en navegador: Hudson aparece en ruleta y se genera como Daño/Especialista; ventajas cambian entre inglés y español sin quedar fijadas al idioma del catálogo base. Comprobación posterior al despliegue `5565b0df9b1cae1d49cc26f51e67d396b02d39f6`: CSP, HSTS, nosniff, COOP y CORP entregados por el dominio; JS `index-D3Oukm9-.js` y CSS `index-CUpzgE7X.css` corresponden al build revisado. Los 31 archivos públicos modificados y los dos bundles se compararon byte a byte con el build local. En navegador, Hudson, Nightcrawler y Hush aparecen con sus roles; se generan equipos y se muestran ventajas en español, sin errores de aplicación o CSP observados. Después del acceso autorizado se verificaron y reforzaron los controles del dominio descritos arriba; los permisos IAM y secretos privados del proveedor no se certifican.
 - Cloudflare Pages: despliegue correcto del commit auditado. El check separado `Workers Builds: overroll` terminó en fallo, también presente en despliegues anteriores; no se afirma que todos los checks estén verdes ni se atribuye ese fallo a una vulnerabilidad. Revisar en la cuenta la necesidad de ese segundo despliegue y su configuración.
 
 ## Actualización de contenido incluida

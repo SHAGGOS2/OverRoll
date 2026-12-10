@@ -1,0 +1,100 @@
+{
+  "domain": "over-roll.com",
+  "verified_at_utc": "2026-12-10T01:14:54+00:00",
+  "purpose": "Observed Cloudflare configuration; this file does not provision resources.",
+  "dns": {
+    "record_type": "CNAME",
+    "target": "overroll.pages.dev",
+    "proxied": true,
+    "worker_routes_observed": 0
+  },
+  "tls": {
+    "previous_mode": "full (automatic)",
+    "mode": "strict",
+    "previous_min_tls_version": "1.0",
+    "min_tls_version": "1.2",
+    "always_use_https": true,
+    "tls_1_3": true,
+    "universal_certificate_status": "Active"
+  },
+  "managed_protection": {
+    "waf": "Cloudflare Managed Free Ruleset",
+    "waf_always_active": true,
+    "waf_rules_observed": 48,
+    "network_ddos": "Active",
+    "tls_ddos": "Active",
+    "http_ddos": "Always enabled"
+  },
+  "rate_limit": {
+    "name": "OverRoll: navegación repetitiva",
+    "expression": "(http.request.uri.path eq \"/\" and not cf.client.bot)",
+    "count_by": "IP",
+    "period_seconds": 10,
+    "requests_per_period": 30,
+    "action": "block",
+    "mitigation_timeout_seconds": 10,
+    "enabled": true
+  },
+  "custom_rule": {
+    "name": "OverRoll: archivos sensibles",
+    "expression": "(starts_with(lower(http.request.uri.path), \"/.git\") or starts_with(lower(http.request.uri.path), \"/.env\") or starts_with(lower(http.request.uri.path), \"/.svn\") or starts_with(lower(http.request.uri.path), \"/.hg\"))",
+    "action": "block",
+    "enabled": true
+  },
+  "live_checks": [
+    {
+      "path": "/",
+      "code": 200,
+      "exit": 0,
+      "bytes": 1770,
+      "json": false
+    },
+    {
+      "path": "/.env",
+      "code": 403,
+      "exit": 0,
+      "bytes": 5674,
+      "json": false
+    },
+    {
+      "path": "/.git/config",
+      "code": 403,
+      "exit": 0,
+      "bytes": 5674,
+      "json": false
+    },
+    {
+      "path": "/.svn/entries",
+      "code": 403,
+      "exit": 0,
+      "bytes": 5674,
+      "json": false
+    },
+    {
+      "path": "/.hg/hgrc",
+      "code": 403,
+      "exit": 0,
+      "bytes": 5674,
+      "json": false
+    },
+    {
+      "path": "/data/heroes.json",
+      "code": 200,
+      "exit": 0,
+      "bytes": 188805,
+      "json": true
+    },
+    {
+      "path": "/assets/heroes/hudson.png",
+      "code": 200,
+      "exit": 0,
+      "bytes": 169799,
+      "json": false
+    }
+  ],
+  "limits": [
+    "No stress test of the rate threshold was performed.",
+    "Account-wide IAM, provider-managed session cookies and private deployment secret values were not inspected.",
+    "The separate Workers Builds: overroll check fails; Pages deployment succeeds."
+  ]
+}
