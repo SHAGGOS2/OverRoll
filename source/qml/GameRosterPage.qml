@@ -99,7 +99,7 @@ Item {
                 anchors.margins: 10
                 spacing: 8
 
-                Text {
+                Text { textFormat: Text.PlainText;
                     text: window.ui.prepare.toUpperCase()
                     color: root.accent
                     font.family: "Rajdhani"
@@ -174,7 +174,7 @@ Item {
                                         enabled: moduleManager.activeSlots.length > 1
                                         onClicked: moduleManager.adjustPlayerCount(-1)
                                     }
-                                    Text {
+                                    Text { textFormat: Text.PlainText;
                                         Layout.fillWidth: true
                                         text: moduleManager.activeSlots.length + " " + window.ui.players
                                         color: window.text
@@ -274,14 +274,14 @@ Item {
             visible: !root.rouletteMode
             spacing: 6
 
-            Text {
+            Text { textFormat: Text.PlainText;
                 text: String(moduleManager.activeMetadata.name).toUpperCase()
                 color: root.accent
                 font.family: "Rajdhani"
                 font.pixelSize: 27
                 font.bold: true
             }
-            Text {
+            Text { textFormat: Text.PlainText;
                 text: moduleManager.activeSlots.length + " " + window.ui.players.toUpperCase()
                       + " · " + root.localText("CATÁLOGO LOCAL", "LOCAL CATALOG", "CATÁLOGO LOCAL", "CATALOGUE LOCAL", "LOKALER KATALOG", "ローカルカタログ", "로컬 카탈로그")
                 color: window.muted
@@ -336,7 +336,7 @@ Item {
                         anchors.fill: parent
                         anchors.margins: 9
                         spacing: 6
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             Layout.fillWidth: true
                             text: modelData.name
                             color: modelData.profileName ? root.accent : window.muted
@@ -348,7 +348,7 @@ Item {
                             Layout.preferredHeight: visible ? 20 : 0
                             visible: !!modelData.profileName
                             color: "#173957"
-                            Text {
+                            Text { textFormat: Text.PlainText;
                                 anchors.centerIn: parent
                                 width: parent.width - 8
                                 text: appController.profileModeName
@@ -378,7 +378,7 @@ Item {
                                 cache: appController.performanceMode === "high"
                             }
                         }
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             Layout.fillWidth: true
                             visible: !rosterCard.deadlockCard
                             text: modelData.hero ? String(modelData.hero.name).toUpperCase()
@@ -390,7 +390,7 @@ Item {
                             horizontalAlignment: Text.AlignHCenter
                             elide: Text.ElideRight
                         }
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             Layout.fillWidth: true
                             visible: !rosterCard.deadlockCard
                             text: modelData.hero ? role.name.toUpperCase()
@@ -433,7 +433,7 @@ Item {
                                         ColumnLayout {
                                             Layout.fillWidth: true
                                             spacing: 1
-                                            Text {
+                                            Text { textFormat: Text.PlainText;
                                                 Layout.fillWidth: true
                                                 text: String(modelData.name).toUpperCase()
                                                 color: window.text
@@ -442,7 +442,7 @@ Item {
                                                 font.bold: true
                                                 elide: Text.ElideRight
                                             }
-                                            Text {
+                                            Text { textFormat: Text.PlainText;
                                                 Layout.fillWidth: true
                                                 text: modelData.priorityLabel
                                                 color: root.priorityColor(modelData.priority)
@@ -455,7 +455,7 @@ Item {
                                     }
                                 }
                             }
-                            Text {
+                            Text { textFormat: Text.PlainText;
                                 Layout.fillWidth: true
                                 visible: (modelData.options || []).length === 0
                                 text: root.localText("GENERA EL EQUIPO PARA CREAR LA TERNA", "GENERATE THE TEAM TO CREATE THREE OPTIONS", "GERE A EQUIPE PARA CRIAR TRÊS OPÇÕES", "GÉNÉREZ L'ÉQUIPE POUR CRÉER TROIS OPTIONS", "ERSTELLE DAS TEAM FÜR DREI OPTIONEN", "チームを生成して3つの候補を作成", "팀을 생성해 세 가지 후보 만들기")
@@ -531,13 +531,13 @@ Item {
                                         ColumnLayout {
                                             Layout.fillWidth: true
                                             spacing: 0
-                                            Text {
+                                            Text { textFormat: Text.PlainText;
                                                 text: modelData.label
                                                 color: root.accent
                                                 font.pixelSize: 8
                                                 font.bold: true
                                             }
-                                            Text {
+                                            Text { textFormat: Text.PlainText;
                                                 Layout.fillWidth: true
                                                 text: modelData.name
                                                 color: window.text
@@ -564,8 +564,8 @@ Item {
                                 Column {
                                     anchors.fill: parent
                                     anchors.margins: 6
-                                    Text { text: modelData.label; color: root.accent; font.pixelSize: 8; font.bold: true }
-                                    Text { width: parent.width; text: modelData.value; color: window.text; font.pixelSize: 10; elide: Text.ElideRight }
+                                    Text { textFormat: Text.PlainText; text: modelData.label; color: root.accent; font.pixelSize: 8; font.bold: true }
+                                    Text { textFormat: Text.PlainText; width: parent.width; text: modelData.value; color: window.text; font.pixelSize: 10; elide: Text.ElideRight }
                                 }
                             }
                         }

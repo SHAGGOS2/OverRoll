@@ -9,7 +9,7 @@
   },
   "anran/majorPerks/assets/perks/anran_major_01_short-fuse.webp": {
     "name": "Kurze Lunte",
-    "description": "Wenn Lauffeuer einen Gegner trifft, wird die Abklingzeit um 1,5 Sek. verringert."
+    "description": "Wenn Lauffeuer einen Gegner trifft, wird die Abklingzeit um 1 Sek. verringert."
   },
   "anran/majorPerks/assets/perks/anran_major_02_hungering-blaze.webp": {
     "name": "Hungrige Flamme",
@@ -32,7 +32,7 @@
     "description": "Der Explosionsradius von Dynamit ist um 40% erhöht, solange es in der Luft ist, und stellt beim Werfen 6 Munition wieder her."
   },
   "ashe/stadiumPowers/assets/perks/ashe_stadium_01_reload-therapy.webp": {
-    "name": "Nachlade-­ Therapie",
+    "name": "Nachlade- Therapie",
     "description": "Heilt 5 % deiner Trefferpunkte, wenn du nachlädst oder Munition wiederherstellst."
   },
   "ashe/stadiumPowers/assets/perks/ashe_stadium_02_fire-at-my-fingertips.webp": {
@@ -77,7 +77,7 @@
   },
   "ashe/stadiumPowers/assets/perks/ashe_stadium_12_pinbob.webp": {
     "name": "PinB.O.B.",
-    "description": "Fähigkeit: Sobald B.O.B. seinen Ansturm beendet hat, kannst du dein Ultimate für einen weiteren Ansturm erneut aktivieren. (Abklingzeit: 3 Sek.)­ Eliminierungen schließen die Abklingzeit ab und erhöhen die Dauer von B.O.B. um 2 Sek."
+    "description": "Fähigkeit: Sobald B.O.B. seinen Ansturm beendet hat, kannst du dein Ultimate für einen weiteren Ansturm erneut aktivieren. (Abklingzeit: 3 Sek.) Eliminierungen schließen die Abklingzeit ab und erhöhen die Dauer von B.O.B. um 2 Sek."
   },
   "bastion/minorPerks/assets/perks/bastion_minor_01_smart-bomb.webp": {
     "name": "Gelenkte Bombe",
@@ -101,7 +101,7 @@
   },
   "cassidy/minorPerks/assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png": {
     "name": "Aufgesessen",
-    "description": "Nach dem Einsatz von Steppenrolle erhält Cassidy einen Bewegungsgeschwindigkeitsbonus von 60%, der im Verlauf von 1,5 Sek. verfällt."
+    "description": "Nach dem Einsatz von Steppenrolle erhält Cassidy einen Bewegungsgeschwindigkeitsbonus von 45%, der im Verlauf von 2 Sek. verfällt."
   },
   "cassidy/majorPerks/assets/perks/cassidy_major_01_rollin--round-up.webp": {
     "name": "Rollender Auftrieb",
@@ -125,7 +125,7 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_04_think-flasht.webp": {
     "name": "Blitzschnell denken",
-    "description": "Wenn du eine Steppenrolle beginnst, hinterlässt du eine Blendgranate.­ Die Einschränkungsdauer der Blendgranate erhöht sich um 25 %."
+    "description": "Wenn du eine Steppenrolle beginnst, hinterlässt du eine Blendgranate. Die Einschränkungsdauer der Blendgranate erhöht sich um 25 %."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_05_easy-rider.webp": {
     "name": "Leichter Reiter",
@@ -141,11 +141,11 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_08_barrage-blastin.webp": {
     "name": "Trommelfeuer-Trauma",
-    "description": "Wenn dir beim Einsatz von Kugelhagel zum ersten Mal die Munition ausgeht, lädst du sofort nach und feuerst mit um 60 % verringertem Schaden weiter."
+    "description": "Wenn dir beim Einsatz von Kugelhagel zum ersten Mal die Munition ausgeht, lädst du sofort nach und feuerst mit um 50 % verringertem Schaden weiter."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_major_02_silver-bullet.webp": {
     "name": "Silberkugel",
-    "description": "Kugelhagel wird durch die folgende Fähigkeit ersetzt: Du feuerst einen durchdringenden Schuss mit dem Friedensstifter ab, der im Verlauf von 2,5 Sek. 50 Bonusschaden verursacht. Die Abklingzeit wird beim Einsatz einer Fähigkeit oder eines Gadgets abgeschlossen."
+    "description": "Kugelhagel wird durch die folgende Fähigkeit ersetzt: Du feuerst einen durchdringenden Schuss mit dem Friedensstifter ab, der im Verlauf von 2,5 Sek. 60 Bonusschaden verursacht. Die Abklingzeit wird beim Einsatz einer Fähigkeit oder eines Gadgets abgeschlossen."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_10_buck-wild.webp": {
     "name": "Ungezügelt",
@@ -173,7 +173,7 @@
   },
   "echo/majorPerks/assets/perks/echo_minor_01_focused-rush.webp": {
     "name": "Fokussierter Ansturm",
-    "description": "Die Reichweite von Gebündelter Strahl ist um 8 Meter erhöht. Während er aktiv ist, ist die Bewegungsgeschwindigkeit um 25% erhöht."
+    "description": "Die Reichweite von Gebündelter Strahl ist um 8 Meter erhöht. Während er aktiv ist, ist die Bewegungsgeschwindigkeit um 20% erhöht."
   },
   "emre/minorPerks/assets/perks/emre_minor_01_suppressive-security.webp": {
     "name": "Gefechtskontrolle",
@@ -181,7 +181,7 @@
   },
   "emre/minorPerks/assets/perks/emre_minor_02_enhanced-agility.webp": {
     "name": "Gesteigerte Agilität",
-    "description": "Der Bewegungsgeschwindigkeitsbonus von Absorptionsblaster ist um 20% erhöht, wenn nicht gefeuert wird."
+    "description": "Der Bewegungsgeschwindigkeitsbonus von Absorptionsblaster ist um 15% erhöht, wenn nicht gefeuert wird."
   },
   "emre/majorPerks/assets/perks/emre_major_01_heat-sink.webp": {
     "name": "Wärmeableiter",
@@ -221,11 +221,11 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_04_cyclone.webp": {
     "name": "Zyklon",
-    "description": "Wenn du Aufwind verwendest, verschießt du einen Bolzen von­ Anvisieren in Richtung deines Fadenkreuzes, der um 25 % verringerten Explosionsschaden verursacht."
+    "description": "Wenn du Aufwind verwendest, verschießt du einen Bolzen von Anvisieren in Richtung deines Fadenkreuzes, der um 25 % verringerten Explosionsschaden verursacht."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_05_peak-performance.webp": {
     "name": "Höchstform",
-    "description": "+20 % Aufwind-Höhe.­ Solange du mit der Revdraw-Armbrust schießt, ist dein Falltempo um 80 % verringert.­ In der Luft erhöht sich deine Bewegungsgeschwindigkeit um 20 %."
+    "description": "+20 % Aufwind-Höhe. Solange du mit der Revdraw-Armbrust schießt, ist dein Falltempo um 80 % verringert. In der Luft erhöht sich deine Bewegungsgeschwindigkeit um 20 %."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_06_deep-pockets.webp": {
     "name": "Tiefe Taschen",
@@ -241,7 +241,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_09_lille-f-lde.webp": {
     "name": "Lille Fælde",
-    "description": "Nach der Verwendung von Aufwind verschießt dein nächstes Anvisieren in der Luft stattdessen einen Bolaschuss, der Gegner nicht anzieht und 40 % verringerte Wirkung hat."
+    "description": "Nach der Verwendung von Aufwind verschießt dein nächstes Anvisieren in der Luft stattdessen einen Bolaschuss, der Gegner nicht anzieht und 50 % verringerte Wirkung hat."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_10_mighty-gust.webp": {
     "name": "Mächtige Böe",
@@ -249,7 +249,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_11_so-cooked.webp": {
     "name": "Gut durch",
-    "description": "Die schädigende Zone von Bolaschuss verursacht 20 % mehr Schaden und ihre Verweildauer erhöht sich um 2 Sek.­ Eliminierungen durch Bolaschuss werden für die Kopfgeldjagd gewertet."
+    "description": "Die schädigende Zone von Bolaschuss verursacht 20 % mehr Schaden und ihre Verweildauer erhöht sich um 2 Sek. Eliminierungen durch Bolaschuss werden für die Kopfgeldjagd gewertet."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_12_thread-the-needle.webp": {
     "name": "Präzisionsarbeit",
@@ -273,7 +273,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_01_sacred-shuriken.webp": {
     "name": "Heilige Shuriken",
-    "description": "+50 % Projektilgeschwindigkeit für das Primärfeuer von Shuriken­ Der primäre Feuermodus von Shuriken wirft 2 zusätzliche Shuriken, die keine Munition verbrauchen."
+    "description": "+50 % Projektilgeschwindigkeit für das Primärfeuer von Shuriken. Der primäre Feuermodus von Shuriken wirft 2 zusätzliche Shuriken, die keine Munition verbrauchen."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_02_hanamura-healing.webp": {
     "name": "Hanamura-Heilung",
@@ -285,7 +285,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_04_wyrm-s-maw.webp": {
     "name": "Wyrmmaul",
-    "description": "Erhöht den Schaden deines nächsten Sturmschlags um 10 % und die Reichweite um 5 %, nachdem du Schaden mit Shuriken verursacht hast. Bis zu 5-mal stapelbar."
+    "description": "Erhöht den Schaden deines nächsten Sturmschlags um 15 % und die Reichweite um 5 %, nachdem du Schaden mit Shuriken verursacht hast. Bis zu 5-mal stapelbar."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_05_iaido-strike.webp": {
     "name": "Iaido-Schlag",
@@ -301,11 +301,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_08_laceration.webp": {
     "name": "Zerschneidung",
-    "description": "Sturmschlag verursacht im Verlauf von 3 Sek. 30 % zusätzlichen Schaden.­ Verringert die Abklingzeit von Sturmschlag für jeden getroffenen Gegner außer dem ursprünglichen Ziel um 2,5 Sek."
+    "description": "Sturmschlag verursacht im Verlauf von 3 Sek. 30 % zusätzlichen Schaden. Verringert die Abklingzeit von Sturmschlag für jeden getroffenen Gegner außer dem ursprünglichen Ziel um 2,5 Sek."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_09_deflect-o-bot.webp": {
     "name": "Reflektier-o-Bot",
-    "description": "+200 % Geschwindigkeit reflektierter Projektile.­ Projektile werden automatisch auf Gegner reflektiert. Während der ersten 0,3 Sek. von Reflektieren verursachen reflektierte Treffer 50 % zusätzlichen kritischen Schaden."
+    "description": "+200 % Geschwindigkeit reflektierter Projektile. Projektile werden automatisch auf Gegner reflektiert. Während der ersten 0,3 Sek. von Reflektieren verursachen reflektierte Treffer 50 % zusätzlichen kritischen Schaden."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_10_hashimoto-s-bane.webp": {
     "name": "Hashimotos Fluch",
@@ -317,7 +317,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_12_spirit-of-sojiro.webp": {
     "name": "Geist von Sojiro",
-    "description": "+1 Sek. Dauer von Reflektieren.­ Reflektieren wirft nun Angriffe von beiden Seiten zurück."
+    "description": "+1 Sek. Dauer von Reflektieren. Reflektieren wirft nun Angriffe von beiden Seiten zurück."
   },
   "hanzo/minorPerks/assets/perks/hanzo_minor_01_sonic-disruption.webp": {
     "name": "Sonarstörung",
@@ -401,7 +401,7 @@
   },
   "mei/minorPerks/assets/perks/mei_minor_01_skating-rink.webp": {
     "name": "Eisbahn",
-    "description": "Verbündete innerhalb von Blizzard erhalten um 25% erhöhte Bewegungsgeschwindigkeit und werden um 50 Trefferpunkte pro Sekunde geheilt."
+    "description": "Verbündete innerhalb von Blizzard erhalten um 20% erhöhte Bewegungsgeschwindigkeit und werden um 50 Trefferpunkte pro Sekunde geheilt."
   },
   "mei/minorPerks/assets/perks/mei_minor_02_glacial-propulsion.webp": {
     "name": "Kältekick",
@@ -424,7 +424,7 @@
     "description": "Nach dem Einsatz einer Fähigkeit oder eines Gadgets feuern deine nächsten 2 Eisprojektil-Schüsse einen Schneeball mit 200 % Projektilgeschwindigkeit ab, der getroffene Gegner um 30 % verlangsamt."
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_03_extendothermics.webp": {
-    "name": "Erweiter-­ thermisch",
+    "name": "Erweiter- thermisch",
     "description": "Die Reichweite des primären Feuermodus von Endothermischer Strahler ist um 6 Meter erhöht."
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_04_frost-armor.webp": {
@@ -432,7 +432,7 @@
     "description": "Gewährt Rüstung in Höhe von 3 % des Schadens, den du mit dem Primärfeuer des Endothermischen Strahlers verursachst, bis zu 100 und bis zum Ende der Runde."
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_05_snowball-flight.webp": {
-    "name": "Schneeball-­ Schlacht",
+    "name": "Schneeball- Schlacht",
     "description": "Fähigkeit: Wenn du in der Luft springst, entsteht eine große Eiswall-Säule unter dir. (12 Sek. Abklingzeit)."
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_06_twice-as-ice.webp": {
@@ -533,7 +533,7 @@
   },
   "reaper/minorPerks/assets/perks/reaper_minor_02_lingering-wraith.webp": {
     "name": "Verweilender Geist",
-    "description": "Das Beenden von Phantom verleiht 2 Sek. lang 30% Bewegungsgeschwindigkeit."
+    "description": "Das Beenden von Phantom verleiht 2 Sek. lang 20% Bewegungsgeschwindigkeit."
   },
   "reaper/majorPerks/assets/perks/reaper_major_01_shadow-blink.webp": {
     "name": "Schattenblinzeln",
@@ -541,7 +541,7 @@
   },
   "reaper/majorPerks/assets/perks/reaper_major_02_trigger-finger.webp": {
     "name": "Finger am Abzug",
-    "description": "Setzt immer, wenn eine Fähigkeit eingesetzt oder Nachgeladen wird, die Abklingzeit von Am Abzug zurück."
+    "description": "Setzt immer, wenn eine Fähigkeit eingesetzt wird, die Abklingzeit von Am Abzug zurück."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_01_revolving-ruin.webp": {
     "name": "Rotierender Ruin",
@@ -557,7 +557,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_04_strangle-step.webp": {
     "name": "Würgeschritt",
-    "description": "+15 % Schattenschritt-Wirkungszeit.­ Nach Einsatz von Schattenschritt verdoppelt sich dein Lebensentzug 3 Sek. lang."
+    "description": "+15 % Schattenschritt-Wirkungszeit. Nach Einsatz von Schattenschritt verdoppelt sich dein Lebensentzug 3 Sek. lang."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_05_spirited-to-slay.webp": {
     "name": "Geistergeprügel",
@@ -589,7 +589,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_12_wretched-wings.webp": {
     "name": "Elende Flügel",
-    "description": "Beim Einsatz von Phantom kannst du fliegen.­ In der Luft kannst du Springen, um zu gleiten."
+    "description": "Beim Einsatz von Phantom kannst du fliegen. In der Luft kannst du Springen, um zu gleiten."
   },
   "shion/minorPerks/assets/perks/shion_minor_01_2785c741990d138c.png": {
     "name": "Selbsterhaltungstrieb",
@@ -609,7 +609,7 @@
   },
   "sierra/minorPerks/assets/perks/sierra_minor_01_full-flight.webp": {
     "name": "Höhenflug",
-    "description": "Erhöht die Flug- und Heranzieh-Reichweite der Ankerdrohne um 25%."
+    "description": "Erhöht die Flug- und Heranzieh-Reichweite der Ankerdrohne um 20%."
   },
   "sierra/minorPerks/assets/perks/sierra_minor_02_tight-grip.webp": {
     "name": "Fester Griff",
@@ -637,7 +637,7 @@
   },
   "sojourn/majorPerks/assets/perks/sojourn_major_02_dual-thrusters.webp": {
     "name": "Doppelschub",
-    "description": "Powerslide erhält eine zweite Aufladung und die Sprunghöhe wird in eine Seitwärtsbewegung umgewandelt."
+    "description": "Powerslide erhält eine zweite Aufladung und die Sprunghöhe wird in eine Seitwärtsbewegung umgewandelt. Erhöht die Abklingzeit um 2 Sek."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_01_unconventional-tactics.webp": {
     "name": "Unkonventionelle Taktiken",
@@ -657,15 +657,15 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_05_fine-tuned-thrusters.webp": {
     "name": "Feinjustierte Schubdüsen",
-    "description": "+1 Sek. Dauer von Powerslide.­ Eliminierungen schließen die Abklingzeit von Powerslide ab."
+    "description": "+1 Sek. Dauer von Powerslide. Eliminierungen schließen die Abklingzeit von Powerslide ab."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_06_drill-kick.webp": {
     "name": "Drilltritt",
-    "description": "+50 % Geschwindigkeit von Powerslide.­ Während Powerslide erhältst du 25 % Schadensreduktion und fügst Gegnern in der Nähe 75 Schaden zu."
+    "description": "+50 % Geschwindigkeit von Powerslide. Während Powerslide erhältst du 25 % Schadensreduktion und fügst Gegnern in der Nähe 85 Schaden zu."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_07_hard-stuck.webp": {
     "name": "Harte Haftung",
-    "description": "Disruptionsschuss bleibt an Gegnern haften. Angeheftete Disruptionsschüsse verursachen 25 % weniger Schaden."
+    "description": "Disruptionsschuss bleibt an Gegnern haften. Angeheftete Disruptionsschüsse verursachen 10 % weniger Schaden."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_08_enhanced-targeting-system.webp": {
     "name": "Verbessertes Zielsystem",
@@ -677,7 +677,7 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_10_aftershock.webp": {
     "name": "Nachbeben",
-    "description": "Kritische oder voll aufgeladene Treffer mit Aufgeladener Schuss lösen eine Explosion aus, die Gegnern in der Nähe 50 % Schaden zufügt."
+    "description": "Kritische oder voll aufgeladene Treffer mit Aufgeladener Schuss lösen eine Explosion aus, die Gegnern in der Nähe 60 % Schaden zufügt."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_11_zoom-zoom-zoom.webp": {
     "name": "Wusch! Wusch! Wusch!",
@@ -697,7 +697,7 @@
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_01_full-stride.webp": {
     "name": "In Höchstform",
-    "description": "Der Bewegungsgeschwindigkeitsbonus von Sprint erhöht sich im Verlauf von 2 Sek. um zusätzliche 25%."
+    "description": "Der Bewegungsgeschwindigkeitsbonus von Sprint erhöht sich im Verlauf von 1,5 Sek. um zusätzliche 20%."
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_02_stim-pack.webp": {
     "name": "Stimpack",
@@ -713,7 +713,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_03_run-and-gun.webp": {
     "name": "Aus vollem Lauf",
-    "description": "Mit dem Impulsgewehr zu schießen und Fähigkeiten einzusetzen, unterbricht Sprint nicht.­ Verursachter Schaden während Sprint gewährt 5 Sek. lang 1 % Bewegungsgeschwindigkeit für Sprint und Lebensentzug, bis max. 25 %."
+    "description": "Mit dem Impulsgewehr zu schießen und Fähigkeiten einzusetzen, unterbricht Sprint nicht. Verursachter Schaden während Sprint gewährt 5 Sek. lang 1 % Bewegungsgeschwindigkeit für Sprint und Lebensentzug, bis max. 25 %."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_04_chaingun.webp": {
     "name": "Chaingun",
@@ -733,7 +733,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_08_aura-cloud.webp": {
     "name": "Aurawolke",
-    "description": "+40 % Radius von Biotisches Feld.­ Gegner in deinem Biotischen Feld erleiden Schaden in Höhe von 100 % der Heilung."
+    "description": "+40 % Radius von Biotisches Feld. Gegner in deinem Biotischen Feld erleiden Schaden in Höhe von 100 % der Heilung."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_09_on-me.webp": {
     "name": "Alle zu mir!",
@@ -785,7 +785,7 @@
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_01_hammer-time.webp": {
     "name": "Dampfhammer",
-    "description": "20% höhere Bewegungsgeschwindigkeit, während der Schmiedehammer ausgerüstet ist."
+    "description": "15% höhere Bewegungsgeschwindigkeit, während der Schmiedehammer ausgerüstet ist."
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_02_pre-heated.webp": {
     "name": "Vorgeheizt",
@@ -833,11 +833,11 @@
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_09_blacksmith.webp": {
     "name": "Schmied",
-    "description": "Einen Verbündeten mit dem Schmiedehammer zu treffen, heilt ihn um 100 %­ des Schadens von Schmiedehammer."
+    "description": "Einen Verbündeten mit dem Schmiedehammer zu treffen, heilt ihn um 100 % des Schadens von Schmiedehammer."
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_10_hammer-throw.webp": {
     "name": "Hammerwurf",
-    "description": "Fähigkeit: Während der Schmiedehammer ausgerüstet ist, kannst du ihn mit dem sekundären Feuermodus werfen. Seine Effektivität gegen Geschütze und bei Verbündeten beträgt 200 %.­ (Abklingzeit: 2 Sek.)"
+    "description": "Fähigkeit: Während der Schmiedehammer ausgerüstet ist, kannst du ihn mit dem sekundären Feuermodus werfen. Seine Effektivität gegen Geschütze und bei Verbündeten beträgt 200 %. (Abklingzeit: 2 Sek.)"
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_11_turriplets.webp": {
     "name": "Geschützdrillinge",
@@ -929,11 +929,11 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_01_rampant-onslaught.webp": {
     "name": "Gnadenloser Ansturm",
-    "description": "Erhöht die maximale Stapelanzahl von Ansturm pro 2 Eliminierungen um 1, bis auf max. 3."
+    "description": "Erhöht die maximale Stapelanzahl von Ansturm pro 3 Eliminierungen um 1, bis auf max. 3."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_02_undying-fury.webp": {
     "name": "Ewige Wut",
-    "description": "Wenn du sterben würdest, wirst du stattdessen eingeschränkt und kannst nicht durch Verbündete geheilt werden. Du erhältst verfallende Bonustrefferpunkte in Höhe deiner max. Trefferpunkte und deine Stapel von Ansturm sowie dein Lebensentzug verdoppeln sich.­ (Abklingzeit: 90 Sek.)"
+    "description": "Wenn du sterben würdest, wirst du stattdessen eingeschränkt und kannst nicht durch Verbündete geheilt werden. Du erhältst verfallende Bonustrefferpunkte in Höhe deiner max. Trefferpunkte und deine Stapel von Ansturm sowie dein Lebensentzug verdoppeln sich. (Abklingzeit: 90 Sek.)"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_03_skycut.webp": {
     "name": "Himmelsschnitt",
@@ -945,7 +945,7 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_05_defiance-core.webp": {
     "name": "Kern des Widerstands",
-    "description": "Die Energie von Abwehrhaltung lädt sich jetzt auch beim Blocken mit einer Rate von 75 % auf.­ Für jede abgefeuerte Projizierte Klinge verringern sich die Abklingzeiten von Wirbelwindspurt und Klingenflug um 0,5 Sek."
+    "description": "Die Energie von Abwehrhaltung lädt sich jetzt auch beim Blocken mit einer Rate von 75 % auf. Für jede abgefeuerte Projizierte Klinge verringern sich die Abklingzeiten von Wirbelwindspurt und Klingenflug um 0,5 Sek."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_06_riposte.webp": {
     "name": "Riposte",
@@ -969,15 +969,15 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_11_furious-friction.webp": {
     "name": "Rasende Reibung",
-    "description": "Abwehrhaltung hat eine um 25 % erhöhte Energiewiederherstellungsrate.­ Schaden mit Projizierte Klinge gewährt 3 Sek. lang zusätzlich 50 %."
+    "description": "Abwehrhaltung hat eine um 25 % erhöhte Energiewiederherstellungsrate. Schaden mit Projizierte Klinge gewährt 3 Sek. lang zusätzlich 50 %."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_12_apex-bloodlust.webp": {
     "name": "Ultimativer Blutrausch",
-    "description": "Gewährt 4 % Lebensentzug und pro aktivem Ansturm-Stapel werden die Abklingzeiten deiner Fähigkeiten 3 % schneller abgeschlossen."
+    "description": "Gewährt 3 % Lebensentzug und pro aktivem Ansturm-Stapel werden die Abklingzeiten deiner Fähigkeiten 3 % schneller abgeschlossen."
   },
   "venture/minorPerks/assets/perks/venture_minor_01_deep-burrow.webp": {
     "name": "Tiefgräber",
-    "description": "Die Distanz von Bohrspurt ist 75% größer, wenn Venture eingegraben ist."
+    "description": "Die Distanz von Bohrspurt ist 50% größer, wenn Venture eingegraben ist."
   },
   "venture/minorPerks/assets/perks/venture_minor_02_excavation-exhilaration.webp": {
     "name": "Aufregende Ausgrabung",
@@ -1013,7 +1013,7 @@
   },
   "ana/minorPerks/assets/perks/ana_minor_02_speed-serum.webp": {
     "name": "Temposerum",
-    "description": "Nanoboost erhöht die Bewegungsgeschwindigkeit von Ana und ihrem Ziel um 30%."
+    "description": "Nanoboost erhöht die Bewegungsgeschwindigkeit von Ana und ihrem Ziel um 25%."
   },
   "ana/majorPerks/assets/perks/ana_major_01_biotic-bounce.webp": {
     "name": "Biotischer Abpraller",
@@ -1021,7 +1021,7 @@
   },
   "ana/majorPerks/assets/perks/ana_major_02_headhunter.webp": {
     "name": "Kopfgeldjägerin",
-    "description": "Biotisches Gewehr kann Gegner kritisch treffen."
+    "description": "Schüsse mit dem biotischen Gewehr mit Zielfernrohr können bei Gegnern kritische Treffer verursachen."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_01_no-scope-needed.webp": {
     "name": "Diese Kids heutzutage",
@@ -1041,7 +1041,7 @@
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_05_home-remedy.webp": {
     "name": "Hausmittel",
-    "description": "+30 % Radius von Biotische Granate.­ Biotische Granate gewährt während ihrer Dauer Bonustrefferpunkte in Höhe von 30 % deiner max. Trefferpunkte."
+    "description": "+30 % Radius von Biotische Granate. Biotische Granate gewährt während ihrer Dauer Bonustrefferpunkte in Höhe von 30 % deiner max. Trefferpunkte."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_06_venomous.webp": {
     "name": "Giftig",
@@ -1097,7 +1097,7 @@
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_01_inspiring-strike.webp": {
     "name": "Inspirierender Schlag",
-    "description": "Schildstoß erhöht die Bewegungsgeschwindigkeit 2 Sek. lang um 30%. Wenn Inspiration durch Schildstoß ausgelöst wird, verursacht sie Sofortheilung."
+    "description": "Schildstoß erhöht die Bewegungsgeschwindigkeit 2 Sek. lang um 25%. Wenn Inspiration durch Schildstoß ausgelöst wird, verursacht sie Sofortheilung."
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_02_whiplash.webp": {
     "name": "Schleudertrauma",
@@ -1113,7 +1113,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_03_burst-aid.webp": {
     "name": "Schubheilung",
-    "description": "Fähigkeit: Nachladen verbraucht 1 Aufladung von Reparaturset, heilt um 20 % der max. Trefferpunkte und gewährt 50 % Bewegungsgeschwindigkeit.­ (Abklingzeit: 3 Sek.)"
+    "description": "Fähigkeit: Nachladen verbraucht 1 Aufladung von Reparaturset, heilt um 20 % der max. Trefferpunkte und gewährt 50 % Bewegungsgeschwindigkeit. (Abklingzeit: 3 Sek.)"
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_04_optimizer.webp": {
     "name": "Optimierung",
@@ -1137,7 +1137,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_09_lindholm-wall.webp": {
     "name": "Lindholmwall",
-    "description": "Vergrößert das Barrierenschild um 60 % und erhöht die Trefferpunkte vom Barrierenschild um 100 %. Schildstoß kann mehrere Gegner treffen."
+    "description": "Vergrößert den Barrierenschild um 60 % und erhöht die Trefferpunkte vom Barrierenschild um 100 %. Schildstoß kann mehrere Gegner treffen."
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_10_mender-bender.webp": {
     "name": "Heilerkeiler",
@@ -1149,7 +1149,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_12_consecrated-ground.webp": {
     "name": "Geweihter Boden",
-    "description": "+25 % Ultimate-Aufladung zum Start­ Während Inbrunst wird Inspiration alle 1,5 Sek. ausgelöst und Abklingzeiten von Fähigkeiten erholen sich 25 % schneller."
+    "description": "+25 % Ultimate-Aufladung zum Start. Während Inbrunst wird Inspiration alle 1,5 Sek. ausgelöst und Abklingzeiten von Fähigkeiten erholen sich 25 % schneller."
   },
   "illari/minorPerks/assets/perks/illari_minor_01_rapid-construction.webp": {
     "name": "Schneller Aufbau",
@@ -1169,7 +1169,7 @@
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_01_ulterior-motive.webp": {
     "name": "Eigenbedarf",
-    "description": "15% der Heilung von Biotische Projektile stellt Treibstoff wieder her."
+    "description": "12% der Heilung von Biotische Projektile stellt Treibstoff wieder her."
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_02_transport-shielding.webp": {
     "name": "Transportabschirmung",
@@ -1197,15 +1197,15 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_04_tow-beans.webp": {
     "name": "Abschleppkätzchen",
-    "description": "Generiert 20 % Treibstoff, wenn du ein Ziel von der Rettungsleine oder beim Beutefang loskoppelst. ­ Stellt pro 10 verursachtem Schaden 1% Treibstoff wieder her."
+    "description": "Generiert 20 % Treibstoff, wenn du ein Ziel von der Rettungsleine oder beim Beutefang loskoppelst. Stellt pro 10 verursachtem Schaden 1% Treibstoff wieder her."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_05_frenzy.webp": {
     "name": "Raserei",
-    "description": "Fähigkeit: Dein nächster Nahkampfangriff verlangsamt Gegner, verursacht 40 Schaden im Verlauf von 3 Sek. und erhöht die Angriffsgeschwindigkeit deiner Nahkampfangriffe 1 Sek. lang um 100 %. ­ (Abklingzeit: 8 Sek.)"
+    "description": "Fähigkeit: Dein nächster Nahkampfangriff verlangsamt Gegner, verursacht 40 Schaden im Verlauf von 3 Sek. und erhöht die Angriffsgeschwindigkeit deiner Nahkampfangriffe 1 Sek. lang um 100 %. (Abklingzeit: 8 Sek.)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_06_zoomies.webp": {
     "name": "Zoomies",
-    "description": "Nachdem Frenetischer Flug 0,5 Sek. lang aktiv war, explodierst du beim nächsten Zusammenstoß mit einem Gegner. Basierend auf der zurückgelegten Distanz verursachst du dabei bis zu 120 Schaden und stellst bis zu 40 % Treibstoff wieder her.­ (Abklingzeit: 1,5 Sek.)"
+    "description": "Nachdem Frenetischer Flug 0,5 Sek. lang aktiv war, explodierst du beim nächsten Zusammenstoß mit einem Gegner. Basierend auf der zurückgelegten Distanz verursachst du dabei bis zu 120 Schaden und stellst bis zu 40 % Treibstoff wieder her. (Abklingzeit: 1,5 Sek.)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_07_lindholm-inspiration.webp": {
     "name": "Lindholm-Inspiration",
@@ -1221,11 +1221,11 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_10_bell-bomb.webp": {
     "name": "Glöckchenbombe",
-    "description": "Fähigkeit: Rettungsleine koppelt einen explosiven Spielzeugball an, der beim Aufprall bis zu 120 Explosionsschaden verursacht.­ (Abklingzeit: 6 Sek.)"
+    "description": "Fähigkeit: Rettungsleine koppelt einen explosiven Spielzeugball an, der beim Aufprall bis zu 120 Explosionsschaden verursacht. (Abklingzeit: 6 Sek.)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_11_scratch-ageddon.webp": {
     "name": "Krallenchaos",
-    "description": "+25 % Ultimate-Aufladung zum Start.­ Beutefang trifft beim Aufprall alle Gegner in der Nähe mit einem Krallenhieb, der sie verlangsamt und ihnen im Verlauf von 3 Sek. 150 Schaden zufügt."
+    "description": "+25 % Ultimate-Aufladung zum Start. Beutefang trifft beim Aufprall alle Gegner in der Nähe mit einem Krallenhieb, der sie verlangsamt und ihnen im Verlauf von 3 Sek. 150 Schaden zufügt."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_12_bouncing-biscuits.webp": {
     "name": "Katzensprung",
@@ -1309,7 +1309,7 @@
   },
   "kiriko/majorPerks/assets/perks/kiriko_major_02_foxtrot.webp": {
     "name": "Fuchsschub",
-    "description": "Suzu des Schutzes erhöht die Bewegungsgeschwindigkeit von Verbündeten 4 Sek. lang um 30%."
+    "description": "Suzu des Schutzes erhöht die Bewegungsgeschwindigkeit von Verbündeten 4 Sek. lang um 25%."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_01_foxy-fireworks.webp": {
     "name": "Fuchs-Feuerwerk",
@@ -1333,7 +1333,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_06_supported-shooting.webp": {
     "name": "Unterstütztes Schießen",
-    "description": "+100 % Suchradius von Ofuda der Heilung.­ Wenn Ofuda der Heilung Verbündete heilt, erhalten sie 3 Sek. lang 20 % mehr Angriffsgeschwindigkeit."
+    "description": "+100 % Suchradius von Ofuda der Heilung. Wenn Ofuda der Heilung Verbündete heilt, erhalten sie 3 Sek. lang 20 % mehr Angriffsgeschwindigkeit."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_07_fleet-foot.webp": {
     "name": "Flinker Fuß",
@@ -1357,7 +1357,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_12_our-bikes.webp": {
     "name": "Unsere Motorräder",
-    "description": "Der Einsatz von Kitsunami schließt die Abklingzeiten aller anderen Fähigkeiten ab. ­ Von Kitsunami betroffene Gegner werden pro Sekunde um 80 geheilt."
+    "description": "Der Einsatz von Kitsunami schließt die Abklingzeiten aller anderen Fähigkeiten ab. Von Kitsunami betroffene Gegner werden pro Sekunde um 80 geheilt."
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_01_petal-protection.webp": {
     "name": "Blütenschutz",
@@ -1365,7 +1365,7 @@
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_02_dashing-escape.webp": {
     "name": "Fluchtsprung",
-    "description": "Die Distanz von Regenerativer Spurt ist um 30% erhöht."
+    "description": "Die Distanz von Regenerativer Spurt ist um 20% erhöht."
   },
   "lifeweaver/majorPerks/assets/perks/lifeweaver_major_01_sow-the-seed.webp": {
     "name": "Die Saat säen",
@@ -1445,7 +1445,7 @@
   },
   "mercy/minorPerks/assets/perks/mercy_minor_02_winged-reach.webp": {
     "name": "Beflügelte Reichweite",
-    "description": "Die Reichweite von Schutzengel ist um 30% erhöht."
+    "description": "Die Reichweite von Schutzengel ist um 20% erhöht."
   },
   "mercy/majorPerks/assets/perks/mercy_major_01_chain-boost.webp": {
     "name": "Kettenboost",
@@ -1469,7 +1469,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_04_equivalent-exchange.webp": {
     "name": "Gleichwertiger Austausch",
-    "description": "Du verfügst über 3 Aufladungen von Wiederauferstehung mit um 33 % verringerter Wirkungszeit, aber deren Abklingzeiten werden nicht länger abgeschlossen.­ 750 Schaden mit der Caduceus-Pistole stellt 1 Aufladung wieder her."
+    "description": "Du verfügst über 3 Aufladungen von Wiederauferstehung mit um 33 % verringerter Wirkungszeit, aber deren Abklingzeiten werden nicht länger abgeschlossen. 750 Schaden mit der Caduceus-Pistole stellt 1 Aufladung wieder her."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_05_the-whambulance.webp": {
     "name": "Heul doch",
@@ -1481,7 +1481,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_07_serenity.webp": {
     "name": "Frieden",
-    "description": "Sympathische Erholung heilt um 10 % mehr und heilt dich sogar dann, wenn du einen Verbündeten bei vollen Trefferpunkten heilst.­ Caduceus kann bis zu 50 Bonustrefferpunkte gewähren."
+    "description": "Sympathische Erholung heilt um 10 % mehr und heilt dich sogar dann, wenn du einen Verbündeten bei vollen Trefferpunkten heilst. Caduceus kann bis zu 50 Bonustrefferpunkte gewähren."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_08_distortion.webp": {
     "name": "Verzerrung",
@@ -1493,7 +1493,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_10_angelic-acrobatics.webp": {
     "name": "Engelsgleiche Akrobatik",
-    "description": "+15 % Abhebegeschwindigkeit von Schutzengel.­ Die Abklingzeit von Schutzengel beginnt, sobald du springst oder dich duckst."
+    "description": "+15 % Abhebegeschwindigkeit von Schutzengel. Die Abklingzeit von Schutzengel beginnt, sobald du springst oder dich duckst."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_11_supply-surge.webp": {
     "name": "Versorgungs-Schub",
@@ -1517,7 +1517,7 @@
   },
   "mizuki/majorPerks/assets/perks/mizuki_major_02_quickstep.webp": {
     "name": "Schnellschritt",
-    "description": "Während Katashiro-Anker aktiv ist, erhöht sich die Bewegungsgeschwindigkeit von Verbündeten innerhalb der Lindernden Aura um 20%."
+    "description": "Während Katashiro-Anker aktiv ist, erhöht sich die Bewegungsgeschwindigkeit von Verbündeten innerhalb der Lindernden Aura um 15%."
   },
   "moira/minorPerks/assets/perks/moira_minor_01_destruction-s-divide.webp": {
     "name": "Teilung der Zerstörung",
@@ -1617,7 +1617,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_05_bifurcation.webp": {
     "name": "Verzweigung",
-    "description": "Nach dem Einsatz einer Fähigkeit verbindet sich Erholsamer Strom (aktiv) mit dem vorherigen Ziel und verursacht 5 Sek. lang 100 % Heilung. Du kannst einen zusätzlichen Erholsamen Strom (passiv) platzieren."
+    "description": "Nach dem Einsatz einer Fähigkeit oder eines Gadgets verbindet sich Erholsamer Strom (aktiv) mit dem vorherigen Ziel und verursacht 5 Sek. lang 100 % Heilung. Du kannst einen zusätzlichen Erholsamen Strom (passiv) platzieren."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_06_tidal-save.webp": {
     "name": "Tidenrettung",
@@ -1633,7 +1633,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_09_splash-strike.webp": {
     "name": "Wogenschlag",
-    "description": "Wenn du während Rauschender Strom in der Luft einen Nahkampfangriff einsetzt, erzeugst du um dich herum eine kurze Wächterwelle mit 75 % Effektivität.­ (Abklingzeit: 8 Sek.)"
+    "description": "Wenn du während Rauschender Strom in der Luft einen Nahkampfangriff einsetzt, erzeugst du um dich herum eine kurze Wächterwelle mit 75 % Effektivität. (Abklingzeit: 8 Sek.)"
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_10_waveshatter.webp": {
     "name": "Wellenbrecher",
@@ -1641,7 +1641,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_11_current-confluence.webp": {
     "name": "Zusammenfluss",
-    "description": "+25 % Dauer von Erholsamer Strom.­ Verbündete, die von Erholsamer Strom (passiv) oder dem erhöhten Heilungseffekt von Wächterwelle betroffen sind, werden um 30 % des Schadens, den du verursachst, geheilt."
+    "description": "+25 % Dauer von Erholsamer Strom. Verbündete, die von Erholsamer Strom (passiv) oder dem erhöhten Heilungseffekt von Wächterwelle betroffen sind, werden um 30 % des Schadens, den du verursachst, geheilt."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_major_01_ebb-and-flow.webp": {
     "name": "Ebbe und Flut",
@@ -1717,7 +1717,7 @@
   },
   "dva/minorPerks/assets/perks/dva_minor_02_extended-boosters.webp": {
     "name": "Erweiterte Booster",
-    "description": "Einen Gegner mit Booster zu treffen, verursacht 40% mehr Schaden und die Dauer wird um 0,5 Sek. erhöht."
+    "description": "Einen Gegner mit Booster zu treffen, verursacht 40% mehr Schaden und die Dauer wird um 0,4 Sek. erhöht."
   },
   "dva/majorPerks/assets/perks/dva_major_01_shield-system.webp": {
     "name": "Schildsystem",
@@ -1733,7 +1733,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_02_legendary-loadout.webp": {
     "name": "Legendäre Ausrüstung",
-    "description": "Mikroraketen werden durch­ 6 schwere Raketen ersetzt, die 375 % mehr Explosivschaden verursachen und einen um 100 % erhöhten Radius haben."
+    "description": "Mikroraketen werden durch 6 schwere Raketen ersetzt, die 375 % mehr Explosivschaden verursachen und einen um 100 % erhöhten Radius haben."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_03_overstocked.webp": {
     "name": "Überfüllt",
@@ -1745,11 +1745,11 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_05_ignition-burst.webp": {
     "name": "Schubkraft-Impuls",
-    "description": "Booster-Schaden verbrennt Gegner und fügt ihnen im Verlauf von 2Sek. 40 Schaden zu."
+    "description": "Booster-Schaden verbrennt Gegner und fügt ihnen im Verlauf von 2Sek. 30 Schaden zu."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_06_meka-punch.webp": {
     "name": "MEKA-Schlag",
-    "description": "Beim Einsatz von Booster hat Nahkampfangriff 50 % mehr Angriffsgeschwindigkeit.­ Eliminierungen mit Nahkampfangriffen und Booster setzen die Abklingzeit von Booster zurück."
+    "description": "Beim Einsatz von Booster hat Nahkampfangriff 50 % mehr Angriffsgeschwindigkeit. Eliminierungen mit Nahkampfangriffen und Booster setzen die Abklingzeit von Booster zurück."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_07_tokki-slam.webp": {
     "name": "Tokki-Schlag",
@@ -1757,7 +1757,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_08_facetanking.webp": {
     "name": "Facetank",
-    "description": "Wenn du 150 Schaden mit Defensivmatrix verhinderst, heilst du dich selbst um 15 % dieses Schadens und alle anderen Verbündeten im Umkreis von 6 m um 25 % dieses Schadens."
+    "description": "Wenn du 150 Schaden mit Defensivmatrix verhinderst, heilst du dich selbst um 10 % dieses Schadens und alle anderen Verbündeten im Umkreis von 6 m um 25 % dieses Schadens."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_09_stat-boost.webp": {
     "name": "Werteverstärkung",
@@ -1768,12 +1768,12 @@
     "description": "Selbstzerstörung explodiert 25 % schneller und kostet 60 % weniger Ultimate-Aufladung, verursacht jedoch um 75 % verringerten Schaden und gewährt nach der Detonation nur 75 % Ultimate-Aufladung."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_12_multi-task-mod.webp": {
-    "name": "Mehrfach-­ Modifikator",
+    "name": "Mehrfach- Modifikator",
     "description": "Fusionskanonen können jetzt beim Verwenden von Defensivmatrix abgefeuert werden."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_12_df1b48ee1dca0920.png": {
     "name": "MEKA-Evac-Schild",
-    "description": "+50 % Radius von Mech anfordern.­ Wenn du deinen Mech verlässt oder wieder einsteigst, erhalten Verbündete in der Nähe 5 Sek. lang Bonustrefferpunkte in Höhe von 20 % deiner max. Trefferpunkte."
+    "description": "+50 % Radius von Mech anfordern. Wenn du deinen Mech verlässt oder wieder einsteigst, erhalten Verbündete in der Nähe 5 Sek. lang Bonustrefferpunkte in Höhe von 20 % deiner max. Trefferpunkte."
   },
   "domina/minorPerks/assets/perks/domina_minor_01_efficient-design.webp": {
     "name": "Effizientes Design",
@@ -2273,7 +2273,7 @@
   },
   "winston/minorPerks/assets/perks/winston_minor_01_electric-charge.webp": {
     "name": "Elektrische Aufladung",
-    "description": "Winston erhält 10% Bewegungsgeschwindigkeit für jeden Gegner, den er mit dem Primärfeuer der Teslakanone trifft (maximal 30%)."
+    "description": "Winston erhält 7% Bewegungsgeschwindigkeit für jeden Gegner, den er mit dem Primärfeuer der Teslakanone trifft (maximal 30%)."
   },
   "winston/minorPerks/assets/perks/winston_minor_02_heavy-landing.webp": {
     "name": "Wuchtige Landung",
@@ -2285,7 +2285,7 @@
   },
   "winston/majorPerks/assets/perks/winston_major_02_revitalizing-barrier.webp": {
     "name": "Revitalisierende Barriere",
-    "description": "Verbündete im Bereich des Barrierenprojektors regenerieren 35 Trefferpunkte pro Sekunde."
+    "description": "Verbündete im Bereich des Barrierenprojektors regenerieren 30 Trefferpunkte pro Sekunde."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_01_circuit-breaker.webp": {
     "name": "Stromunterbrecher",
@@ -2293,7 +2293,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_02_electro-cluster.webp": {
     "name": "Elektro-Cluster",
-    "description": "Maximale Reichweite des primären Feuermodus der Teslakanone +15 %.­ Der Schaden des primären Feuermodus der Teslakanone erhöht sich pro getroffenem Gegner um 2 %."
+    "description": "Maximale Reichweite des primären Feuermodus der Teslakanone +15 %. Der Schaden des primären Feuermodus der Teslakanone erhöht sich pro getroffenem Gegner um 2 %."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_03_lightning-rod.webp": {
     "name": "Blitzableiter",
@@ -2305,7 +2305,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_05_primal-punch.webp": {
     "name": "Dschungelfaust",
-    "description": "Eliminierungen durch Nahkampfangriffe, Sprungantrieb oder das Sekundärfeuer der Teslakanone setzen die Abklingzeit von Sprungantrieb zurück.­ Gewährt für jeweils 25 Rüstung, die du hast, 3 % Nahkampfschaden."
+    "description": "Eliminierungen durch Nahkampfangriffe, Sprungantrieb oder das Sekundärfeuer der Teslakanone setzen die Abklingzeit von Sprungantrieb zurück. Gewährt für jeweils 25 Rüstung, die du hast, 3 % Nahkampfschaden."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_06_moon-landing.webp": {
     "name": "Mondlandung",
@@ -2321,11 +2321,11 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_09_tesla-field.webp": {
     "name": "Teslafeld",
-    "description": "Gegner innerhalb des Barrierenprojektors erleiden pro Sekunde 40 Elektroschaden."
+    "description": "Gegner innerhalb des Barrierenprojektors erleiden pro Sekunde 30 Elektroschaden."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp": {
     "name": "Überspannungsschutz",
-    "description": "Verbündete innerhalb des Barrierenprojektors werden pro Sekunde um 30 geheilt."
+    "description": "Verbündete innerhalb des Barrierenprojektors werden pro Sekunde um 20 geheilt."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp": {
     "name": "Dschungelstampfer",
@@ -2333,11 +2333,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp": {
     "name": "Lucheng-Startrampe",
-    "description": "Der Schaden von Sprungantrieb wird elektrisch und erhöht sich in der Luft um bis zu 75 %. Während Dschungelwut wird dieser Bonus verdoppelt."
-  },
-  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
-    "name": "Dampfwalze",
-    "description": "Einkugeln fügt Tanks 100% mehr Aufprallschaden zu."
+    "description": "Der Schaden von Sprungantrieb wird elektrisch und erhöht sich in der Luft um bis zu 100 %. Während Dschungelwut wird dieser Bonus verdoppelt."
   },
   "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp": {
     "name": "Multi-Ball",
@@ -2347,17 +2343,13 @@
     "name": "Abgehangen",
     "description": "Kollisionskurs wird länger aufgeladen, um Kurskorrekturen zu ermöglichen und bis zu 50% mehr Schaden zu verursachen."
   },
-  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp": {
-    "name": "Adaptive Barriere",
-    "description": "Adaptiver Schild erzeugt bei Aktivierung 1 Sek. lang eine Barriere."
-  },
   "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp": {
     "name": "Aufwärtssprung",
     "description": "Der Sekundäre Feuermodus stößt dich um 75% mehr zurück."
   },
   "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp": {
     "name": "Aufklärer",
-    "description": "Projizierte Barriere aktiviert die TP-Regeneration von Verbündeten und erhöht ihre Bewegungsgeschwindigkeit um 20%."
+    "description": "Projizierte Barriere aktiviert die TP-Regeneration von Verbündeten und erhöht ihre Bewegungsgeschwindigkeit um 15%."
   },
   "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp": {
     "name": "Extrapower",
@@ -2380,7 +2372,7 @@
     "description": "Die maximale Energie wird auf 150 erhöht. Energie verfällt über 100 Energie immer um 150 % schneller."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_04_particle-accelerator.webp": {
-    "name": "Partikel-­ Beschleuniger",
+    "name": "Partikel- Beschleuniger",
     "description": "Du erhältst 20 % Angriffsgeschwindigkeit für den sekundären Feuermodus von Partikelkanone. Nach Einsatz einer Fähigkeit verfünffacht sich dieser Bonus 5 Sek. lang."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_05_volskaya-vortex.webp": {
@@ -2389,7 +2381,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_06_lifelift.webp": {
     "name": "Lebensheberin",
-    "description": "+50 % Größe für Partikelbarriere. ­ Erhöht die Trefferpunkte von Barriere um 50 % des Bonus auf max. Trefferpunkte durch Objekte."
+    "description": "+50 % Größe für Partikelbarriere. Erhöht die Trefferpunkte von Barriere um 50 % des Bonus auf max. Trefferpunkte durch Objekte."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_07_barrier-benefits.webp": {
     "name": "Barrierenvorteile",
@@ -2405,7 +2397,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_10_here-to-spot-you.webp": {
     "name": "Hier, um dich zu unterstützen",
-    "description": "+20 % Reichweite von Projizierte Barriere.­ Projizierte Barriere zieht dich zum anvisierten Verbündeten und heilt dich im Verlauf von 3 Sek. um 30 % des max. Lebens."
+    "description": "+20 % Reichweite von Projizierte Barriere. Projizierte Barriere zieht dich zum anvisierten Verbündeten und heilt dich im Verlauf von 3 Sek. um 30 % des max. Lebens."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_11_fission-field.webp": {
     "name": "Spaltungsfeld",
@@ -2413,7 +2405,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_12_graviton-anomaly.webp": {
     "name": "Graviton-Anomalie",
-    "description": "+25 % Kostenreduktion der ultimativen Fähigkeit.­ Der Basisschaden von Gravitonbombe wird auf 30 erhöht und steigt durch Energie noch weiter, aber die Dauer der Fähigkeit ist um 25 % verringert."
+    "description": "+25 % Kostenreduktion der ultimativen Fähigkeit. Der Basisschaden von Gravitonbombe wird auf 30 erhöht und steigt durch Energie noch weiter, aber die Dauer der Fähigkeit ist um 25 % verringert."
   },
   "dmon/minorPerks/assets/perks/dmon_minor_01_a49a4aa586ec9a0f.png": {
     "name": "Die Bestie im Inneren",
@@ -2425,7 +2417,7 @@
   },
   "dmon/majorPerks/assets/perks/dmon_major_01_b87f463706a6816a.png": {
     "name": "Überschlag",
-    "description": "Vorstoß erhält 150% Lebensentzug."
+    "description": "Vorstoß erhält 125% Lebensentzug."
   },
   "dmon/majorPerks/assets/perks/dmon_major_02_46d8466d7de4b04d.png": {
     "name": "Gezielte Fusion",
@@ -2441,10 +2433,34 @@
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png": {
     "name": "Transfusion",
-    "description": "Verursachter Schaden und Heilung verringern die Abklingzeit von Erfüllen."
+    "description": "Verursachter Schaden verringert die Abklingzeit von Erfüllen."
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png": {
     "name": "Preis des Lebens",
     "description": "Opfert 25 max. Trefferpunkte. Die Heilung durch Ewiges Zepter erhöht sich um 20%."
+  },
+  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png": {
+    "name": "Sammelwut",
+    "description": "Medikits heilen zusätzliche 100 Trefferpunkte."
+  },
+  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
+    "name": "Dampfwalze",
+    "description": "Einkugeln fügt Tanks 125% mehr Aufprallschaden zu."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png": {
+    "name": "Gewitterschutz",
+    "description": "Wetterfest hält 1 Sek. länger an."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_4ea131615c69dd3c.png": {
+    "name": "Wanze",
+    "description": "Medikits stellen 30 Trefferpunkte zusätzlich wieder her und enttarnen Gegner, die sie einsammeln."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_86414236a2cc3198.png": {
+    "name": "Statische Wiederaufladung",
+    "description": "Wandelt 100 Trefferpunkte in Schilde um. Raufen regeneriert beim Aufprall 75 Schilde im Verlauf von 2 Sek."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_ababb7ef23918d85.png": {
+    "name": "Knockout",
+    "description": "Eliminierungen setzen die Abklingzeit von Raufen zurück."
   }
 }

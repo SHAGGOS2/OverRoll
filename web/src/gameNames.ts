@@ -1,8 +1,9 @@
 // Names read from the publishers’ localized character lists.
 // Sources and retrieval date are retained for future catalog updates.
 export const gameNameSources = {
-  "checked": "2026-10-20",
+  "checked": "2026-12-10",
   "sources": {
+    "overwatch:zh-cn": "https://ld5.res.netease.com/pc/zt/20241115153332/static/heroConfigs.json",
     "overwatch:en-us": "https://overwatch.blizzard.com/en-us/heroes/",
     "overwatch:es-es": "https://overwatch.blizzard.com/es-es/heroes/",
     "overwatch:fr-fr": "https://overwatch.blizzard.com/fr-fr/heroes/",
@@ -77,7 +78,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "wrecking-ball": "Wrecking Ball",
       "wuyang": "Wuyang",
       "zarya": "Zarya",
-      "zenyatta": "Zenyatta"
+      "zenyatta": "Zenyatta",
+      "hudson": "Hudson"
     },
     "es-es": {
       "doctrine": "Doctrine",
@@ -133,7 +135,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "wrecking-ball": "Wrecking Ball",
       "wuyang": "Wuyang",
       "zarya": "Zarya",
-      "zenyatta": "Zenyatta"
+      "zenyatta": "Zenyatta",
+      "hudson": "Hudson"
     },
     "fr-fr": {
       "doctrine": "Doctrine",
@@ -189,7 +192,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "winston": "Winston",
       "wuyang": "Wuyang",
       "zarya": "Zarya",
-      "zenyatta": "Zenyatta"
+      "zenyatta": "Zenyatta",
+      "hudson": "Hudson"
     },
     "es-mx": {
       "doctrine": "Doctrine",
@@ -245,7 +249,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "wrecking-ball": "Wrecking Ball",
       "wuyang": "Wuyang",
       "zarya": "Zarya",
-      "zenyatta": "Zenyatta"
+      "zenyatta": "Zenyatta",
+      "hudson": "Hudson"
     },
     "de-de": {
       "doctrine": "Doctrine",
@@ -301,7 +306,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "wrecking-ball": "Wrecking Ball",
       "wuyang": "Wuyang",
       "zarya": "Zarya",
-      "zenyatta": "Zenyatta"
+      "zenyatta": "Zenyatta",
+      "hudson": "Hudson"
     },
     "ko-kr": {
       "doctrine": "독트린",
@@ -357,7 +363,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "pharah": "파라",
       "freja": "프레야",
       "hanzo": "한조",
-      "hazard": "해저드"
+      "hazard": "해저드",
+      "hudson": "허드슨"
     },
     "pt-br": {
       "doctrine": "Doctrine",
@@ -413,7 +420,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "wrecking-ball": "Wrecking Ball",
       "wuyang": "Wuyang",
       "zarya": "Zarya",
-      "zenyatta": "Zenyatta"
+      "zenyatta": "Zenyatta",
+      "hudson": "Hudson"
     },
     "ja-jp": {
       "doctrine": "ドクトリン",
@@ -469,7 +477,65 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "reaper": "リーパー",
       "lucio": "ルシオ",
       "wrecking-ball": "レッキング・ボール",
-      "roadhog": "ロードホッグ"
+      "roadhog": "ロードホッグ",
+      "hudson": "ハドソン"
+    },
+    "zh-cn": {
+      "hudson": "哈德逊",
+      "doctrine": "血律",
+      "dmon": "D.Mon",
+      "shion": "死怨",
+      "sierra": "西拉",
+      "anran": "安燃",
+      "emre": "埃姆雷",
+      "mizuki": "瑞稀",
+      "domina": "金驭",
+      "vendetta": "斩仇",
+      "wuyang": "无漾",
+      "freja": "弗蕾娅",
+      "ashe": "艾什",
+      "ana": "安娜",
+      "orisa": "奥丽莎",
+      "baptiste": "巴蒂斯特",
+      "hanzo": "半藏",
+      "bastion": "堡垒",
+      "brigitte": "布丽吉塔",
+      "zarya": "查莉娅",
+      "zenyatta": "禅雅塔",
+      "dva": "D.VA",
+      "pharah": "法老之鹰",
+      "widowmaker": "黑百合",
+      "sombra": "黑影",
+      "hazard": "骇灾",
+      "echo": "回声",
+      "cassidy": "卡西迪",
+      "junkrat": "狂鼠",
+      "ramattra": "拉玛刹",
+      "reinhardt": "莱因哈特",
+      "tracer": "猎空",
+      "lucio": "卢西奥",
+      "roadhog": "路霸",
+      "mauga": "毛加",
+      "mei": "美",
+      "doomfist": "末日铁拳",
+      "moira": "莫伊拉",
+      "wrecking-ball": "破坏球",
+      "lifeweaver": "生命之梭",
+      "soldier-76": "士兵：76",
+      "reaper": "死神",
+      "sojourn": "索杰恩",
+      "venture": "探奇",
+      "mercy": "天使",
+      "torbjorn": "托比昂",
+      "winston": "温斯顿",
+      "kiriko": "雾子",
+      "sigma": "西格玛",
+      "illari": "伊拉锐",
+      "genji": "源氏",
+      "junker-queen": "渣客女王",
+      "symmetra": "秩序之光",
+      "juno": "朱诺",
+      "jetpack-cat": "飞天猫"
     }
   },
   "valorant": {
@@ -502,7 +568,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "viper": "Viper",
       "vyse": "Vyse",
       "waylay": "Waylay",
-      "yoru": "Yoru"
+      "yoru": "Yoru",
+      "hush": "Hush"
     },
     "es-es": {
       "astra": "Astra",
@@ -533,7 +600,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "viper": "Viper",
       "vyse": "Vyse",
       "waylay": "Waylay",
-      "yoru": "Yoru"
+      "yoru": "Yoru",
+      "hush": "Hush"
     },
     "ja-jp": {
       "kay-o": "KAY/O",
@@ -564,7 +632,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "miks": "ミクス",
       "yoru": "ヨル",
       "raze": "レイズ",
-      "reyna": "レイナ"
+      "reyna": "レイナ",
+      "hush": "ハッシュ"
     },
     "pt-br": {
       "astra": "Astra",
@@ -595,7 +664,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "viper": "Viper",
       "vyse": "Vyse",
       "waylay": "Waylay",
-      "yoru": "Yoru"
+      "yoru": "Yoru",
+      "hush": "Hush"
     },
     "fr-fr": {
       "astra": "Astra",
@@ -626,7 +696,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "viper": "Viper",
       "vyse": "Vyse",
       "waylay": "Waylay",
-      "yoru": "Yoru"
+      "yoru": "Yoru",
+      "hush": "Hush"
     },
     "en-us": {
       "astra": "Astra",
@@ -657,7 +728,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "viper": "Viper",
       "vyse": "Vyse",
       "waylay": "Waylay",
-      "yoru": "Yoru"
+      "yoru": "Yoru",
+      "hush": "Hush"
     },
     "de-de": {
       "astra": "Astra",
@@ -688,7 +760,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "viper": "Viper",
       "vyse": "Vyse",
       "waylay": "Waylay",
-      "yoru": "Yoru"
+      "yoru": "Yoru",
+      "hush": "Hush"
     },
     "ko-kr": {
       "gekko": "게코",
@@ -719,7 +792,8 @@ export const officialGameNames: Record<string, Partial<Record<string, Record<str
       "tejo": "테호",
       "fade": "페이드",
       "phoenix": "피닉스",
-      "harbor": "하버"
+      "harbor": "하버",
+      "hush": "허시"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "source": "Overwatch official hero pages (es-MX)",
-  "updatedAt": "2026-10-19T15:56:51.976Z",
+  "updatedAt": "2026-12-10T00:00:00Z",
   "heroes": [
     {
       "key": "anran",
@@ -26,7 +26,7 @@
       "majorPerks": [
         {
           "name": "Mecha corta",
-          "description": "Impactar a un enemigo con Carga infernal reduce su tiempo de reutilización en 1.5 segundos.",
+          "description": "Impactar a un enemigo con Carga infernal reduce su tiempo de reutilización en 1 segundo.",
           "icon": "assets/perks/anran_major_01_short-fuse.webp"
         },
         {
@@ -55,7 +55,7 @@
         },
         {
           "name": "Cañón doble",
-          "description": "Repeler a un enemigo con Escopeta de dos cañones te permite usarla una vez más dentro de 2 segundos.",
+          "description": "Repeler a un enemigo con la Escopeta de dos cañones te permite usarla una vez más dentro de un plazo de 2 segundos.",
           "icon": "assets/perks/ashe_minor_02_double-barreled.webp"
         }
       ],
@@ -89,12 +89,12 @@
         },
         {
           "name": "¿Pero qué demonios?",
-          "description": "Durante 3 s después de que Escopeta de dos cañones te haga salir volando, Apuntar te otorga un 20% de velocidad de ataque y ralentiza la velocidad de la caída. Si Escopeta de dos cañones no inflige ningún daño, restablece 3 s de su tiempo de reutilización. ",
+          "description": "Durante 3 s después de que Escopeta de dos cañones te haga salir volando, Apuntar te otorga un 20% de velocidad de ataque y ralentiza la velocidad de la caída. Si Escopeta de dos cañones no inflige ningún daño, restablece 3 s de su tiempo de reutilización.",
           "icon": "assets/perks/ashe_stadium_04_what-in-tarnation.webp"
         },
         {
           "name": "Calamidad",
-          "description": "Usar Escopeta de dos cañones restaura munición equivalente al 25% de tu munición máxima. Los disparos restaurados aplican quemadura, lo que inflige 40 de daño durante 3 s.",
+          "description": "Usar Escopeta de dos cañones restaura munición equivalente al 25% de tu munición máxima. Los disparos restaurados aplican quemadura, lo que inflige 40 de daño durante 3 s.",
           "icon": "assets/perks/ashe_stadium_05_calamity.webp"
         },
         {
@@ -104,12 +104,12 @@
         },
         {
           "name": "A fuego lento",
-          "description": "Mientras usas la mira, el daño crítico quema a los enemigos y les inflige 20% de daño adicional durante 3 s.",
+          "description": "Mientras usas la mira, el daño crítico quema a los enemigos y les inflige 20% de daño adicional durante 3 s.",
           "icon": "assets/perks/ashe_stadium_07_slow-burn.webp"
         },
         {
           "name": "Bum controlado",
-          "description": "Después de arrojar Dinamita, reactivar la habilidad provoca que explote tras 0.5 s. La Dinamita que explota en el aire sigue quemando durante 1 s más.",
+          "description": "Después de arrojar Dinamita, reactivar la habilidad provoca que explote tras 0.5 s. La Dinamita que explota en el aire sigue quemando durante 1 s más.",
           "icon": "assets/perks/ashe_stadium_08_controlled-boom.webp"
         },
         {
@@ -129,7 +129,7 @@
         },
         {
           "name": "Inmovilizador B.O.B.",
-          "description": "Habilidad: Después de que B.O.B. carga, vuelve a activar la habilidad máxima para que cargue de nuevo. (Tiempo de reutilización de 3 s).­ Las eliminaciones restablecen el tiempo de reutilización y agregan 2 s a la duración de B.O.B..",
+          "description": "Habilidad: Después de que B.O.B. carga, vuelve a activar la habilidad máxima para que cargue de nuevo. (Tiempo de reutilización de 3 s). Las eliminaciones restablecen el tiempo de reutilización y agregan 2 s a la duración de B.O.B..",
           "icon": "assets/perks/ashe_stadium_12_pinbob.webp"
         }
       ]
@@ -187,7 +187,7 @@
         },
         {
           "name": "Arre",
-          "description": "Después de usar Voltereta de combate, Cassidy obtiene un 60% más de velocidad de movimiento que decae durante 1.5 segundos.",
+          "description": "Después de usar Voltereta de combate, Cassidy obtiene un 45% más de velocidad de movimiento que decae durante 2 segundos.",
           "icon": "assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png"
         }
       ],
@@ -206,7 +206,7 @@
       "stadiumPowers": [
         {
           "name": "Desenfunde rápido",
-          "description": "Después de usar Voltereta de combate, el siguiente disparo de Pacificador puede apuntar automáticamente dentro de 15 m mientras se carga el tiempo de reutilización.",
+          "description": "Después de usar Voltereta de combate, el siguiente disparo de Pacificador puede apuntar automáticamente dentro de 15 m mientras se carga el tiempo de reutilización.",
           "icon": "assets/perks/cassidy_stadium_01_quick-draw.webp"
         },
         {
@@ -216,12 +216,12 @@
         },
         {
           "name": "En el blanco",
-          "description": "Los impactos y los impactos críticos de Granada aturdidora reducen 2 s el tiempo de reutilización de Voltereta de combate.",
+          "description": "Los impactos y los impactos críticos de Granada aturdidora reducen 2 s el tiempo de reutilización de Voltereta de combate.",
           "icon": "assets/perks/cassidy_stadium_03_bullseye.webp"
         },
         {
           "name": "Aturdimiento rápido",
-          "description": "Cuando empiezas una Voltereta de combate, sueltas una Granada aturdidora.­ La duración del entorpecimiento de Granada aturdidora aumenta un 25%.",
+          "description": "Cuando empiezas una Voltereta de combate, sueltas una Granada aturdidora. La duración del entorpecimiento de Granada aturdidora aumenta un 25%.",
           "icon": "assets/perks/cassidy_stadium_04_think-flasht.webp"
         },
         {
@@ -241,22 +241,22 @@
         },
         {
           "name": "Explosión de bombardeo",
-          "description": "La primera vez que te quedes sin munición durante Vaciar el cargador, recargas de inmediato y sigues disparando con 60% de daño reducido.",
+          "description": "La primera vez que te quedes sin munición durante Vaciar el cargador, recargas de inmediato y sigues disparando con 50% de daño reducido.",
           "icon": "assets/perks/cassidy_stadium_08_barrage-blastin.webp"
         },
         {
           "name": "Bala de plata",
-          "description": "Vaciar el cargador se reemplaza con Habilidad: Dispara un disparo perforante de Pacificador que inflige 50 de daño adicional durante 2.5 s. El tiempo de reutilización se restablece al usar una habilidad o un artefacto. ",
+          "description": "Vaciar el cargador se reemplaza con Habilidad: Dispara un disparo perforante de Pacificador que inflige 60 de daño adicional durante 2.5 s. El tiempo de reutilización se restablece al usar una habilidad o un artefacto.",
           "icon": "assets/perks/cassidy_major_02_silver-bullet.webp"
         },
         {
           "name": "El más rápido del oeste",
-          "description": "Infligir daño con Pacificador te otorga un 1% de velocidad de movimiento durante 5 s. Este efecto se acumula hasta 15 veces. Si alcanzas el máximo de acumulaciones, obtienes un 10% de reducción de daño.",
+          "description": "Infligir daño con Pacificador te otorga un 1% de velocidad de movimiento durante 5 s. Este efecto se acumula hasta 15 veces. Si alcanzas el máximo de acumulaciones, obtienes un 10% de reducción de daño.",
           "icon": "assets/perks/cassidy_stadium_10_buck-wild.webp"
         },
         {
           "name": "Voltereta de barril",
-          "description": "Voltereta de combate te lleva 50% más lejos e inflige 65 de daño a los enemigos. ",
+          "description": "Voltereta de combate te lleva 50% más lejos e inflige 65 de daño a los enemigos.",
           "icon": "assets/perks/cassidy_stadium_11_barrel-roll.webp"
         },
         {
@@ -295,7 +295,7 @@
         },
         {
           "name": "Aceleración concentrada",
-          "description": "El alcance de Rayo de concentración aumenta 8 metros y la velocidad de movimiento aumenta un 25% cuando está activo.",
+          "description": "El alcance de Rayo de concentración aumenta 8 metros y la velocidad de movimiento aumenta un 20% cuando está activo.",
           "icon": "assets/perks/echo_minor_01_focused-rush.webp"
         }
       ],
@@ -318,7 +318,7 @@
         },
         {
           "name": "Mejora de agilidad",
-          "description": "La bonificación de velocidad de movimiento de Bláster de drenaje aumenta un 20% cuando no está disparando.",
+          "description": "La bonificación de velocidad de movimiento de Bláster de drenaje aumenta un 15% cuando no está disparando.",
           "icon": "assets/perks/emre_minor_02_enhanced-agility.webp"
         }
       ],
@@ -349,7 +349,7 @@
       "minorPerks": [
         {
           "name": "Bombardeo despiadado",
-          "description": "Los impactos directos con Apuntar te devuelven 5 de munición de saetas de carga automática.",
+          "description": "Los impactos directos con Apuntar te devuelven 5 saetas de carga automática.",
           "icon": "assets/perks/freja_minor_01_relentless-barrage.webp"
         },
         {
@@ -388,12 +388,12 @@
         },
         {
           "name": "Ciclón",
-          "description": "Cuando usas Corriente, disparas en la dirección de tu mira una saeta de ­ Apuntar que inflige un 25% menos de daño de explosión.",
+          "description": "Cuando usas Corriente, disparas en la dirección de tu mira una saeta de Apuntar que inflige un 25% menos de daño de explosión.",
           "icon": "assets/perks/freja_stadium_04_cyclone.webp"
         },
         {
           "name": "Rendimiento máximo",
-          "description": "+20% de altura de Corriente­ Mientras disparas la Ballesta de alta repetición, tu velocidad de caída se reduce un 80%.­ Mientras estás en el aire, obtienes un 20% más de velocidad de movimiento.",
+          "description": "+20% de altura de Corriente Mientras disparas la Ballesta de alta repetición, tu velocidad de caída se reduce un 80%. Mientras estás en el aire, obtienes un 20% más de velocidad de movimiento.",
           "icon": "assets/perks/freja_stadium_05_peak-performance.webp"
         },
         {
@@ -408,12 +408,12 @@
         },
         {
           "name": "Recolectora",
-          "description": "Durante 2 s después de usar Aceleración, los impactos con la Ballesta de alta repetición te sanan un 4% de tu salud máxima. ",
+          "description": "Durante 2 s después de usar Aceleración, los impactos con la Ballesta de alta repetición te sanan un 4% de tu salud máxima.",
           "icon": "assets/perks/freja_stadium_08_forager.webp"
         },
         {
           "name": "Mini boleadora",
-          "description": "Después de usar Corriente, el siguiente Apuntar desde el aire dispara en su lugar una mini Boleadora que no atrae y tiene una efectividad reducida de 40%.",
+          "description": "Después de usar Corriente, el siguiente Apuntar desde el aire dispara en su lugar una mini Boleadora que no atrae y tiene una efectividad reducida de 50%.",
           "icon": "assets/perks/freja_stadium_09_lille-f-lde.webp"
         },
         {
@@ -470,7 +470,7 @@
       "stadiumPowers": [
         {
           "name": "Shuriken sagrado",
-          "description": "+50% de velocidad de proyectil de disparo principal de Shuriken.­ El disparo principal de Shuriken lanza 2 Shuriken adicionales que no consumen munición.",
+          "description": "+50% de velocidad de proyectil de disparo principal de Shuriken. El disparo principal de Shuriken lanza 2 Shuriken adicionales que no consumen munición.",
           "icon": "assets/perks/genji_stadium_01_sacred-shuriken.webp"
         },
         {
@@ -485,7 +485,7 @@
         },
         {
           "name": "Fauces de sierpe",
-          "description": "Después de infligir daño de Shuriken, tu siguiente Golpe ágil obtiene 10% de daño y 5% de alcance, que se acumula hasta 5 veces.",
+          "description": "Después de infligir daño de Shuriken, tu siguiente Golpe ágil obtiene 15% de daño y 5% de alcance, que se acumula hasta 5 veces.",
           "icon": "assets/perks/genji_stadium_04_wyrm-s-maw.webp"
         },
         {
@@ -510,7 +510,7 @@
         },
         {
           "name": "Ciberdesvío",
-          "description": "+200% de velocidad de proyectil desviado.­ Desvía automáticamente los proyectiles hacia los enemigos. Durante los primeros 0.3 s de Desviar, los golpes desviados infligirán 50% de daño crítico adicional.",
+          "description": "+200% de velocidad de proyectil desviado. Desvía automáticamente los proyectiles hacia los enemigos. Durante los primeros 0.3 s de Desviar, los golpes desviados infligirán 50% de daño crítico adicional.",
           "icon": "assets/perks/genji_stadium_09_deflect-o-bot.webp"
         },
         {
@@ -525,7 +525,7 @@
         },
         {
           "name": "Espíritu de Sojiro",
-          "description": "+1 s de duración de Desviar­ Desviar ahora desvía los ataques de ambos lados.",
+          "description": "+1 s de duración de Desviar Desviar ahora desvía los ataques de ambos lados.",
           "icon": "assets/perks/genji_stadium_12_spirit-of-sojiro.webp"
         }
       ]
@@ -561,6 +561,41 @@
           "name": "Flechas desperdigantes",
           "description": "Tras el primer rebote, Tormenta de flechas se divide en 5 disparos que infligen un 33% del daño y rebotan una vez más.",
           "icon": "assets/perks/hanzo_major_02_scatter-arrows.webp"
+        }
+      ],
+      "stadiumPowers": []
+    },
+    {
+      "key": "hudson",
+      "name": "Hudson",
+      "role": "damage",
+      "subrole": "specialist",
+      "portrait": "assets/heroes/hudson.png",
+      "gamemodes": [
+        "quickplay"
+      ],
+      "minorPerks": [
+        {
+          "name": "Protección contra tormentas",
+          "description": "La duración de Impermeable se extiende 1 segundo más.",
+          "icon": "assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png"
+        },
+        {
+          "name": "Interceptación",
+          "description": "Los suministros de salud restauran 30 de salud adicional y revelan a los enemigos que los recogen.",
+          "icon": "assets/perks/hudson_minorPerks_4ea131615c69dd3c.png"
+        }
+      ],
+      "majorPerks": [
+        {
+          "name": "Recarga estática",
+          "description": "Convierte 100 de salud en escudo. Los impactos de Golpiza regeneran 75 de escudo durante 2 segundos.",
+          "icon": "assets/perks/hudson_majorPerks_86414236a2cc3198.png"
+        },
+        {
+          "name": "Nocaut",
+          "description": "Las eliminaciones restauran el tiempo de reutilización de Golpiza.",
+          "icon": "assets/perks/hudson_majorPerks_ababb7ef23918d85.png"
         }
       ],
       "stadiumPowers": []
@@ -675,7 +710,7 @@
       "minorPerks": [
         {
           "name": "Pista de hielo",
-          "description": "Los aliados que están en el área de Ventisca obtienen un 25% más de velocidad de movimiento y recuperan 50 de salud por segundo.",
+          "description": "Los aliados que están en el área de Ventisca obtienen un 20% más de velocidad de movimiento y recuperan 50 de salud por segundo.",
           "icon": "assets/perks/mei_minor_01_skating-rink.webp"
         },
         {
@@ -699,7 +734,7 @@
       "stadiumPowers": [
         {
           "name": "Permahielo",
-          "description": "Por cada 1% de tu poder de habilidad, obtienes 0.5 más de vida máxima.  ",
+          "description": "Por cada 1% de tu poder de habilidad, obtienes 0.5 más de vida máxima.",
           "icon": "assets/perks/mei_stadium_01_permafrost.webp"
         },
         {
@@ -709,7 +744,7 @@
         },
         {
           "name": "Ampliación endotérmica",
-          "description": "El alcance del disparo primario de Bláster endotérmico aumenta 6 m.",
+          "description": "El alcance del disparo primario de Bláster endotérmico aumenta 6 m.",
           "icon": "assets/perks/mei_stadium_03_extendothermics.webp"
         },
         {
@@ -719,7 +754,7 @@
         },
         {
           "name": "Vuelo de bolas de nieve",
-          "description": "Habilidad: Al saltar en el aire, se crea un gran pilar de Muro de hielo debajo de ti.\n(Tiempo de reutilización de 12 segundos).",
+          "description": "Habilidad: Al saltar en el aire, se crea un gran pilar de Muro de hielo debajo de ti. (Tiempo de reutilización de 12 segundos).",
           "icon": "assets/perks/mei_stadium_05_snowball-flight.webp"
         },
         {
@@ -874,7 +909,7 @@
         },
         {
           "name": "Espectro latente",
-          "description": "Salir de Forma espectral te otorga un 30% de velocidad de movimiento durante 2 segundos.",
+          "description": "Salir de Forma espectral te otorga un 20% de velocidad de movimiento durante 2 segundos.",
           "icon": "assets/perks/reaper_minor_02_lingering-wraith.webp"
         }
       ],
@@ -886,7 +921,7 @@
         },
         {
           "name": "Dedo en el gatillo",
-          "description": "Reestablece el tiempo de reutilización de Gatillos extremos al usar una habilidad o recargar.",
+          "description": "Reestablece el tiempo de reutilización de Gatillos extremos al usar una habilidad.",
           "icon": "assets/perks/reaper_major_02_trigger-finger.webp"
         }
       ],
@@ -903,22 +938,22 @@
         },
         {
           "name": "Liberación de muerte",
-          "description": "Después de usar Paso sombrío, lanzas Liberación de almas durante 1.5 s con daño reducido un 50%.",
+          "description": "Después de usar Paso sombrío, lanzas Liberación de almas durante 1.5 s con daño reducido un 50%.",
           "icon": "assets/perks/reaper_stadium_03_death-step.webp"
         },
         {
           "name": "Paso estrangulador",
-          "description": "15% más de velocidad de lanzamiento de Paso sombrío.­ Después de usar Paso sombrío, duplicas tu robo de vida durante 3 s.",
+          "description": "15% más de velocidad de lanzamiento de Paso sombrío. Después de usar Paso sombrío, duplicas tu robo de vida durante 3 s.",
           "icon": "assets/perks/reaper_stadium_04_strangle-step.webp"
         },
         {
           "name": "Espíritu exterminador",
-          "description": "Las eliminaciones reducen el tiempo de reutilización­ de Forma espectral 50% y el de Paso sombrío 100%.",
+          "description": "Las eliminaciones reducen el tiempo de reutilización de Forma espectral 50% y el de Paso sombrío 100%.",
           "icon": "assets/perks/reaper_stadium_05_spirited-to-slay.webp"
         },
         {
           "name": "Desangrar",
-          "description": "Gatillos extremos inflige 30 de daño adicional durante 3 s a los enemigos en el aire y a los enemigos a más de 8 m de distancia.",
+          "description": "Gatillos extremos inflige 30 de daño adicional durante 3 s a los enemigos en el aire y a los enemigos a más de 8 m de distancia.",
           "icon": "assets/perks/reaper_stadium_06_bloodletters.webp"
         },
         {
@@ -933,12 +968,12 @@
         },
         {
           "name": "Muro de la vida y la muerte",
-          "description": "En Forma espectral, te vuelves un 50% más grande y bloqueas proyectiles mientras curas a todos los otros aliados en un radio de 6 m por 35 cada segundo.",
+          "description": "En Forma espectral, te vuelves un 50% más grande y bloqueas proyectiles mientras curas a todos los otros aliados en un radio de 6 m por 35 cada segundo.",
           "icon": "assets/perks/reaper_stadium_09_wall-of-life-and-death.webp"
         },
         {
           "name": "Fiesta de la cosecha",
-          "description": "Los impactos de Escopeta infernal tienen un 20% de probabilidad de generar un Globo de alma. Al recogerlo, restaura 15% de vida, 15% de munición y otorga un aumento de 15% de velocidad de movimiento durante 3 s.",
+          "description": "Los impactos de Escopeta infernal tienen un 20% de probabilidad de generar un Globo de alma. Al recogerlo, restaura 15% de vida, 15% de munición y otorga un aumento de 15% de velocidad de movimiento durante 3 s.",
           "icon": "assets/perks/reaper_stadium_10_harvest-fest.webp"
         },
         {
@@ -948,7 +983,7 @@
         },
         {
           "name": "Alas espantosas",
-          "description": "Mientras usas Forma espectral, obtienes la capacidad de volar.­ En el aire, Salta para planear.",
+          "description": "Mientras usas Forma espectral, obtienes la capacidad de volar. En el aire, Salta para planear.",
           "icon": "assets/perks/reaper_stadium_12_wretched-wings.webp"
         }
       ]
@@ -1000,7 +1035,7 @@
       "minorPerks": [
         {
           "name": "Pleno vuelo",
-          "description": "Aumenta un 25% el alcance de vuelo y enganche de Dron de anclaje.",
+          "description": "Aumenta un 20% el alcance de vuelo y enganche de Dron de anclaje.",
           "icon": "assets/perks/sierra_minor_01_full-flight.webp"
         },
         {
@@ -1053,7 +1088,7 @@
         },
         {
           "name": "Propulsores dobles",
-          "description": "Deslizamiento impulsor obtiene una carga adicional y su salto cambia a un movimiento lateral.",
+          "description": "Deslizamiento impulsor obtiene una carga adicional y su salto cambia a un movimiento lateral. Aumenta el tiempo de reutilización en 2 segundos.",
           "icon": "assets/perks/sojourn_major_02_dual-thrusters.webp"
         }
       ],
@@ -1065,7 +1100,7 @@
         },
         {
           "name": "Ciclo conmocionante",
-          "description": "Infligir daño con Disparo cargado restituye hasta un 35% de los tiempos de reutilización de tus habilidades según la carga gastada de Cañón de riel.",
+          "description": "Infligir daño con Disparo cargado restituye hasta un 35% de los tiempos de reutilización de tus habilidades según la carga gastada de Cañón de riel.",
           "icon": "assets/perks/sojourn_stadium_02_commotion-cycle.webp"
         },
         {
@@ -1080,17 +1115,17 @@
         },
         {
           "name": "Propulsores potenciados",
-          "description": "+1 s de duración de Deslizamiento impulsor.­ Las eliminaciones restablecen el tiempo de reutilización de Deslizamiento impulsor. ",
+          "description": "+1 s de duración de Deslizamiento impulsor. Las eliminaciones restablecen el tiempo de reutilización de Deslizamiento impulsor.",
           "icon": "assets/perks/sojourn_stadium_05_fine-tuned-thrusters.webp"
         },
         {
           "name": "Patada perforante",
-          "description": "+50% de velocidad de Deslizamiento impulsor. Durante Deslizamiento impulsor, obtienes un 25% de reducción de daño e infliges 75 de daño a los enemigos cercanos.",
+          "description": "+50% de velocidad de Deslizamiento impulsor. Durante Deslizamiento impulsor, obtienes un 25% de reducción de daño e infliges 85 de daño a los enemigos cercanos.",
           "icon": "assets/perks/sojourn_stadium_06_drill-kick.webp"
         },
         {
           "name": "Disparo pegajoso",
-          "description": "Disparo disruptivo puede pegarse a los enemigos. Los Disparos disruptivos que se pegan infligen un 25% menos de daño.",
+          "description": "Disparo disruptivo puede pegarse a los enemigos. Los Disparos disruptivos que se pegan infligen un 10% menos de daño.",
           "icon": "assets/perks/sojourn_stadium_07_hard-stuck.webp"
         },
         {
@@ -1105,7 +1140,7 @@
         },
         {
           "name": "Réplica",
-          "description": "Los impactos críticos o cargados por completo de Disparo cargado activan una explosión que inflige un 50% de daño a otros enemigos cercanos.",
+          "description": "Los impactos críticos o cargados por completo de Disparo cargado activan una explosión que inflige un 60% de daño a otros enemigos cercanos.",
           "icon": "assets/perks/sojourn_stadium_10_aftershock.webp"
         },
         {
@@ -1145,7 +1180,7 @@
       "majorPerks": [
         {
           "name": "A toda marcha",
-          "description": "La velocidad de movimiento de Sprint aumenta gradualmente hasta un 25% durante 2 segundos.",
+          "description": "La velocidad de movimiento de Sprint aumenta gradualmente hasta un 20% durante 1.5 segundos.",
           "icon": "assets/perks/soldier-76_major_01_full-stride.webp"
         },
         {
@@ -1157,7 +1192,7 @@
       "stadiumPowers": [
         {
           "name": "Supervisor",
-          "description": "Después de usar Cohete Helix, se activa Visor táctico durante 0.5 s.",
+          "description": "Después de usar Cohete Helix, se activa Visor táctico durante 0.5 s.",
           "icon": "assets/perks/soldier-76_stadium_01_super-visor.webp"
         },
         {
@@ -1167,7 +1202,7 @@
         },
         {
           "name": "Corre y dispara",
-          "description": "Disparar Rifle de pulso y usar habilidades no interrumpe Sprint. ­ Infligir daño durante Sprint otorga un 1% de velocidad de movimiento de Sprint y robo de vida durante 5 s, hasta 25%.",
+          "description": "Disparar Rifle de pulso y usar habilidades no interrumpe Sprint. Infligir daño durante Sprint otorga un 1% de velocidad de movimiento de Sprint y robo de vida durante 5 s, hasta 25%.",
           "icon": "assets/perks/soldier-76_stadium_03_run-and-gun.webp"
         },
         {
@@ -1192,7 +1227,7 @@
         },
         {
           "name": "Nube de aura",
-          "description": "+40% de radio de Campo biótico.­ Los enemigos dentro de tu Campo biótico reciben un daño equivalente al 100% de su sanación.",
+          "description": "+40% de radio de Campo biótico. Los enemigos dentro de tu Campo biótico reciben un daño equivalente al 100% de su sanación.",
           "icon": "assets/perks/soldier-76_stadium_08_aura-cloud.webp"
         },
         {
@@ -1207,12 +1242,12 @@
         },
         {
           "name": "En primera línea",
-          "description": "Los aliados que están dentro del alcance de tu Campo biótico cuando este aparece obtienen una salud excedente equivalente al 25% de tu vida máxima durante 2 s.",
+          "description": "Los aliados que están dentro del alcance de tu Campo biótico cuando este aparece obtienen una salud excedente equivalente al 25% de tu vida máxima durante 2 s.",
           "icon": "assets/perks/soldier-76_stadium_11_frontliners.webp"
         },
         {
           "name": "Blanco biótico",
-          "description": "Dentro de Campo biótico, obtienes 50% de carga de habilidad máxima más y los impactos críticos restauran un 20% de munición máxima y prolongan la duración de Campo biótico en 0.5 s, hasta un máximo de 5 s.",
+          "description": "Dentro de Campo biótico, obtienes 50% de carga de habilidad máxima más y los impactos críticos restauran un 20% de munición máxima y prolongan la duración de Campo biótico en 0.5 s, hasta un máximo de 5 s.",
           "icon": "assets/perks/soldier-76_stadium_12_biotic-bullseye.webp"
         }
       ]
@@ -1300,7 +1335,7 @@
       "minorPerks": [
         {
           "name": "Martillo presto",
-          "description": "Se mueve un 20% más rápido cuando tiene equipado Martillo forjador.",
+          "description": "Se mueve un 15% más rápido cuando tiene equipado Martillo forjador.",
           "icon": "assets/perks/torbjorn_minor_01_hammer-time.webp"
         },
         {
@@ -1312,7 +1347,7 @@
       "majorPerks": [
         {
           "name": "Pernos de anclaje",
-          "description": "El alcance de lanzamiento de Desplegar torreta aumenta un 25% y ahora puede adherirse a paredes y techos.",
+          "description": "El alcance de lanzamiento de Desplegar torreta aumenta un 25% y ahora la torreta puede adherirse a paredes y techos.",
           "icon": "assets/perks/torbjorn_major_01_5f3ae1fcd2f9a78a.png"
         },
         {
@@ -1329,12 +1364,12 @@
         },
         {
           "name": "Sauna sueco",
-          "description": "Núcleo de magma restaura una cantidad de salud equivalente a un 50% del daño de Núcleo de magma cada 1 s.",
+          "description": "Núcleo de magma restaura una cantidad de salud equivalente a un 50% del daño de Núcleo de magma cada 1 s.",
           "icon": "assets/perks/torbjorn_stadium_02_swedish-sauna.webp"
         },
         {
           "name": "Magmini",
-          "description": "Durante Sobrecarga, obtienes 2 de munición de Núcleo de magma con un 66% menos de daño y duración.",
+          "description": "Durante Sobrecarga, obtienes 2 de munición de Núcleo de magma con un 66% menos de daño y duración.",
           "icon": "assets/perks/torbjorn_stadium_03_magmini.webp"
         },
         {
@@ -1349,17 +1384,17 @@
         },
         {
           "name": "Forjado en fuego",
-          "description": "Mientras Sobrecarga está activa, cada golpe de Martillo forjador explota, lo que inflige daño adicional equivalente a un 10% de tu vida máxima en un radio de 3 m.",
+          "description": "Mientras Sobrecarga está activa, cada golpe de Martillo forjador explota, lo que inflige daño adicional equivalente a un 10% de tu vida máxima en un radio de 3 m.",
           "icon": "assets/perks/torbjorn_stadium_06_forged-in-fire.webp"
         },
         {
           "name": "Señor enano",
-          "description": "Sobrecarga otorga a los aliados en un radio de 5 m una cantidad de salud excedente equivalente a un 50% de la salud excedente de Sobrecarga y un 10% de velocidad de ataque.",
+          "description": "Sobrecarga otorga a los aliados en un radio de 5 m una cantidad de salud excedente equivalente a un 50% de la salud excedente de Sobrecarga y un 10% de velocidad de ataque.",
           "icon": "assets/perks/torbjorn_stadium_07_dwarlord.webp"
         },
         {
           "name": "Remachástico",
-          "description": "Cada 5.º disparo de Remachadora lanza tu disparo principal y tu disparo secundario a la vez. El disparo adicional inflige un 10% menos de daño.",
+          "description": "Cada 5.º disparo de Remachadora lanza tu disparo principal y tu disparo secundario a la vez. El disparo adicional inflige un 10% menos de daño.",
           "icon": "assets/perks/torbjorn_stadium_08_riveting.webp"
         },
         {
@@ -1369,7 +1404,7 @@
         },
         {
           "name": "Lanzamiento de martillo",
-          "description": "Habilidad: Mientras Martillo forjador está equipado, usa el disparo secundario para lanzarlo. Tiene 200% de eficacia contra torretas y aliados.­ (Tiempo de reutilización de 2s).",
+          "description": "Habilidad: Mientras Martillo forjador está equipado, usa el disparo secundario para lanzarlo. Tiene 200% de eficacia contra torretas y aliados. (Tiempo de reutilización de 2s).",
           "icon": "assets/perks/torbjorn_stadium_10_hammer-throw.webp"
         },
         {
@@ -1379,7 +1414,7 @@
         },
         {
           "name": "Marcado",
-          "description": "El daño de Torreta marca a los enemigos durante 8 s. Aumenta un 25% el robo de vida de arma y un 15% el daño de arma contra los enemigos marcados.",
+          "description": "El daño de Torreta marca a los enemigos durante 8 s. Aumenta un 25% el robo de vida de arma y un 15% el daño de arma contra los enemigos marcados.",
           "icon": "assets/perks/torbjorn_stadium_12_clocked.webp"
         }
       ]
@@ -1518,12 +1553,12 @@
       "stadiumPowers": [
         {
           "name": "Arremetida desenfrenada",
-          "description": "Las acumulaciones máximas de Arremetida aumentan en 1 cada 2 eliminaciones, hasta un máximo de 3.",
+          "description": "Las acumulaciones máximas de Arremetida aumentan en 1 cada 3 eliminaciones, hasta un máximo de 3.",
           "icon": "assets/perks/vendetta_stadium_01_rampant-onslaught.webp"
         },
         {
           "name": "Furia perpetua",
-          "description": "Cuando te eliminan, en vez de morir sufres entorpecimiento e impides que tus aliados se curen. Además, obtienes salud excedente equivalente a tu vida máxima que se reduce con el tiempo y duplicas tus acumulaciones de Arremetida y robo de vida. ­ (Tiempo de reutilización de 90 s).",
+          "description": "Cuando te eliminan, en vez de morir sufres entorpecimiento e impides que tus aliados se curen. Además, obtienes salud excedente equivalente a tu vida máxima que se reduce con el tiempo y duplicas tus acumulaciones de Arremetida y robo de vida. (Tiempo de reutilización de 90 s).",
           "icon": "assets/perks/vendetta_stadium_02_undying-fury.webp"
         },
         {
@@ -1538,7 +1573,7 @@
         },
         {
           "name": "Núcleo desafiante",
-          "description": "La energía de Postura defensiva ahora se regenera incluso si bloqueas con una tasa del 75%.­ Por cada Filo proyectado disparado, se reduce el tiempo de reutilización de Torbellino arrasador y Corte volador en 0.5 s.",
+          "description": "La energía de Postura defensiva ahora se regenera incluso si bloqueas con una tasa del 75%. Por cada Filo proyectado disparado, se reduce el tiempo de reutilización de Torbellino arrasador y Corte volador en 0.5 s.",
           "icon": "assets/perks/vendetta_stadium_05_defiance-core.webp"
         },
         {
@@ -1553,7 +1588,7 @@
         },
         {
           "name": "Ida y vuelta",
-          "description": "Después de que Torbellino arrasador acaba, se puede reactivar dentro de 3 s para infligir 75% de daño.",
+          "description": "Después de que Torbellino arrasador acaba, se puede reactivar dentro de 3 s para infligir 75% de daño.",
           "icon": "assets/perks/vendetta_stadium_08_double-dash.webp"
         },
         {
@@ -1563,17 +1598,17 @@
         },
         {
           "name": "Cataclisma",
-          "description": "Filo proyectado y Corte volador explotan al impactar al enemigo e infligen 30 de daño a los enemigos dentro de un radio de 4 m.",
+          "description": "Filo proyectado y Corte volador explotan al impactar al enemigo e infligen 30 de daño a los enemigos dentro de un radio de 4 m.",
           "icon": "assets/perks/vendetta_stadium_10_cataclisma.webp"
         },
         {
           "name": "Fricción furiosa",
-          "description": "Postura defensiva tiene un 25% más de tasa de regeneración de energía. ­ Cuando infliges daño con Filo proyectado, obtienes un 50% más durante 3 s.",
+          "description": "Postura defensiva tiene un 25% más de tasa de regeneración de energía. Cuando infliges daño con Filo proyectado, obtienes un 50% más durante 3 s.",
           "icon": "assets/perks/vendetta_stadium_11_furious-friction.webp"
         },
         {
           "name": "Sed de sangre suprema",
-          "description": "Obtienes 4% de robo de vida y tus habilidades se restablecen un 3% más rápido por cada acumulación de Arremetida que tengas.",
+          "description": "Obtienes 3% de robo de vida y tus habilidades se restablecen un 3% más rápido por cada acumulación de Arremetida que tengas.",
           "icon": "assets/perks/vendetta_stadium_12_apex-bloodlust.webp"
         }
       ]
@@ -1590,7 +1625,7 @@
       "minorPerks": [
         {
           "name": "Excavación profunda",
-          "description": "La distancia de Ataque perforante es un 75% más larga mientras está bajo tierra.",
+          "description": "La distancia de Ataque perforante es un 50% más larga mientras está bajo tierra.",
           "icon": "assets/perks/venture_minor_01_deep-burrow.webp"
         },
         {
@@ -1666,7 +1701,7 @@
         },
         {
           "name": "Suero de velocidad",
-          "description": "Nanopotenciamiento otorga un 30% más de velocidad de movimiento tanto para Ana como para su objetivo.",
+          "description": "Nanopotenciamiento otorga un 25% más de velocidad de movimiento tanto para Ana como para su objetivo.",
           "icon": "assets/perks/ana_minor_02_speed-serum.webp"
         }
       ],
@@ -1678,14 +1713,14 @@
         },
         {
           "name": "Cazacabezas",
-          "description": "Rifle biótico puede infligir daño crítico a los enemigos.",
+          "description": "Los disparos con la mira de Rifle biótico pueden infligir daño crítico a los enemigos.",
           "icon": "assets/perks/ana_major_02_headhunter.webp"
         }
       ],
       "stadiumPowers": [
         {
           "name": "No necesita mira",
-          "description": "Acertar disparos sin mira con Rifle biótico otorga 10% más de velocidad de ataque durante 2 s, acumulándose hasta 3 veces.",
+          "description": "Acertar disparos sin mira con Rifle biótico otorga 10% más de velocidad de ataque durante 2 s, acumulándose hasta 3 veces.",
           "icon": "assets/perks/ana_stadium_01_no-scope-needed.webp"
         },
         {
@@ -1700,17 +1735,17 @@
         },
         {
           "name": "Nube confortable",
-          "description": "Dardo tranquilizante explota al contacto, impactando a objetivos en un radio de 3 m, pero Sueño tiene una duración 50% menor.",
+          "description": "Dardo tranquilizante explota al contacto, impactando a objetivos en un radio de 3 m, pero Sueño tiene una duración 50% menor.",
           "icon": "assets/perks/ana_stadium_04_comfy-cloud.webp"
         },
         {
           "name": "Remedio casero",
-          "description": "+30% de radio de Granada biótica.­ Granada biótica otorga salud excedente equivalente al 30% de tu vida máxima mientras dure Granada biótica.",
+          "description": "+30% de radio de Granada biótica. Granada biótica otorga salud excedente equivalente al 30% de tu vida máxima mientras dure Granada biótica.",
           "icon": "assets/perks/ana_stadium_05_home-remedy.webp"
         },
         {
           "name": "Venenosa",
-          "description": "Granada biótica inflige 75 más de daño durante 2 s a los enemigos afectados.",
+          "description": "Granada biótica inflige 75 más de daño durante 2 s a los enemigos afectados.",
           "icon": "assets/perks/ana_stadium_06_venomous.webp"
         },
         {
@@ -1735,7 +1770,7 @@
         },
         {
           "name": "Nanogranada",
-          "description": "Granada biótica aplica Nanopotenciamiento con un 25% de efectividad a todos los aliados impactados durante 1.5 s.",
+          "description": "Granada biótica aplica Nanopotenciamiento con un 25% de efectividad a todos los aliados impactados durante 1.5 s.",
           "icon": "assets/perks/ana_stadium_11_nanonade.webp"
         },
         {
@@ -1805,7 +1840,7 @@
       "majorPerks": [
         {
           "name": "Golpe inspirador",
-          "description": "Azote de escudo otorga un 30% de velocidad de movimiento aumentada durante 2 segundos. La sanación de Inspiración es instantánea cuando se activa con Azote de escudo.",
+          "description": "Azote de escudo otorga un 25% de velocidad de movimiento aumentada durante 2 segundos. La sanación de Inspiración es instantánea cuando se activa con Azote de escudo.",
           "icon": "assets/perks/brigitte_major_01_inspiring-strike.webp"
         },
         {
@@ -1817,7 +1852,7 @@
       "stadiumPowers": [
         {
           "name": "Azote arremolinado",
-          "description": "Después de usar Azote de escudo o Azote de mangual, el siguiente uso de Mangual propulsado inflige 25% más de daño y golpea a todos los enemigos a tu alrededor en un radio de 5 m.",
+          "description": "Después de usar Azote de escudo o Azote de mangual, el siguiente uso de Mangual propulsado inflige 25% más de daño y golpea a todos los enemigos a tu alrededor en un radio de 5 m.",
           "icon": "assets/perks/brigitte_stadium_01_whirlwhip.webp"
         },
         {
@@ -1827,7 +1862,7 @@
         },
         {
           "name": "Ráfaga de sanación",
-          "description": "Habilidad: Usa Recargar para consumir 1 carga de Kit de reparación, restaurar un 20% de vida máxima y obtener una ráfaga de 50% de velocidad de movimiento.­ (Tiempo de reutilización de 3 s).",
+          "description": "Habilidad: Usa Recargar para consumir 1 carga de Kit de reparación, restaurar un 20% de vida máxima y obtener una ráfaga de 50% de velocidad de movimiento. (Tiempo de reutilización de 3 s).",
           "icon": "assets/perks/brigitte_stadium_03_burst-aid.webp"
         },
         {
@@ -1872,7 +1907,7 @@
         },
         {
           "name": "Suelo consagrado",
-          "description": "+25% de carga de habilidad máxima inicial.­ Mientras Motivación está activa, Inspiración se activa cada 1.5 s y los tiempos de reutilización de las habilidades se recargan un 25% más rápido.",
+          "description": "+25% de carga de habilidad máxima inicial. Mientras Motivación está activa, Inspiración se activa cada 1.5 s y los tiempos de reutilización de las habilidades se recargan un 25% más rápido.",
           "icon": "assets/perks/brigitte_stadium_12_consecrated-ground.webp"
         }
       ]
@@ -1925,7 +1960,7 @@
       "minorPerks": [
         {
           "name": "Miautivo oculto",
-          "description": "Transforma un 15% de la sanación de Prrroyectiles bióticos en combustible.",
+          "description": "Transforma un 12% de la sanación de Prrroyectiles bióticos en combustible.",
           "icon": "assets/perks/jetpack-cat_minor_01_ulterior-motive.webp"
         },
         {
@@ -1969,17 +2004,17 @@
         },
         {
           "name": "Frenesí",
-          "description": "Habilidad: tu siguiente Cuerpo a cuerpo rápido ralentiza, inflige 40 de daño durante 3 s y aumenta un 100% la velocidad de ataque de Cuerpo a cuerpo rápido durante 1 s. ­ (Tiempo de reutilización: 8 s).",
+          "description": "Habilidad: tu siguiente Cuerpo a cuerpo rápido ralentiza, inflige 40 de daño durante 3 s y aumenta un 100% la velocidad de ataque de Cuerpo a cuerpo rápido durante 1 s. (Tiempo de reutilización: 8 s).",
           "icon": "assets/perks/jetpack-cat_stadium_05_frenzy.webp"
         },
         {
           "name": "Hiperactividad",
-          "description": "Tras activar Miauniobra de vuelo durante 0.5 s, explotarás la próxima vez que colisiones contra un enemigo para infligir 120 de daño y restaurar hasta 40% de combustible en función de la distancia que te hayas desplazado. ­ (Tiempo de reutilización: 1.5 s).",
+          "description": "Tras activar Miauniobra de vuelo durante 0.5 s, explotarás la próxima vez que colisiones contra un enemigo para infligir 120 de daño y restaurar hasta 40% de combustible en función de la distancia que te hayas desplazado. (Tiempo de reutilización: 1.5 s).",
           "icon": "assets/perks/jetpack-cat_stadium_06_zoomies.webp"
         },
         {
           "name": "Inspiración Lindholm",
-          "description": "Cuando Ronroneo finaliza, todos los aliados en su radio reciben salud excedente equivalente al 30% del daño infligido durante Ronroneo y al 10% para ti durante 3 s.",
+          "description": "Cuando Ronroneo finaliza, todos los aliados en su radio reciben salud excedente equivalente al 30% del daño infligido durante Ronroneo y al 10% para ti durante 3 s.",
           "icon": "assets/perks/jetpack-cat_stadium_07_lindholm-inspiration.webp"
         },
         {
@@ -1994,17 +2029,17 @@
         },
         {
           "name": "Cascabel explosivo",
-          "description": "Habilidad: Línea vital ancla una esfera de juguete que explota al impactar e inflige hasta 120 de daño. ­ (Tiempo de reutilización: 6 s).",
+          "description": "Habilidad: Línea vital ancla una esfera de juguete que explota al impactar e inflige hasta 120 de daño. (Tiempo de reutilización: 6 s).",
           "icon": "assets/perks/jetpack-cat_stadium_10_bell-bomb.webp"
         },
         {
           "name": "Rascapocalipsis",
-          "description": "+25% de carga de habilidad máxima inicial.­ Michirrapto rasguña a todos los enemigos cercanos al impactar, los ralentiza e inflige 150 de daño durante 3 s.",
+          "description": "+25% de carga de habilidad máxima inicial. Michirrapto rasguña a todos los enemigos cercanos al impactar, los ralentiza e inflige 150 de daño durante 3 s.",
           "icon": "assets/perks/jetpack-cat_stadium_11_scratch-ageddon.webp"
         },
         {
           "name": "Galletas saltarinas",
-          "description": "Cuando golpeas a un aliado con Prrroyectiles bióticos, rebotan hacia 1 aliado cercano en un radio de 15 m con una eficacia del 50%.",
+          "description": "Cuando golpeas a un aliado con Prrroyectiles bióticos, rebotan hacia 1 aliado cercano en un radio de 15 m con una eficacia del 50%.",
           "icon": "assets/perks/jetpack-cat_stadium_12_bouncing-biscuits.webp"
         }
       ]
@@ -2136,7 +2171,7 @@
         },
         {
           "name": "Foxtrot",
-          "description": "Suzu de protección aumenta un 30% la velocidad de movimiento de los aliados durante 4 segundos.",
+          "description": "Suzu de protección aumenta un 25% la velocidad de movimiento de los aliados durante 4 segundos.",
           "icon": "assets/perks/kiriko_major_02_foxtrot.webp"
         }
       ],
@@ -2168,7 +2203,7 @@
         },
         {
           "name": "Disparo con apoyo",
-          "description": "+100% de radio de rastreo de Ofuda de sanación­ Cuando Ofuda de sanación cura a los aliados, les otorga un 20% más de velocidad de ataque durante 3 s.",
+          "description": "+100% de radio de rastreo de Ofuda de sanación Cuando Ofuda de sanación cura a los aliados, les otorga un 20% más de velocidad de ataque durante 3 s.",
           "icon": "assets/perks/kiriko_stadium_06_supported-shooting.webp"
         },
         {
@@ -2188,17 +2223,17 @@
         },
         {
           "name": "Entrega de donas",
-          "description": "Paso ágil cura a los aliados cercanos por 80 de vida durante 2 s.",
+          "description": "Paso ágil cura a los aliados cercanos por 80 de vida durante 2 s.",
           "icon": "assets/perks/kiriko_stadium_10_donut-delivery.webp"
         },
         {
           "name": "Talismán de vida",
-          "description": "Suzu de protección otorga 80 de salud excedente durante 5 s. Por cada aliado afectado, se reduce el tiempo de reutilización de Paso ágil en 1 s.",
+          "description": "Suzu de protección otorga 80 de salud excedente durante 5 s. Por cada aliado afectado, se reduce el tiempo de reutilización de Paso ágil en 1 s.",
           "icon": "assets/perks/kiriko_stadium_11_talisman-of-life.webp"
         },
         {
           "name": "Nuestras bicicletas",
-          "description": "Después de usar Arremetida de kitsune, se restablecen los tiempos de reutilización de todas las otras habilidades. ­ Los aliados afectados por Arremetida de kitsune recuperan 80 de salud por segundo.",
+          "description": "Después de usar Arremetida de kitsune, se restablecen los tiempos de reutilización de todas las otras habilidades. Los aliados afectados por Arremetida de kitsune recuperan 80 de salud por segundo.",
           "icon": "assets/perks/kiriko_stadium_12_our-bikes.webp"
         }
       ]
@@ -2220,7 +2255,7 @@
         },
         {
           "name": "Escape perfecto",
-          "description": "La distancia de Carrera revitalizante aumenta un 30%.",
+          "description": "La distancia de Carrera revitalizante aumenta un 20%.",
           "icon": "assets/perks/lifeweaver_minor_02_dashing-escape.webp"
         }
       ],
@@ -2353,7 +2388,7 @@
         },
         {
           "name": "Alcance alado",
-          "description": "El alcance de Ángel guardián aumenta un 30%.",
+          "description": "El alcance de Ángel guardián aumenta un 20%.",
           "icon": "assets/perks/mercy_minor_02_winged-reach.webp"
         }
       ],
@@ -2372,27 +2407,27 @@
       "stadiumPowers": [
         {
           "name": "Hilos del destino",
-          "description": "Bastón caduceo se encadena a tu objetivo anterior durante 3 s, con una efectividad del 30%.",
+          "description": "Bastón caduceo se encadena a tu objetivo anterior durante 3 s, con una efectividad del 30%.",
           "icon": "assets/perks/mercy_stadium_01_threads-of-fate.webp"
         },
         {
           "name": "Médica de combate",
-          "description": "Después de cambiar a Bláster caduceo, obtienes un 20% de velocidad de ataque y un 20% de robo de vida de arma durante 2 s por cada segundo que estuviste conectado, hasta 20 s.",
+          "description": "Después de cambiar a Bláster caduceo, obtienes un 20% de velocidad de ataque y un 20% de robo de vida de arma durante 2 s por cada segundo que estuviste conectado, hasta 20 s.",
           "icon": "assets/perks/mercy_stadium_02_battle-medic.webp"
         },
         {
           "name": "Renacimiento",
-          "description": "Valquiria se activa durante 5 s tras usar Resurrección con éxito.",
+          "description": "Valquiria se activa durante 5 s tras usar Resurrección con éxito.",
           "icon": "assets/perks/mercy_stadium_03_renaissance.webp"
         },
         {
           "name": "Intercambio equivalente",
-          "description": "Tienes 3 cargas de Resurrección con un 33% menos de tiempo de lanzamiento, pero no se recargan con el tiempo. ­ Infligir 750 de daño con Bláster caduceo restaura 1 carga.",
+          "description": "Tienes 3 cargas de Resurrección con un 33% menos de tiempo de lanzamiento, pero no se recargan con el tiempo. Infligir 750 de daño con Bláster caduceo restaura 1 carga.",
           "icon": "assets/perks/mercy_stadium_04_equivalent-exchange.webp"
         },
         {
           "name": "La buambulancia",
-          "description": "Cuando termina Ángel guardián, sanas a tu objetivo 4 de salud por cada 1 m que hayas recorrido.",
+          "description": "Cuando termina Ángel guardián, sanas a tu objetivo 4 de salud por cada 1 m que hayas recorrido.",
           "icon": "assets/perks/mercy_stadium_05_the-whambulance.webp"
         },
         {
@@ -2402,7 +2437,7 @@
         },
         {
           "name": "Serenidad",
-          "description": "Recuperación empática cura 10% más y te cura a ti incluso cuando curas a un aliado con salud al máximo. ­ Bastón caduceo puede otorgar hasta 50 de salud excedente.",
+          "description": "Recuperación empática cura 10% más y te cura a ti incluso cuando curas a un aliado con salud al máximo. Bastón caduceo puede otorgar hasta 50 de salud excedente.",
           "icon": "assets/perks/mercy_stadium_07_serenity.webp"
         },
         {
@@ -2417,17 +2452,17 @@
         },
         {
           "name": "Acrobacias angelicales",
-          "description": "+15% de velocidad de despegue de Ángel guardián.­ El tiempo de reutilización de Ángel guardián comienza tan pronto como saltas o te agachas.",
+          "description": "+15% de velocidad de despegue de Ángel guardián. El tiempo de reutilización de Ángel guardián comienza tan pronto como saltas o te agachas.",
           "icon": "assets/perks/mercy_stadium_10_angelic-acrobatics.webp"
         },
         {
           "name": "Recarga reabastecedora",
-          "description": "Sanación rápida otorga 20% de velocidad de movimiento, 100% más de tasa de restablecimiento de tiempo de reutilización y 20% de robo de vida para ti y el objetivo durante 2 s.",
+          "description": "Sanación rápida otorga 20% de velocidad de movimiento, 100% más de tasa de restablecimiento de tiempo de reutilización y 20% de robo de vida para ti y el objetivo durante 2 s.",
           "icon": "assets/perks/mercy_stadium_11_supply-surge.webp"
         },
         {
           "name": "Torniquete conectado",
-          "description": "Después de cambiar a Bláster caduceo, Bastón caduceo cura automáticamente a los aliados con un 100% de efectividad durante 2 s por cada segundo que estuviste conectado, hasta 20 s.",
+          "description": "Después de cambiar a Bláster caduceo, Bastón caduceo cura automáticamente a los aliados con un 100% de efectividad durante 2 s por cada segundo que estuviste conectado, hasta 20 s.",
           "icon": "assets/perks/mercy_stadium_12_tethered-tourniquet.webp"
         }
       ]
@@ -2461,7 +2496,7 @@
         },
         {
           "name": "Paso Rápido",
-          "description": "Mientras Retorno a katashiro está activo, la velocidad de movimiento de los aliados que están dentro de Aura curativa aumenta un 20%.",
+          "description": "Mientras Retorno a katashiro está activo, la velocidad de movimiento de los aliados que están dentro de Aura curativa aumenta un 15%.",
           "icon": "assets/perks/mizuki_major_02_quickstep.webp"
         }
       ],
@@ -2577,7 +2612,7 @@
       "minorPerks": [
         {
           "name": "Desbordamiento",
-          "description": "Obtienes 10 de munición y un 50% de tu recurso de sanación cuando se activa Torrente impetuoso.",
+          "description": "Obtienes 10 de munición y un 50% de tu recurso de sanación cuando se activa Torrente impetuoso.",
           "icon": "assets/perks/wuyang_minor_01_overflow.webp"
         },
         {
@@ -2594,14 +2629,14 @@
         },
         {
           "name": "Agua de lluvia",
-          "description": "Controlas 3 orbes de agua a la vez, que infligen un 60% menos de daño y tienen un radio de explosión potenciada reducido en un 25%.",
+          "description": "Controlas 3 orbes de agua a la vez, que infligen un 60% menos de daño y tienen un radio de explosión potenciada reducido en un 25%.",
           "icon": "assets/perks/wuyang_major_02_falling-rain.webp"
         }
       ],
       "stadiumPowers": [
         {
           "name": "Resaca",
-          "description": "Por cada golpe de Orbe de agua, obtienes 10% de energía de Corriente restauradora y se reducen los tiempos de reutilización de las habilidades en 0.5 s.",
+          "description": "Por cada golpe de Orbe de agua, obtienes 10% de energía de Corriente restauradora y se reducen los tiempos de reutilización de las habilidades en 0.5 s.",
           "icon": "assets/perks/wuyang_stadium_01_undertow.webp"
         },
         {
@@ -2616,17 +2651,17 @@
         },
         {
           "name": "Estado de flujo",
-          "description": "Durante Torrente impetuoso, por cada 50 de daño o 75 de sanación infligidos, la duración de Torrente impetuoso se extiende 1 s, hasta 5 s.",
+          "description": "Durante Torrente impetuoso, por cada 50 de daño o 75 de sanación infligidos, la duración de Torrente impetuoso se extiende 1 s, hasta 5 s.",
           "icon": "assets/perks/wuyang_stadium_04_flow-state.webp"
         },
         {
           "name": "Bifurcación",
-          "description": "Después de usar una habilidad, tu Corriente restauradora (activa) se encadena al objetivo anterior con 100% de sanación durante 5 s. Puedes colocar una Corriente restauradora (pasiva) adicional.",
+          "description": "Después de usar una habilidad o un artefacto, tu Corriente restauradora (activa) se encadena al objetivo anterior con 100% de sanación durante 5 s. Puedes colocar una Corriente restauradora (pasiva) adicional.",
           "icon": "assets/perks/wuyang_stadium_05_bifurcation.webp"
         },
         {
           "name": "Marea de la guarda",
-          "description": "Ola guardiana cura a los aliados con Corriente restauradora (pasivo) un 75% más durante 4 s y restaura 15% de energía de Corriente restauradora por cada objetivo alcanzado.",
+          "description": "Ola guardiana cura a los aliados con Corriente restauradora (pasivo) un 75% más durante 4 s y restaura 15% de energía de Corriente restauradora por cada objetivo alcanzado.",
           "icon": "assets/perks/wuyang_stadium_06_tidal-save.webp"
         },
         {
@@ -2636,12 +2671,12 @@
         },
         {
           "name": "Chapoteo curativo",
-          "description": "Si aterrizas de un salto durante Torrente impetuoso, sana 75 a los aliados en un radio de 6 m por cada segundo que dure la caída.",
+          "description": "Si aterrizas de un salto durante Torrente impetuoso, sana 75 a los aliados en un radio de 6 m por cada segundo que dure la caída.",
           "icon": "assets/perks/wuyang_stadium_08_puddle-stomp.webp"
         },
         {
           "name": "Golpe de salpicadura",
-          "description": "Durante Torrente impetuoso, usar Cuerpo a cuerpo rápido mientras estás en el aire crea una breve Ola guardiana con un 75% de efectividad a tu alrededor.­ (Tiempo de reutilización de 8 s).",
+          "description": "Durante Torrente impetuoso, usar Cuerpo a cuerpo rápido mientras estás en el aire crea una breve Ola guardiana con un 75% de efectividad a tu alrededor. (Tiempo de reutilización de 8 s).",
           "icon": "assets/perks/wuyang_stadium_09_splash-strike.webp"
         },
         {
@@ -2651,7 +2686,7 @@
         },
         {
           "name": "Confluencia de corrientes",
-          "description": "+25% de duración de Corriente restauradora.­ Los aliados afectados por Corriente restauradora (pasivo) o el efecto de sanación incrementado de Ola guardiana se curan por un 30% del daño que infliges.",
+          "description": "+25% de duración de Corriente restauradora. Los aliados afectados por Corriente restauradora (pasivo) o el efecto de sanación incrementado de Ola guardiana se curan por un 30% del daño que infliges.",
           "icon": "assets/perks/wuyang_stadium_11_current-confluence.webp"
         },
         {
@@ -2776,7 +2811,7 @@
         },
         {
           "name": "Propulsores extendidos",
-          "description": "Golpear a un enemigo con Propulsores inflige un 40% más de daño y extiende la duración 0.5 segundos.",
+          "description": "Golpear a un enemigo con Propulsores inflige un 40% más de daño y extiende la duración 0.4 segundos.",
           "icon": "assets/perks/dva_minor_02_extended-boosters.webp"
         }
       ],
@@ -2800,7 +2835,7 @@
         },
         {
           "name": "Equipamiento legendario",
-          "description": "Los Micromisiles se reemplazan por­ 6 cohetes pesados, que infligen un 375% más de daño explosivo y tienen un radio 100% mayor.",
+          "description": "Los Micromisiles se reemplazan por 6 cohetes pesados, que infligen un 375% más de daño explosivo y tienen un radio 100% mayor.",
           "icon": "assets/perks/dva_stadium_02_legendary-loadout.webp"
         },
         {
@@ -2815,7 +2850,7 @@
         },
         {
           "name": "Ráfaga de ignición",
-          "description": "El daño de Propulsores quema a los enemigos y les inflige 40 de daño durante 2 s.",
+          "description": "El daño de Propulsores quema a los enemigos y les inflige 30 de daño durante 2 s.",
           "icon": "assets/perks/dva_stadium_05_ignition-burst.webp"
         },
         {
@@ -2830,7 +2865,7 @@
         },
         {
           "name": "Bloqueo de cara",
-          "description": "Tras mitigar 150 de daño con Matriz de defensa, te sanas un 15% de ese daño y sanas un 25% de ese daño a todos los demás aliados en un rango de 6 m.",
+          "description": "Tras mitigar 150 de daño con Matriz de defensa, te sanas un 10% de ese daño y sanas un 25% de ese daño a todos los demás aliados en un rango de 6 m.",
           "icon": "assets/perks/dva_stadium_08_facetanking.webp"
         },
         {
@@ -3652,7 +3687,7 @@
       "minorPerks": [
         {
           "name": "Carga eléctrica",
-          "description": "Winston obtiene un 10% de velocidad de movimiento por cada enemigo que daña con el disparo principal de Cañón Tesla, hasta un máximo del 30%.",
+          "description": "Winston obtiene un 7% de velocidad de movimiento por cada enemigo que daña con el disparo principal de Cañón Tesla, hasta un máximo del 30%.",
           "icon": "assets/perks/winston_minor_01_electric-charge.webp"
         },
         {
@@ -3669,7 +3704,7 @@
         },
         {
           "name": "Barrera revitalizante",
-          "description": "Proyector de barrera cura a los aliados en su interior 35 de salud por segundo.",
+          "description": "Proyector de barrera sana 30 de salud por segundo a los aliados en su interior.",
           "icon": "assets/perks/winston_major_02_revitalizing-barrier.webp"
         }
       ],
@@ -3681,12 +3716,12 @@
         },
         {
           "name": "Cúmulo eléctrico",
-          "description": "+15% de alcance máximo al disparo principal de Cañón Tesla.­ El disparo principal de Cañón Tesla inflige un 2% más de daño por cada enemigo que alcanza.",
+          "description": "+15% de alcance máximo al disparo principal de Cañón Tesla. El disparo principal de Cañón Tesla inflige un 2% más de daño por cada enemigo que alcanza.",
           "icon": "assets/perks/winston_stadium_02_electro-cluster.webp"
         },
         {
           "name": "Pararrayos",
-          "description": "Los impactos del disparo secundario completamente cargado de Cañón Tesla rebotan y alcanzan a todos los demás enemigos en un radio de 8 m e infligen 75% de daño.",
+          "description": "Los impactos del disparo secundario completamente cargado de Cañón Tesla rebotan y alcanzan a todos los demás enemigos en un radio de 8 m e infligen 75% de daño.",
           "icon": "assets/perks/winston_stadium_03_lightning-rod.webp"
         },
         {
@@ -3696,7 +3731,7 @@
         },
         {
           "name": "Golpe primigenio",
-          "description": "Las eliminaciones con Cuerpo a cuerpo, Propulsores o el disparo secundario de Cañón Tesla restablecen el tiempo de reutilización de Propulsores.­ Por cada 25 de armadura que tienes, obtienes un 3% de daño Cuerpo a cuerpo.",
+          "description": "Las eliminaciones con Cuerpo a cuerpo, Propulsores o el disparo secundario de Cañón Tesla restablecen el tiempo de reutilización de Propulsores. Por cada 25 de armadura que tienes, obtienes un 3% de daño Cuerpo a cuerpo.",
           "icon": "assets/perks/winston_stadium_05_primal-punch.webp"
         },
         {
@@ -3716,12 +3751,12 @@
         },
         {
           "name": "Campo Tesla",
-          "description": "Los enemigos que están dentro de Proyector de barrera reciben 40 de daño eléctrico por segundo.",
+          "description": "Los enemigos que están dentro de Proyector de barrera reciben 30 de daño eléctrico por segundo.",
           "icon": "assets/perks/winston_stadium_09_tesla-field.webp"
         },
         {
           "name": "Estabilizador de tensión",
-          "description": "Los aliados dentro de Proyector de barrera reciben 30 de curación por segundo.",
+          "description": "Los aliados dentro de Proyector de barrera reciben 20 de curación por segundo.",
           "icon": "assets/perks/winston_stadium_10_surge-protector.webp"
         },
         {
@@ -3731,7 +3766,7 @@
         },
         {
           "name": "Lanzadores de Lucheng",
-          "description": "El daño de Propulsores se torna eléctrico y aumenta hasta un 75% mientras estás en el aire. Durante Ira primigenia, este valor se duplica.",
+          "description": "El daño de Propulsores se torna eléctrico y aumenta hasta un 100% mientras estás en el aire. Durante Ira primigenia, este valor se duplica.",
           "icon": "assets/perks/winston_stadium_12_lucheng-launchers.webp"
         }
       ]
@@ -3747,9 +3782,9 @@
       ],
       "minorPerks": [
         {
-          "name": "Aplanadora",
-          "description": "Los impactos de Rodar infligen 100% más de daño a tanques.",
-          "icon": "assets/perks/wrecking-ball_minor_01_steamroller.webp"
+          "name": "Rata saludable",
+          "description": "Los suministros de salud curan 100 más de vida.",
+          "icon": "assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png"
         },
         {
           "name": "Bolas múltiples",
@@ -3764,9 +3799,9 @@
           "icon": "assets/perks/wrecking-ball_major_01_hang-time.webp"
         },
         {
-          "name": "Barrera adaptativa",
-          "description": "Cuando se activa, Escudo adaptable genera una barrera durante 1 segundo.",
-          "icon": "assets/perks/wrecking-ball_major_02_adaptive-barrier.webp"
+          "name": "Aplanadora",
+          "description": "Los impactos de Rodar infligen un 125% más de daño a tanques.",
+          "icon": "assets/perks/wrecking-ball_minor_01_steamroller.webp"
         }
       ],
       "stadiumPowers": []
@@ -3789,7 +3824,7 @@
         },
         {
           "name": "Observador",
-          "description": "Barrera proyectada activa la regeneración de salud de los aliados y aumenta su velocidad de movimiento un 20%.",
+          "description": "Barrera proyectada activa la regeneración de salud de los aliados y aumenta la velocidad de movimiento un 15%.",
           "icon": "assets/perks/zarya_minor_02_spotter.webp"
         }
       ],
@@ -3808,7 +3843,7 @@
       "stadiumPowers": [
         {
           "name": "Vinculación cargada",
-          "description": "Los impactos del disparo secundario de Cañón de partículas otorgan 2 de Energía y aumentan el alcance del disparo principal de Cañón de partículas un 20% durante 3 s.",
+          "description": "Los impactos del disparo secundario de Cañón de partículas otorgan 2 de Energía y aumentan el alcance del disparo principal de Cañón de partículas un 20% durante 3 s.",
           "icon": "assets/perks/zarya_stadium_01_charged-link.webp"
         },
         {
@@ -3823,7 +3858,7 @@
         },
         {
           "name": "Acelerador de partículas",
-          "description": "Obtienes 20% de velocidad de ataque de disparo secundario del Cañón de partículas. Después de usar una habilidad, quintuplicas esta bonificación durante 5 s.",
+          "description": "Obtienes 20% de velocidad de ataque de disparo secundario del Cañón de partículas. Después de usar una habilidad, quintuplicas esta bonificación durante 5 s.",
           "icon": "assets/perks/zarya_stadium_04_particle-accelerator.webp"
         },
         {
@@ -3833,17 +3868,17 @@
         },
         {
           "name": "Levantamiento de la vida",
-          "description": "+50% de tamaño de Barrera de partículas. ­ Aumenta la salud de la Barrera en 50% de vida máxima de bonificación por objetos.",
+          "description": "+50% de tamaño de Barrera de partículas. Aumenta la salud de la Barrera en 50% de vida máxima de bonificación por objetos.",
           "icon": "assets/perks/zarya_stadium_06_lifelift.webp"
         },
         {
           "name": "Beneficios de barrera",
-          "description": "Cuando las Barreras expiran, otorgan al objetivo salud excedente equivalente al 100% de la salud de Barrera restante durante 2 s.",
+          "description": "Cuando las Barreras expiran, otorgan al objetivo salud excedente equivalente al 100% de la salud de Barrera restante durante 2 s.",
           "icon": "assets/perks/zarya_stadium_07_barrier-benefits.webp"
         },
         {
           "name": "Fuerza superior",
-          "description": "Barrera repele e inflige 25 de daño por segundo (aumentado por Energía) a los enemigos en un radio de 5 m.",
+          "description": "Barrera repele e inflige 25 de daño por segundo (aumentado por Energía) a los enemigos en un radio de 5 m.",
           "icon": "assets/perks/zarya_stadium_08_major-flex.webp"
         },
         {
@@ -3853,17 +3888,17 @@
         },
         {
           "name": "Vine a verte",
-          "description": "+20% de alcance de Barrera proyectada.­ Barrera proyectada te impulsa hacia el aliado objetivo y te sana un 30% de vida máxima durante 3 s.",
+          "description": "+20% de alcance de Barrera proyectada. Barrera proyectada te impulsa hacia el aliado objetivo y te sana un 30% de vida máxima durante 3 s.",
           "icon": "assets/perks/zarya_stadium_10_here-to-spot-you.webp"
         },
         {
           "name": "Campo de fisión",
-          "description": "Barrera proyectada también se aplica a 1 aliado adicional en un radio de 10 m, pero con una ganancia máxima de Energía un 25% menor y una duración un 20% menor.",
+          "description": "Barrera proyectada también se aplica a 1 aliado adicional en un radio de 10 m, pero con una ganancia máxima de Energía un 25% menor y una duración un 20% menor.",
           "icon": "assets/perks/zarya_stadium_11_fission-field.webp"
         },
         {
           "name": "Anomalía de gravitones",
-          "description": "+25% de reducción de costo de habilidad máxima­ El daño base de Oleada de gravitones aumenta a 30 y aumenta según la Energía, pero dura un 25% menos.",
+          "description": "+25% de reducción de costo de habilidad máxima El daño base de Oleada de gravitones aumenta a 30 y aumenta según la Energía, pero dura un 25% menos.",
           "icon": "assets/perks/zarya_stadium_12_graviton-anomaly.webp"
         }
       ]
@@ -3884,7 +3919,7 @@
           "icon": "assets/perks/dmon_minor_01_a49a4aa586ec9a0f.png"
         },
         {
-          "name": "Movilidad del MEKA",
+          "name": "Movilidad de MEKA",
           "description": "Mientras mantengas la Barrera de energía, el consumo de combustible de Propulsores es un 30% menor.",
           "icon": "assets/perks/dmon_minor_02_8d2f97ae5a2dc9b1.png"
         }
@@ -3892,7 +3927,7 @@
       "majorPerks": [
         {
           "name": "Golpazo",
-          "description": "Golpe de arremetida obtiene un 150% de robo de vida.",
+          "description": "Golpe de arremetida obtiene un 125% de robo de vida.",
           "icon": "assets/perks/dmon_major_01_b87f463706a6816a.png"
         },
         {
@@ -3927,7 +3962,7 @@
       "majorPerks": [
         {
           "name": "Transfusión",
-          "description": "Reduce el tiempo de reutilización de Infusión según el daño infligido y la sanación aplicada.",
+          "description": "Reduce el tiempo de reutilización de Infusión según el daño infligido.",
           "icon": "assets/perks/doctrine_major_01_d4231c031993e68b.png"
         },
         {

@@ -4,6 +4,7 @@ import test from 'node:test'
 import vm from 'node:vm'
 import ts from 'typescript'
 import { validatePerkCatalog } from '../src/overwatchText.ts'
+import { readCatalogJson } from '../src/catalogSecurity.ts'
 
 const source = fs.readFileSync(new URL('../src/useOverwatchText.ts', import.meta.url), 'utf8')
 const tree = ts.createSourceFile('useOverwatchText.ts', source, ts.ScriptTarget.Latest, true)
@@ -18,11 +19,11 @@ test('locale loading shares requests, separates caches, and retries after a fail
   const requests = []
   let fail = false
   const load = vm.runInNewContext(`${code};loadPerkCatalog`, {
-    AbortController, setTimeout, clearTimeout, validatePerkCatalog,
+    AbortController, setTimeout, clearTimeout, validatePerkCatalog, readCatalogJson,
     fetch: async (url, options) => {
       requests.push({ url, options })
       if (fail) return { ok: false }
-      return { ok: true, json: async () => payload }
+      return new Response(JSON.stringify(payload), { headers: { 'content-type': 'application/json' } })
     },
   })
   const first = load('/', 'en-us'), shared = load('/', 'en-us')
@@ -38,6 +39,6 @@ test('locale loading shares requests, separates caches, and retries after a fail
   fail = true
   await assert.rejects(load('/', 'de-de'))
   fail = false
-  assert.equal(Object.keys(await load('/', 'de-de')).length, 612)
+  assert.equal(Object.keys(await load('/', 'de-de')).length, 616)
   assert.equal(requests.length, 5)
 })

@@ -9,7 +9,7 @@
   },
   "anran/majorPerks/assets/perks/anran_major_01_short-fuse.webp": {
     "name": "Short Fuse",
-    "description": "Impacting an enemy with Inferno Rush reduces its cooldown by 1.5 seconds."
+    "description": "Impacting an enemy with Inferno Rush reduces its cooldown by 1 second."
   },
   "anran/majorPerks/assets/perks/anran_major_02_hungering-blaze.webp": {
     "name": "Hungering Blaze",
@@ -21,7 +21,7 @@
   },
   "ashe/minorPerks/assets/perks/ashe_minor_02_double-barreled.webp": {
     "name": "Double-Barreled",
-    "description": "Knocking an enemy back with Coach Gun allows you use it one extra time within 2 seconds."
+    "description": "Knocking an enemy back with Coach Gun allows you to use it one extra time within 2 seconds."
   },
   "ashe/majorPerks/assets/perks/ashe_major_01_viper-s-sting.webp": {
     "name": "Viper's Sting",
@@ -77,7 +77,7 @@
   },
   "ashe/stadiumPowers/assets/perks/ashe_stadium_12_pinbob.webp": {
     "name": "PinB.O.B.",
-    "description": "Ability: After B.O.B. charges, reactivate Ultimate to charge again. (3s Cooldown).­ Eliminations reset the cooldown and add 2s B.O.B. duration."
+    "description": "Ability: After B.O.B. charges, reactivate Ultimate to charge again. (3s Cooldown). Eliminations reset the cooldown and add 2s B.O.B. duration."
   },
   "bastion/minorPerks/assets/perks/bastion_minor_01_smart-bomb.webp": {
     "name": "Smart Bomb",
@@ -101,7 +101,7 @@
   },
   "cassidy/minorPerks/assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png": {
     "name": "Giddy Up",
-    "description": "After using Combat Roll, Cassidy gains a 60% movement speed boost that decays over 1.5 seconds."
+    "description": "After using Combat Roll, Cassidy gains a 45% movement speed boost that decays over 2 seconds."
   },
   "cassidy/majorPerks/assets/perks/cassidy_major_01_rollin--round-up.webp": {
     "name": "Rollin' Round-Up",
@@ -125,7 +125,7 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_04_think-flasht.webp": {
     "name": "Think Flasht",
-    "description": "When you start a Combat Roll, leave a Flashbang behind.­ Flashbang's hinder duration is increased by 25%."
+    "description": "When you start a Combat Roll, leave a Flashbang behind. Flashbang's hinder duration is increased by 25%."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_05_easy-rider.webp": {
     "name": "Easy Rider",
@@ -141,11 +141,11 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_08_barrage-blastin.webp": {
     "name": "Barrage Blastin'",
-    "description": "The first time you run out of Ammo while Fan the Hammer is active, immediately reload and continue firing at 60% reduced damage."
+    "description": "The first time you run out of Ammo while Fan the Hammer is active, immediately reload and continue firing at 50% reduced damage."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_major_02_silver-bullet.webp": {
     "name": "Silver Bullet",
-    "description": "Fan the Hammer is replaced with Ability: Fire a piercing Peacekeeper shot that deals 50 bonus damage over 2.5s. Cooldown is reset when using an ability or Gadget."
+    "description": "Fan the Hammer is replaced with Ability: Fire a piercing Peacekeeper shot that deals 60 bonus damage over 2.5s. Cooldown is reset when using an ability or Gadget."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_10_buck-wild.webp": {
     "name": "Buck Wild",
@@ -173,7 +173,7 @@
   },
   "echo/majorPerks/assets/perks/echo_minor_01_focused-rush.webp": {
     "name": "Focused Rush",
-    "description": "Focusing Beam's range is increased by 8 meters and movement speed is increased by 25% when active."
+    "description": "Focusing Beam's range is increased by 8 meters and movement speed is increased by 20% when active."
   },
   "emre/minorPerks/assets/perks/emre_minor_01_suppressive-security.webp": {
     "name": "Suppressive Security",
@@ -181,7 +181,7 @@
   },
   "emre/minorPerks/assets/perks/emre_minor_02_enhanced-agility.webp": {
     "name": "Enhanced Agility",
-    "description": "Siphon Blaster’s movement speed bonus is increased by 20% while not firing."
+    "description": "Siphon Blaster’s movement speed bonus is increased by 15% while not firing."
   },
   "emre/majorPerks/assets/perks/emre_major_01_heat-sink.webp": {
     "name": "Heat Sink",
@@ -221,11 +221,11 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_04_cyclone.webp": {
     "name": "Cyclone",
-    "description": "When you use Updraft, fire a ­ Take Aim bolt that deals 25% reduced explosion damage at your crosshair."
+    "description": "When you use Updraft, fire a Take Aim bolt that deals 25% reduced explosion damage at your crosshair."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_05_peak-performance.webp": {
     "name": "Peak Performance",
-    "description": "+20% Updraft Height­ While firing Revdraw Crossbow, your fall speed is decreased by 80%.­ While Airborne, gain 20% increased Move Speed."
+    "description": "+20% Updraft Height While firing Revdraw Crossbow, your fall speed is decreased by 80%. While Airborne, gain 20% increased Move Speed."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_06_deep-pockets.webp": {
     "name": "Deep Pockets",
@@ -241,7 +241,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_09_lille-f-lde.webp": {
     "name": "Lille Fælde",
-    "description": "After using Updraft, your next Take Aim while airborne instead fires a mini Bola Shot that no longer pulls and has 40% reduced effectiveness."
+    "description": "After using Updraft, your next Take Aim while airborne instead fires a mini Bola Shot that no longer pulls and has 50% reduced effectiveness."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_10_mighty-gust.webp": {
     "name": "Mighty Gust",
@@ -249,7 +249,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_11_so-cooked.webp": {
     "name": "So Cooked",
-    "description": "Bola Shot's damaging zone deals 20% more damage and lingers for 2s.­ Bola Shot eliminations count towards Bounty Hunting."
+    "description": "Bola Shot's damaging zone deals 20% more damage and lingers for 2s. Bola Shot eliminations count towards Bounty Hunting."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_12_thread-the-needle.webp": {
     "name": "Thread The Needle",
@@ -273,7 +273,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_01_sacred-shuriken.webp": {
     "name": "Sacred Shuriken",
-    "description": "+50% Shuriken Primary Fire Projectile Speed­ Shuriken's primary fire throws 2 additional Shuriken that don't consume any ammo."
+    "description": "+50% Shuriken Primary Fire Projectile Speed Shuriken's primary fire throws 2 additional Shuriken that don't consume any ammo."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_02_hanamura-healing.webp": {
     "name": "Hanamura Healing",
@@ -285,7 +285,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_04_wyrm-s-maw.webp": {
     "name": "Wyrm's Maw",
-    "description": "After dealing Shuriken damage, your next Swift Strike gains 10% damage and 5% range, stacking up to 5 times."
+    "description": "After dealing Shuriken damage, your next Swift Strike gains 15% damage and 5% range, stacking up to 5 times."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_05_iaido-strike.webp": {
     "name": "Iaido Strike",
@@ -301,11 +301,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_08_laceration.webp": {
     "name": "Laceration",
-    "description": "Swift Strike deals 30% additional damage over 3s.­ For each enemy Swift Strike damages beyond the initial target, reduce Swift Strike cooldown by 2.5s."
+    "description": "Swift Strike deals 30% additional damage over 3s. For each enemy Swift Strike damages beyond the initial target, reduce Swift Strike cooldown by 2.5s."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_09_deflect-o-bot.webp": {
     "name": "Deflect-o-Bot",
-    "description": "+200% Deflected Projectile Speed.­ Automatically deflect projectiles towards enemies. During the first 0.3s of Deflect, deflected hits will deal 50% bonus critical damage."
+    "description": "+200% Deflected Projectile Speed. Automatically deflect projectiles towards enemies. During the first 0.3s of Deflect, deflected hits will deal 50% bonus critical damage."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_10_hashimoto-s-bane.webp": {
     "name": "Hashimoto's Bane",
@@ -313,11 +313,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_11_dragon-s-breath.webp": {
     "name": "Dragon's Breath",
-    "description": "Dragonblade swings launch a large piercing projectile that deals 100% of Dragonblade's damage and deals 25% increasd damage to Airborne enemies."
+    "description": "Dragonblade swings launch a large piercing projectile that deals 100% of Dragonblade's damage and deals 25% increased damage to Airborne enemies."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_12_spirit-of-sojiro.webp": {
     "name": "Spirit of Sojiro",
-    "description": "+1s Deflect Duration­ Deflect now deflects attacks from both sides."
+    "description": "+1s Deflect Duration Deflect now deflects attacks from both sides."
   },
   "hanzo/minorPerks/assets/perks/hanzo_minor_01_sonic-disruption.webp": {
     "name": "Sonic Disruption",
@@ -401,7 +401,7 @@
   },
   "mei/minorPerks/assets/perks/mei_minor_01_skating-rink.webp": {
     "name": "Skating Rink",
-    "description": "Allies within Blizzard gain 25% increased movement speed and heal for 50 health per second."
+    "description": "Allies within Blizzard gain 20% increased movement speed and heal for 50 health per second."
   },
   "mei/minorPerks/assets/perks/mei_minor_02_glacial-propulsion.webp": {
     "name": "Glacial Propulsion",
@@ -429,7 +429,7 @@
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_04_frost-armor.webp": {
     "name": "Frost Armor",
-    "description": "Gain Armor equal to 3% of the damage you deal with ­ Endothermic Blaster's primary fire, up to 100, until the end of the round."
+    "description": "Gain Armor equal to 3% of the damage you deal with Endothermic Blaster's primary fire, up to 100, until the end of the round."
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_05_snowball-flight.webp": {
     "name": "Snowball Flight",
@@ -533,7 +533,7 @@
   },
   "reaper/minorPerks/assets/perks/reaper_minor_02_lingering-wraith.webp": {
     "name": "Lingering Wraith",
-    "description": "Leaving Wraith Form grants 30% movement speed for 2 seconds."
+    "description": "Leaving Wraith Form grants 20% movement speed for 2 seconds."
   },
   "reaper/majorPerks/assets/perks/reaper_major_01_shadow-blink.webp": {
     "name": "Shadow Blink",
@@ -541,7 +541,7 @@
   },
   "reaper/majorPerks/assets/perks/reaper_major_02_trigger-finger.webp": {
     "name": "Trigger Finger",
-    "description": "Refresh Dire Triggers' cooldown whenever using an ability or reloading."
+    "description": "Refresh Dire Triggers' cooldown whenever using an ability."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_01_revolving-ruin.webp": {
     "name": "Revolving Ruin",
@@ -557,11 +557,11 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_04_strangle-step.webp": {
     "name": "Strangle Step",
-    "description": "+15% Shadow Step Cast Speed.­ After using Shadow Step, double your Lifesteal for 3s."
+    "description": "+15% Shadow Step Cast Speed. After using Shadow Step, double your Lifesteal for 3s."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_05_spirited-to-slay.webp": {
     "name": "Spirited To Slay",
-    "description": "Eliminations reduce the cooldown­ of Wraith Form by 50% and Shadow Step by 100%."
+    "description": "Eliminations reduce the cooldown of Wraith Form by 50% and Shadow Step by 100%."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_06_bloodletters.webp": {
     "name": "Bloodletters",
@@ -589,7 +589,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_12_wretched-wings.webp": {
     "name": "Wretched Wings",
-    "description": "While using Wraith Form, gain the ability to fly.­ While airborne, Jump to glide."
+    "description": "While using Wraith Form, gain the ability to fly. While airborne, Jump to glide."
   },
   "shion/minorPerks/assets/perks/shion_minor_01_2785c741990d138c.png": {
     "name": "Survival Instinct",
@@ -609,7 +609,7 @@
   },
   "sierra/minorPerks/assets/perks/sierra_minor_01_full-flight.webp": {
     "name": "Full Flight",
-    "description": "Increase Anchor Drone flight and grapple ranges by 25%."
+    "description": "Increase Anchor Drone flight and grapple ranges by 20%."
   },
   "sierra/minorPerks/assets/perks/sierra_minor_02_tight-grip.webp": {
     "name": "Tight Grip",
@@ -637,7 +637,7 @@
   },
   "sojourn/majorPerks/assets/perks/sojourn_major_02_dual-thrusters.webp": {
     "name": "Dual Thrusters",
-    "description": "Power Slide gains an additional charge and its jump height shifts to lateral movement."
+    "description": "Power Slide gains an additional charge and its jump height shifts to lateral movement. Increases cooldown by 2 seconds."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_01_unconventional-tactics.webp": {
     "name": "Unconventional Tactics",
@@ -657,15 +657,15 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_05_fine-tuned-thrusters.webp": {
     "name": "Fine-Tuned Thrusters",
-    "description": "+1s Power Slide Duration.­ Eliminations reset Power Slide cooldown."
+    "description": "+1s Power Slide Duration. Eliminations reset Power Slide cooldown."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_06_drill-kick.webp": {
     "name": "Drill Kick",
-    "description": "+50% Power Slide Speed.­ During Power Slide, gain 25% Damage Reduction and deal 75 damage to nearby enemies."
+    "description": "+50% Power Slide Speed. During Power Slide, gain 25% Damage Reduction and deal 85 damage to nearby enemies."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_07_hard-stuck.webp": {
     "name": "Hard Stuck",
-    "description": "Disruptor Shot can stick to enemies. Stuck Disruptor Shots deal 25% less damage."
+    "description": "Disruptor Shot can stick to enemies. Stuck Disruptor Shots deal 10% less damage."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_08_enhanced-targeting-system.webp": {
     "name": "Enhanced Targeting System",
@@ -677,7 +677,7 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_10_aftershock.webp": {
     "name": "Aftershock",
-    "description": "Fully-charged Charged Shot or Charged Shot critical hits trigger an explosion, dealing 50% damage to other nearby enemies."
+    "description": "Fully-charged Charged Shot or Charged Shot critical hits trigger an explosion, dealing 60% damage to other nearby enemies."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_11_zoom-zoom-zoom.webp": {
     "name": "Zoom Zoom Zoom",
@@ -697,7 +697,7 @@
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_01_full-stride.webp": {
     "name": "Full Stride",
-    "description": "Sprint's movement speed bonus gradually increases by an additional 25% over 2 seconds."
+    "description": "Sprint's movement speed bonus gradually increases by an additional 20% over 1.5 seconds."
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_02_stim-pack.webp": {
     "name": "Stim Pack",
@@ -713,7 +713,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_03_run-and-gun.webp": {
     "name": "Run and Gun",
-    "description": "Shooting Pulse Rifle and using abilties doesn't interrupt Sprint. ­ Dealing damage during Sprint grants 1% Sprint Move Speed and Lifesteal for 5s, up to 25%."
+    "description": "Shooting Pulse Rifle and using abilties doesn't interrupt Sprint. Dealing damage during Sprint grants 1% Sprint Move Speed and Lifesteal for 5s, up to 25%."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_04_chaingun.webp": {
     "name": "Chaingun",
@@ -733,7 +733,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_08_aura-cloud.webp": {
     "name": "Aura Cloud",
-    "description": "+40% Biotic Field Radius.­ Enemies within your Biotic Field take damage equal to 100% of its healing."
+    "description": "+40% Biotic Field Radius. Enemies within your Biotic Field take damage equal to 100% of its healing."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_09_on-me.webp": {
     "name": "On Me!",
@@ -785,7 +785,7 @@
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_01_hammer-time.webp": {
     "name": "Hammer Time",
-    "description": "Move 20% faster while Forge Hammer is equipped."
+    "description": "Move 15% faster while Forge Hammer is equipped."
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_02_pre-heated.webp": {
     "name": "Pre-Heated",
@@ -833,11 +833,11 @@
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_09_blacksmith.webp": {
     "name": "Blacksmith",
-    "description": "Hitting an ally with Forge Hammer heals them for 100% of ­ Forge Hammer damage."
+    "description": "Hitting an ally with Forge Hammer heals them for 100% of Forge Hammer damage."
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_10_hammer-throw.webp": {
     "name": "Hammer Throw",
-    "description": "Ability: While Forge Hammer is equipped, use Secondary Fire to throw it. It has 200% effectiveness on Turrets and allies.­ (2s Cooldown)."
+    "description": "Ability: While Forge Hammer is equipped, use Secondary Fire to throw it. It has 200% effectiveness on Turrets and allies. (2s Cooldown)."
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_11_turriplets.webp": {
     "name": "Turriplets",
@@ -929,11 +929,11 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_01_rampant-onslaught.webp": {
     "name": "Rampant Onslaught",
-    "description": "Onslaught's maximum stacks are increased by 1 after every 2 eliminations, up to 3."
+    "description": "Onslaught's maximum stacks are increased by 1 after every 3 eliminations, up to 3."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_02_undying-fury.webp": {
     "name": "Undying Fury",
-    "description": "If you would die, instead become Hindered and prevent ally healing, gain decaying Overhealth equal to your Max Life, and double your Onslaught stacks and Lifesteal. ­ (90s Cooldown)."
+    "description": "If you would die, instead become Hindered and prevent ally healing, gain decaying Overhealth equal to your Max Life, and double your Onslaught stacks and Lifesteal. (90s Cooldown)."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_03_skycut.webp": {
     "name": "Skycut",
@@ -945,7 +945,7 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_05_defiance-core.webp": {
     "name": "Defiance Core",
-    "description": "Warding Stance energy regenerates now even while blocking at 75% rate.­ For every Projected Edge fired, reduce Whirlwind Dash and Soaring Slice cooldown by 0.5s."
+    "description": "Warding Stance energy regenerates now even while blocking at 75% rate. For every Projected Edge fired, reduce Whirlwind Dash and Soaring Slice cooldown by 0.5s."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_06_riposte.webp": {
     "name": "Riposte",
@@ -969,15 +969,15 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_11_furious-friction.webp": {
     "name": "Furious Friction",
-    "description": "Warding Stance has 25% increased energy regeneration rate. ­ When you deal damage with Projected Edge gain an additional 50% for 3s."
+    "description": "Warding Stance has 25% increased energy regeneration rate. When you deal damage with Projected Edge gain an additional 50% for 3s."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_12_apex-bloodlust.webp": {
     "name": "Apex Bloodlust",
-    "description": "Gain 4% Lifesteal and your abilities refresh 3% faster for each Onslaught stack you have."
+    "description": "Gain 3% Lifesteal and your abilities refresh 3% faster for each Onslaught stack you have."
   },
   "venture/minorPerks/assets/perks/venture_minor_01_deep-burrow.webp": {
     "name": "Deep Burrow",
-    "description": "Drill Dash distance is 75% longer while burrowed."
+    "description": "Drill Dash distance is 50% longer while burrowed."
   },
   "venture/minorPerks/assets/perks/venture_minor_02_excavation-exhilaration.webp": {
     "name": "Excavation Exhilaration",
@@ -1013,7 +1013,7 @@
   },
   "ana/minorPerks/assets/perks/ana_minor_02_speed-serum.webp": {
     "name": "Speed Serum",
-    "description": "Nano Boost grants a 30% movement speed boost to both Ana and her target."
+    "description": "Nano Boost grants a 25% movement speed boost to both Ana and her target."
   },
   "ana/majorPerks/assets/perks/ana_major_01_biotic-bounce.webp": {
     "name": "Biotic Bounce",
@@ -1021,7 +1021,7 @@
   },
   "ana/majorPerks/assets/perks/ana_major_02_headhunter.webp": {
     "name": "Headhunter",
-    "description": "Biotic Rifle can crit enemies."
+    "description": "Biotic Rifle scoped shots can crit enemies."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_01_no-scope-needed.webp": {
     "name": "No Scope Needed",
@@ -1041,7 +1041,7 @@
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_05_home-remedy.webp": {
     "name": "Home Remedy",
-    "description": "+30% Biotic Grenade Radius.­ Biotic Grenade grants Overhealth equal to 30% of your Max Life for Biotic Grenade's duration."
+    "description": "+30% Biotic Grenade Radius. Biotic Grenade grants Overhealth equal to 30% of your Max Life for Biotic Grenade's duration."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_06_venomous.webp": {
     "name": "Venomous",
@@ -1097,7 +1097,7 @@
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_01_inspiring-strike.webp": {
     "name": "Inspiring Strike",
-    "description": "Shield Bash grants 30% increased movement speed for 2 seconds. Inspire's healing is instant when activated by Shield Bash."
+    "description": "Shield Bash grants 25% increased movement speed for 2 seconds. Inspire's healing is instant when activated by Shield Bash."
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_02_whiplash.webp": {
     "name": "Whiplash",
@@ -1113,7 +1113,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_03_burst-aid.webp": {
     "name": "Burst Aid",
-    "description": "Ability: Use Reload to consume 1 Repair Pack charge and heal 20% of Max Life and gain a burst of 50% Move Speed.­ (3s Cooldown)."
+    "description": "Ability: Use Reload to consume 1 Repair Pack charge and heal 20% of Max Life and gain a burst of 50% Move Speed. (3s Cooldown)."
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_04_optimizer.webp": {
     "name": "Optimizer",
@@ -1149,7 +1149,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_12_consecrated-ground.webp": {
     "name": "Consecrated Ground",
-    "description": "+25% Starting Ultimate Charge.­ While Rally is active, trigger Inspire every 1.5s and ability cooldowns refresh 25% faster."
+    "description": "+25% Starting Ultimate Charge. While Rally is active, trigger Inspire every 1.5s and ability cooldowns refresh 25% faster."
   },
   "illari/minorPerks/assets/perks/illari_minor_01_rapid-construction.webp": {
     "name": "Rapid Construction",
@@ -1169,7 +1169,7 @@
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_01_ulterior-motive.webp": {
     "name": "Ulterior Motive",
-    "description": "15% of Biotic Pawjectiles healing recovers fuel."
+    "description": "12% of Biotic Pawjectiles healing recovers fuel."
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_02_transport-shielding.webp": {
     "name": "Transport Shielding",
@@ -1197,15 +1197,15 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_04_tow-beans.webp": {
     "name": "Tow-Beans",
-    "description": "When you release a target from Lifeline or Catnapper, gain 20% fuel. ­ Restore 1% fuel for every 10 damage dealt."
+    "description": "When you release a target from Lifeline or Catnapper, gain 20% fuel. Restore 1% fuel for every 10 damage dealt."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_05_frenzy.webp": {
     "name": "Frenzy",
-    "description": "Ability: Your next Quick Melee slows and deals 40 damage over 3s and increases Quick Melee Attack Speed by 100% for 1s. ­ (8s Cooldown)."
+    "description": "Ability: Your next Quick Melee slows and deals 40 damage over 3s and increases Quick Melee Attack Speed by 100% for 1s. (8s Cooldown)."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_06_zoomies.webp": {
     "name": "Zoomies",
-    "description": "After activating Frenetic Flight for 0.5s, next time you collide with an enemy, explode for up to 120 damage and restore up to 40% fuel based on distance travelled. ­ (1.5s Cooldown)."
+    "description": "After activating Frenetic Flight for 0.5s, next time you collide with an enemy, explode for up to 120 damage and restore up to 40% fuel based on distance travelled. (1.5s Cooldown)."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_07_lindholm-inspiration.webp": {
     "name": "Lindholm Inspiration",
@@ -1221,11 +1221,11 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_10_bell-bomb.webp": {
     "name": "Bell Bomb",
-    "description": "Ability: Lifeline tethers an explosive Toy Ball, that explodes for up to 120 damage on impact. ­ (6s Cooldown)."
+    "description": "Ability: Lifeline tethers an explosive Toy Ball, that explodes for up to 120 damage on impact. (6s Cooldown)."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_11_scratch-ageddon.webp": {
     "name": "Scratch-ageddon",
-    "description": "+25% Starting Ultimate Charge.­ Catnapper scratches all nearby enemies on impact, slowing them and dealing 150 damage over 3s."
+    "description": "+25% Starting Ultimate Charge. Catnapper scratches all nearby enemies on impact, slowing them and dealing 150 damage over 3s."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_12_bouncing-biscuits.webp": {
     "name": "Bouncing Biscuits",
@@ -1309,7 +1309,7 @@
   },
   "kiriko/majorPerks/assets/perks/kiriko_major_02_foxtrot.webp": {
     "name": "Foxtrot",
-    "description": "Protection Suzu grants allies 30% increased movement speed for 4 seconds."
+    "description": "Protection Suzu grants allies 25% increased movement speed for 4 seconds."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_01_foxy-fireworks.webp": {
     "name": "Foxy Fireworks",
@@ -1333,7 +1333,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_06_supported-shooting.webp": {
     "name": "Supported Shooting",
-    "description": "+100% Healing Ofuda Seek Radius­ When Healing Ofuda heals allies, grant them 20% increased Attack Speed for 3s."
+    "description": "+100% Healing Ofuda Seek Radius When Healing Ofuda heals allies, grant them 20% increased Attack Speed for 3s."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_07_fleet-foot.webp": {
     "name": "Fleet Foot",
@@ -1357,7 +1357,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_12_our-bikes.webp": {
     "name": "Our Bikes",
-    "description": "After using Kitsune Rush, reset all other ability cooldowns. ­ Allies affected by Kitsune Rush are healed for 80 every 1s."
+    "description": "After using Kitsune Rush, reset all other ability cooldowns. Allies affected by Kitsune Rush are healed for 80 every 1s."
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_01_petal-protection.webp": {
     "name": "Petal Protection",
@@ -1365,7 +1365,7 @@
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_02_dashing-escape.webp": {
     "name": "Dashing Escape",
-    "description": "Rejuvenating Dash's distance is increased by 30%."
+    "description": "Rejuvenating Dash's distance is increased by 20%."
   },
   "lifeweaver/majorPerks/assets/perks/lifeweaver_major_01_sow-the-seed.webp": {
     "name": "Sow the Seed",
@@ -1445,7 +1445,7 @@
   },
   "mercy/minorPerks/assets/perks/mercy_minor_02_winged-reach.webp": {
     "name": "Winged Reach",
-    "description": "Guardian Angel's range is increased by 30%."
+    "description": "Guardian Angel's range is increased by 20%."
   },
   "mercy/majorPerks/assets/perks/mercy_major_01_chain-boost.webp": {
     "name": "Chain Boost",
@@ -1469,7 +1469,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_04_equivalent-exchange.webp": {
     "name": "Equivalent Exchange",
-    "description": "You have 3 charges of Resurrect with 33% reduced cast time but their cooldowns no longer refresh. ­ Dealing 750 Caduceus Blaster damage restores 1 charge."
+    "description": "You have 3 charges of Resurrect with 33% reduced cast time but their cooldowns no longer refresh. Dealing 750 Caduceus Blaster damage restores 1 charge."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_05_the-whambulance.webp": {
     "name": "The Whambulance",
@@ -1481,7 +1481,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_07_serenity.webp": {
     "name": "Serenity",
-    "description": "Sympathetic Recovery heals for 10% more and heals you even while you are healing a full health ally. ­ Caduceus Staff can overheal up to 50."
+    "description": "Sympathetic Recovery heals for 10% more and heals you even while you are healing a full health ally. Caduceus Staff can overheal up to 50."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_08_distortion.webp": {
     "name": "Distortion",
@@ -1493,7 +1493,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_10_angelic-acrobatics.webp": {
     "name": "Angelic Acrobatics",
-    "description": "+15% Guardian Angel Launch Speed.­ Guardian Angel's cooldown starts as soon as you jump or crouch."
+    "description": "+15% Guardian Angel Launch Speed. Guardian Angel's cooldown starts as soon as you jump or crouch."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_11_supply-surge.webp": {
     "name": "Supply Surge",
@@ -1517,7 +1517,7 @@
   },
   "mizuki/majorPerks/assets/perks/mizuki_major_02_quickstep.webp": {
     "name": "Quickstep",
-    "description": "While Katashiro Return is active, allies within Remedy Aura gain 20% increased movement speed."
+    "description": "While Katashiro Return is active, allies within Remedy Aura gain 15% increased movement speed."
   },
   "moira/minorPerks/assets/perks/moira_minor_01_destruction-s-divide.webp": {
     "name": "Destruction's Divide",
@@ -1617,7 +1617,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_05_bifurcation.webp": {
     "name": "Bifurcation",
-    "description": "After using an ability, your Active Restorative Stream chains to the previous target with 100% healing for 5s. You can place an additional Passive Restorative Stream."
+    "description": "After using an ability or Gadget, your Active Restorative Stream chains to the previous target with 100% healing for 5s. You can place an additional Passive Restorative Stream."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_06_tidal-save.webp": {
     "name": "Tidal Save",
@@ -1633,7 +1633,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_09_splash-strike.webp": {
     "name": "Splash Strike",
-    "description": "While Rushing Torrent is active, using Quick Melee while Airborne creates a short Guardian Wave with 75% effectiveness around you.­ (8s Cooldown)."
+    "description": "While Rushing Torrent is active, using Quick Melee while Airborne creates a short Guardian Wave with 75% effectiveness around you. (8s Cooldown)."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_10_waveshatter.webp": {
     "name": "Waveshatter",
@@ -1641,7 +1641,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_11_current-confluence.webp": {
     "name": "Current Confluence",
-    "description": "+25% Restorative Stream Duration.­ Allies affected by Passive Restorative Stream or Guardian Wave's Increased Healing Effect are healed for 30% of damage you deal."
+    "description": "+25% Restorative Stream Duration. Allies affected by Passive Restorative Stream or Guardian Wave's Increased Healing Effect are healed for 30% of damage you deal."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_major_01_ebb-and-flow.webp": {
     "name": "Ebb and Flow",
@@ -1717,7 +1717,7 @@
   },
   "dva/minorPerks/assets/perks/dva_minor_02_extended-boosters.webp": {
     "name": "Extended Boosters",
-    "description": "Hitting an enemy with Boosters deals 40% increased damage and extends the duration by 0.5 seconds."
+    "description": "Hitting an enemy with Boosters deals 40% increased damage and extends the duration by 0.4 seconds."
   },
   "dva/majorPerks/assets/perks/dva_major_01_shield-system.webp": {
     "name": "Shield System",
@@ -1733,7 +1733,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_02_legendary-loadout.webp": {
     "name": "Legendary Loadout",
-    "description": "Micro Missiles are replaced with­ 6 Heavy Rockets, which deal 375% more explosive damage and have 100% increased radius."
+    "description": "Micro Missiles are replaced with 6 Heavy Rockets, which deal 375% more explosive damage and have 100% increased radius."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_03_overstocked.webp": {
     "name": "Overstocked",
@@ -1745,11 +1745,11 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_05_ignition-burst.webp": {
     "name": "Ignition Burst",
-    "description": "Boosters damage Burn enemies for 40 damage over 2s."
+    "description": "Boosters damage Burn enemies for 30 damage over 2s."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_06_meka-punch.webp": {
     "name": "MEKA Punch",
-    "description": "While using Boosters, Quick Melee has 50% more Attack Speed. ­ Quick Melee and Boosters eliminations reset the cooldown of Boosters."
+    "description": "While using Boosters, Quick Melee has 50% more Attack Speed. Quick Melee and Boosters eliminations reset the cooldown of Boosters."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_07_tokki-slam.webp": {
     "name": "Tokki Slam",
@@ -1757,7 +1757,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_08_facetanking.webp": {
     "name": "Facetanking",
-    "description": "When you mitigate 150 damage with Defense Matrix, heal yourself for 15% of that damage and all other allies within 6m for 25% of that damage."
+    "description": "When you mitigate 150 damage with Defense Matrix, heal yourself for 10% of that damage and all other allies within 6m for 25% of that damage."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_09_stat-boost.webp": {
     "name": "Stat Boost",
@@ -1773,7 +1773,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_12_df1b48ee1dca0920.png": {
     "name": "MEKA Evac Shield",
-    "description": "+50% Call Mech Radius.­ When ejecting or re-entering your Mech, grant Overhealth equal to 20% of your Max Life to all nearby allies for 5s."
+    "description": "+50% Call Mech Radius. When ejecting or re-entering your Mech, grant Overhealth equal to 20% of your Max Life to all nearby allies for 5s."
   },
   "domina/minorPerks/assets/perks/domina_minor_01_efficient-design.webp": {
     "name": "Efficient Design",
@@ -2273,7 +2273,7 @@
   },
   "winston/minorPerks/assets/perks/winston_minor_01_electric-charge.webp": {
     "name": "Electric Charge",
-    "description": "Winston gains 10% movement speed for each enemy he is damaging with Tesla Cannon's primary fire, up to 30%."
+    "description": "Winston gains 7% movement speed for each enemy he is damaging with Tesla Cannon's primary fire, up to 30%."
   },
   "winston/minorPerks/assets/perks/winston_minor_02_heavy-landing.webp": {
     "name": "Heavy Landing",
@@ -2285,7 +2285,7 @@
   },
   "winston/majorPerks/assets/perks/winston_major_02_revitalizing-barrier.webp": {
     "name": "Revitalizing Barrier",
-    "description": "Barrier Projector heals allies within it for 35 health per second."
+    "description": "Barrier Projector heals allies within it for 30 health per second."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_01_circuit-breaker.webp": {
     "name": "Circuit Breaker",
@@ -2293,7 +2293,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_02_electro-cluster.webp": {
     "name": "Electro Cluster",
-    "description": "+15% Tesla Cannon Primary Fire Max Range.­ Tesla Cannon's Primary Fire deals 2% increased damage per enemy being hit."
+    "description": "+15% Tesla Cannon Primary Fire Max Range. Tesla Cannon's Primary Fire deals 2% increased damage per enemy being hit."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_03_lightning-rod.webp": {
     "name": "Lightning Rod",
@@ -2305,7 +2305,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_05_primal-punch.webp": {
     "name": "Primal Punch",
-    "description": "Melee or Jump Pack or Tesla Cannon Secondary Fire eliminations reset Jump Pack cooldown.­ For every 25 Armor you have, gain 3% Melee damage."
+    "description": "Melee or Jump Pack or Tesla Cannon Secondary Fire eliminations reset Jump Pack cooldown. For every 25 Armor you have, gain 3% Melee damage."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_06_moon-landing.webp": {
     "name": "Moon Landing",
@@ -2321,11 +2321,11 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_09_tesla-field.webp": {
     "name": "Tesla Field",
-    "description": "Enemies within Barrier Projector take 40 Electric damage every 1s."
+    "description": "Enemies within Barrier Projector take 30 Electric damage every 1s."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp": {
     "name": "Surge Protector",
-    "description": "Allies within Barrier Projector are healed for 30 every 1s."
+    "description": "Allies within Barrier Projector are healed for 20 every 1s."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp": {
     "name": "Primal Slam",
@@ -2333,11 +2333,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp": {
     "name": "Lucheng Launchers",
-    "description": "Jump Pack's damage becomes Electric and increases by up to 75% while airborne. During Primal Rage, this is doubled."
-  },
-  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
-    "name": "Steamroller",
-    "description": "Roll impacts deal 100% more damage to Tanks."
+    "description": "Jump Pack's damage becomes Electric and increases by up to 100% while airborne. During Primal Rage, this is doubled."
   },
   "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp": {
     "name": "Multi-Ball",
@@ -2347,17 +2343,13 @@
     "name": "Hang Time",
     "description": "Piledriver winds up longer, gaining air control and dealing up to 50% more damage."
   },
-  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp": {
-    "name": "Adaptive Barrier",
-    "description": "Adaptive Shield generates a 1 second barrier on activation."
-  },
   "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp": {
     "name": "Jump-Ups",
     "description": "Secondary Fire's self-knockback is increased by 75%."
   },
   "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp": {
     "name": "Spotter",
-    "description": "Projected Barrier activates ally health regeneration and increases their movement speed by 20%."
+    "description": "Projected Barrier activates ally health regeneration and increases their movement speed by 15%."
   },
   "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp": {
     "name": "Extra Oomph",
@@ -2389,7 +2381,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_06_lifelift.webp": {
     "name": "Lifelift",
-    "description": "+50% Particle Barrier Size. ­ Increase Barrier Health by 50% of Bonus Max Life from Items."
+    "description": "+50% Particle Barrier Size. Increase Barrier Health by 50% of Bonus Max Life from Items."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_07_barrier-benefits.webp": {
     "name": "Barrier Benefits",
@@ -2405,7 +2397,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_10_here-to-spot-you.webp": {
     "name": "Here To Spot You",
-    "description": "+20% Projected Barrier Range.­ Projected Barrier pulls you to the targeted ally and heals you for 30% of Max Life over 3s."
+    "description": "+20% Projected Barrier Range. Projected Barrier pulls you to the targeted ally and heals you for 30% of Max Life over 3s."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_11_fission-field.webp": {
     "name": "Fission Field",
@@ -2413,7 +2405,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_12_graviton-anomaly.webp": {
     "name": "Graviton Anomaly",
-    "description": "+25% Ultimate Cost Reduction­ Graviton Surge base damage is increased to 30 and increased by Energy, but has 25% reduced duration."
+    "description": "+25% Ultimate Cost Reduction Graviton Surge base damage is increased to 30 and increased by Energy, but has 25% reduced duration."
   },
   "dmon/minorPerks/assets/perks/dmon_minor_01_a49a4aa586ec9a0f.png": {
     "name": "Beast Within",
@@ -2425,7 +2417,7 @@
   },
   "dmon/majorPerks/assets/perks/dmon_major_01_b87f463706a6816a.png": {
     "name": "Overstrike",
-    "description": "Surging Strike gains 150% lifesteal."
+    "description": "Surging Strike gains 125% lifesteal."
   },
   "dmon/majorPerks/assets/perks/dmon_major_02_46d8466d7de4b04d.png": {
     "name": "Focused Fusion",
@@ -2441,10 +2433,34 @@
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png": {
     "name": "Transfusion",
-    "description": "Reduce Infuse's cooldown from damage and healing dealt."
+    "description": "Reduce Infuse's cooldown from damage dealt."
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png": {
     "name": "Cost of Life",
     "description": "Sacrifice 25 maximum health. Eternal Scepter healing is increased by 20%."
+  },
+  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png": {
+    "name": "Pack Rat",
+    "description": "Health Packs heal an additional 100 health."
+  },
+  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
+    "name": "Steamroller",
+    "description": "Roll impacts deal 125% more damage to Tanks."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png": {
+    "name": "Storm Protection",
+    "description": "Weatherproof lasts 1 additional second."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_4ea131615c69dd3c.png": {
+    "name": "Wiretap",
+    "description": "Health packs restore 30 additional health and reveal enemies that pick them up."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_86414236a2cc3198.png": {
+    "name": "Static Recharge",
+    "description": "Convert 100 health to shields. Roughhouse regenerates 75 shields over 2 seconds on impact."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_ababb7ef23918d85.png": {
+    "name": "Knockout",
+    "description": "Eliminations reset the cooldown of Roughhouse."
   }
 }

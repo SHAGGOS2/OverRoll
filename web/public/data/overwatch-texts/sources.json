@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-20",
+  "checked": "2026-12-10",
   "publisher": "Blizzard Entertainment",
   "sources": {
     "pt-br": {
@@ -56,7 +56,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/pt-br/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/pt-br/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/pt-br/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/pt-br/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/pt-br/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/pt-br/heroes/hudson/"
     },
     "en-us": {
       "anran": "https://overwatch.blizzard.com/en-us/heroes/anran/",
@@ -112,7 +113,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/en-us/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/en-us/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/en-us/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/en-us/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/en-us/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/en-us/heroes/hudson/"
     },
     "de-de": {
       "anran": "https://overwatch.blizzard.com/de-de/heroes/anran/",
@@ -168,7 +170,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/de-de/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/de-de/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/de-de/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/de-de/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/de-de/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/de-de/heroes/hudson/"
     },
     "ko-kr": {
       "anran": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
@@ -224,7 +227,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/ko-kr/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/ko-kr/heroes/hudson/"
     },
     "fr-fr": {
       "anran": "https://overwatch.blizzard.com/fr-fr/heroes/anran/",
@@ -280,7 +284,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/fr-fr/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/fr-fr/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/fr-fr/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/fr-fr/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/fr-fr/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/fr-fr/heroes/hudson/"
     },
     "es-mx": {
       "anran": "https://overwatch.blizzard.com/es-mx/heroes/anran/",
@@ -336,7 +341,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/es-mx/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/es-mx/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/es-mx/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/es-mx/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/es-mx/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/es-mx/heroes/hudson/"
     },
     "ja-jp": {
       "anran": "https://overwatch.blizzard.com/ja-jp/heroes/anran/",
@@ -392,7 +398,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/ja-jp/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/ja-jp/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/ja-jp/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/ja-jp/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/ja-jp/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/ja-jp/heroes/hudson/"
     },
     "zh-tw": {
       "ashe": "https://overwatch.blizzard.com/zh-tw/heroes/ashe/",
@@ -504,7 +511,8 @@
       "wrecking-ball": "https://overwatch.blizzard.com/es-es/heroes/wrecking-ball/",
       "zarya": "https://overwatch.blizzard.com/es-es/heroes/zarya/",
       "dmon": "https://overwatch.blizzard.com/es-es/heroes/dmon/",
-      "doctrine": "https://overwatch.blizzard.com/es-es/heroes/doctrine/"
+      "doctrine": "https://overwatch.blizzard.com/es-es/heroes/doctrine/",
+      "hudson": "https://overwatch.blizzard.com/es-es/heroes/hudson/"
     }
   },
   "adaptations": {
@@ -513,5 +521,43 @@
       "officialMainlandData": "https://ld5.res.netease.com/pc/zt/20241115153332/static/heroConfigs.json",
       "description": "Simplified Chinese regional editorial adaptation from current official zh-TW and en-US hero pages; verified mainland names retained by icon identity where available."
     }
+  },
+  "review": {
+    "date": "2026-12-10",
+    "englishRosterPagesChecked": 55,
+    "localizedHeroPagesRefreshed": [
+      "anran",
+      "ashe",
+      "cassidy",
+      "echo",
+      "emre",
+      "freja",
+      "genji",
+      "mei",
+      "reaper",
+      "sierra",
+      "sojourn",
+      "soldier-76",
+      "torbjorn",
+      "vendetta",
+      "venture",
+      "ana",
+      "brigitte",
+      "jetpack-cat",
+      "kiriko",
+      "lifeweaver",
+      "mercy",
+      "mizuki",
+      "wuyang",
+      "dva",
+      "winston",
+      "wrecking-ball",
+      "zarya",
+      "dmon",
+      "doctrine",
+      "hudson"
+    ],
+    "patch": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/",
+    "simplifiedChineseMechanics": "Editorial descriptions retain regional terminology and follow current English publisher mechanics; new Hudson text is from the official mainland publisher."
   }
 }

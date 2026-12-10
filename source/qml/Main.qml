@@ -293,7 +293,7 @@ ApplicationWindow {
                             anchors.fill: parent
                             anchors.margins: moduleOverlayCard.mini ? 4 : 10
                             spacing: moduleOverlayCard.mini ? 2 : 7
-                            Text {
+                            Text { textFormat: Text.PlainText;
                                 Layout.fillWidth: true
                                 text: modelData.name || ""
                                 visible: appController.overlayShowNames && !moduleOverlayCard.mini
@@ -317,7 +317,7 @@ ApplicationWindow {
                                 asynchronous: true
                                 cache: true
                             }
-                            Text {
+                            Text { textFormat: Text.PlainText;
                                 Layout.fillWidth: true
                                 text: modelData.hero ? String(modelData.hero.name).toUpperCase() : "?"
                                 color: "#ffffff"
@@ -327,7 +327,7 @@ ApplicationWindow {
                                 horizontalAlignment: Text.AlignHCenter
                                 elide: Text.ElideRight
                             }
-                            Text {
+                            Text { textFormat: Text.PlainText;
                                 Layout.fillWidth: true
                                 text: modelData.hero && modelData.hero.variant
                                       ? modelData.hero.variant.name
@@ -369,7 +369,7 @@ ApplicationWindow {
                         cache: true
                     }
 
-                    Text {
+                    Text { textFormat: Text.PlainText;
                         Layout.fillWidth: true
                         text: window.rouletteWinner
                               ? window.rouletteDisplayName(window.rouletteWinner).toUpperCase()
@@ -1241,7 +1241,7 @@ ApplicationWindow {
             ColumnLayout {
                 Layout.preferredWidth: 310
                 spacing: 0
-                Text {
+                Text { textFormat: Text.PlainText;
                     text: "OverRoll"
                     color: window.text
                     font.family: "Rajdhani"
@@ -1249,7 +1249,7 @@ ApplicationWindow {
                     font.weight: Font.DemiBold
                     font.letterSpacing: 0
                 }
-                Text {
+                Text { textFormat: Text.PlainText;
                     text: L10n.headerSubtitles[window.displayLocale] || "RANDOM HERO PICKER"
                     color: window.orange
                     font.family: "Rajdhani"
@@ -1270,7 +1270,7 @@ ApplicationWindow {
                 hoverEnabled: true
                 onHoveredChanged: if (hovered && appController.performanceMode === "high") appController.playUiSound("nav_hover")
                 onClicked: window.navigatePage("local")
-                contentItem: Text {
+                contentItem: Text { textFormat: Text.PlainText;
                     text: window.localizedSnapshotLabel(appController.snapshotLabel)
                     color: window.orange
                     font.family: "Rajdhani"
@@ -1412,7 +1412,7 @@ ApplicationWindow {
                         anchors.margins: 10
                         spacing: 8
 
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             text: ui.prepare
                             color: window.orange
                             font.family: "Rajdhani"
@@ -1476,7 +1476,7 @@ ApplicationWindow {
                                             RowLayout {
                                                 Layout.fillWidth: true
                                                 OWButton { Layout.preferredWidth: 54; text: "−"; onClicked: appController.setUnifiedPlayerCount(appController.playerCount - 1) }
-                                                Text {
+                                                Text { textFormat: Text.PlainText;
                                                     Layout.fillWidth: true
                                                     text: appController.playerCount + " " + ui.players
                                                     color: window.text
@@ -1506,7 +1506,7 @@ ApplicationWindow {
                                         anchors.fill: parent
                                         spacing: 7
 
-                                        Text {
+                                        Text { textFormat: Text.PlainText;
                                             Layout.fillWidth: true
                                             text: window.ss("roulette_weight_hint")
                                             color: window.muted
@@ -1516,7 +1516,7 @@ ApplicationWindow {
                                         }
                                         RowLayout {
                                             Layout.fillWidth: true
-                                            Text {
+                                            Text { textFormat: Text.PlainText;
                                                 Layout.fillWidth: true
                                                 text: window.rouletteCatalogDefinition.name.toUpperCase()
                                                 color: window.orange
@@ -1525,7 +1525,7 @@ ApplicationWindow {
                                                 font.bold: true
                                                 elide: Text.ElideRight
                                             }
-                                            Text {
+                                            Text { textFormat: Text.PlainText;
                                                 text: window.rouletteRows().length + " " + (ui.catalog_entries || (window.displayLocale.indexOf("es-") === 0 ? "personajes" : "characters"))
                                                 color: window.muted
                                                 font.family: "Open Sans"
@@ -1537,7 +1537,7 @@ ApplicationWindow {
                                             Layout.preferredHeight: 36
                                             color: "#0b1e31"
                                             border.color: window.line
-                                            Text {
+                                            Text { textFormat: Text.PlainText;
                                                 anchors.centerIn: parent
                                                 text: window.rouletteTotalWeight() + " " + window.ss("roulette_slots")
                                                 color: window.text
@@ -1547,7 +1547,7 @@ ApplicationWindow {
                                             }
                                         }
 
-                                        Text { text: window.ss("roulette_roles"); color: window.muted; font.family: "Open Sans"; font.pixelSize: 10 }
+                                        Text { textFormat: Text.PlainText; text: window.ss("roulette_roles"); color: window.muted; font.family: "Open Sans"; font.pixelSize: 10 }
                                         RowLayout {
                                             Layout.fillWidth: true
                                             spacing: 4
@@ -1575,7 +1575,7 @@ ApplicationWindow {
                                             onTextChanged: { window.rouletteHeroSearch = text; window.rouletteRevision += 1 }
                                         }
 
-                                        Text {
+                                        Text { textFormat: Text.PlainText;
                                             Layout.fillWidth: true
                                             text: window.rouletteSelectedCount() + " " + window.ss("roulette_selected") + " · " + window.rouletteTotalWeight() + " " + window.ss("roulette_slots")
                                             color: window.orange
@@ -1620,8 +1620,8 @@ ApplicationWindow {
                                                     ColumnLayout {
                                                         Layout.fillWidth: true
                                                         spacing: 0
-                                                        Text { Layout.fillWidth: true; text: window.rouletteDisplayName(modelData); color: window.text; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true; elide: Text.ElideRight }
-                                                        Text { text: window.rouletteGroupName(modelData.role).toUpperCase(); color: modelData.role === "tank" ? "#42c8ff" : modelData.role === "damage" ? "#ff5b69" : "#5ce1a2"; font.family: "Rajdhani"; font.pixelSize: 8; font.bold: true }
+                                                        Text { textFormat: Text.PlainText; Layout.fillWidth: true; text: window.rouletteDisplayName(modelData); color: window.text; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true; elide: Text.ElideRight }
+                                                        Text { textFormat: Text.PlainText; text: window.rouletteGroupName(modelData.role).toUpperCase(); color: modelData.role === "tank" ? "#42c8ff" : modelData.role === "damage" ? "#ff5b69" : "#5ce1a2"; font.family: "Rajdhani"; font.pixelSize: 8; font.bold: true }
                                                     }
                                                     RowLayout {
                                                         visible: chosen
@@ -1632,10 +1632,10 @@ ApplicationWindow {
                                                             Layout.preferredHeight: 28
                                                             color: controlEnabled ? "#1c4164" : "#10283e"
                                                             border.color: controlEnabled ? window.line : "#17334d"
-                                                            Text { anchors.centerIn: parent; text: "−"; color: parent.controlEnabled ? window.text : window.muted; font.pixelSize: 16; font.bold: true }
+                                                            Text { textFormat: Text.PlainText; anchors.centerIn: parent; text: "−"; color: parent.controlEnabled ? window.text : window.muted; font.pixelSize: 16; font.bold: true }
                                                             MouseArea { anchors.fill: parent; enabled: parent.controlEnabled; onClicked: window.changeRouletteHeroWeight(modelData.key, -1) }
                                                         }
-                                                        Text {
+                                                        Text { textFormat: Text.PlainText;
                                                             Layout.preferredWidth: 24
                                                             text: "x" + heroWeight
                                                             color: window.orange
@@ -1650,10 +1650,10 @@ ApplicationWindow {
                                                             Layout.preferredHeight: 28
                                                             color: controlEnabled ? "#1c4164" : "#10283e"
                                                             border.color: controlEnabled ? window.line : "#17334d"
-                                                            Text { anchors.centerIn: parent; text: "+"; color: parent.controlEnabled ? window.text : window.muted; font.pixelSize: 16; font.bold: true }
+                                                            Text { textFormat: Text.PlainText; anchors.centerIn: parent; text: "+"; color: parent.controlEnabled ? window.text : window.muted; font.pixelSize: 16; font.bold: true }
                                                             MouseArea { anchors.fill: parent; enabled: parent.controlEnabled; onClicked: window.changeRouletteHeroWeight(modelData.key, 1) }
                                                         }
-                                                        Text {
+                                                        Text { textFormat: Text.PlainText;
                                                             Layout.preferredWidth: 42
                                                             text: heroProbability + "%"
                                                             color: window.muted
@@ -1666,11 +1666,11 @@ ApplicationWindow {
                                                             Layout.preferredHeight: 28
                                                             color: "#402033"
                                                             border.color: "#7b3145"
-                                                            Text { anchors.centerIn: parent; text: "×"; color: "#ff7384"; font.pixelSize: 15; font.bold: true }
+                                                            Text { textFormat: Text.PlainText; anchors.centerIn: parent; text: "×"; color: "#ff7384"; font.pixelSize: 15; font.bold: true }
                                                             MouseArea { anchors.fill: parent; enabled: !window.rouletteSpinning; onClicked: window.toggleRouletteHero(modelData.key) }
                                                         }
                                                     }
-                                                    Text { visible: !chosen; text: "+"; color: window.muted; font.pixelSize: 17; font.bold: true }
+                                                    Text { textFormat: Text.PlainText; visible: !chosen; text: "+"; color: window.muted; font.pixelSize: 17; font.bold: true }
                                                 }
                                             }
                                         }
@@ -1766,7 +1766,7 @@ ApplicationWindow {
                                                 textRole: "name"
                                                 valueRole: "id"
                                                 onActivated: appController.setQuickRole(currentValue)
-                                                contentItem: Text { text: quickRoleBox.displayText; color: window.text; leftPadding: 10; verticalAlignment: Text.AlignVCenter; font.family: "Rajdhani"; font.pixelSize: 11 }
+                                                contentItem: Text { textFormat: Text.PlainText; text: quickRoleBox.displayText; color: window.text; leftPadding: 10; verticalAlignment: Text.AlignVCenter; font.family: "Rajdhani"; font.pixelSize: 11 }
                                                 background: Rectangle { color: "#0b1e31"; border.color: window.line }
                                             }
                                             OWButton { Layout.preferredWidth: 82; Layout.preferredHeight: 36; text: ui.random; onClicked: appController.quickRoll() }
@@ -1808,10 +1808,10 @@ ApplicationWindow {
                             ColumnLayout {
                                 Layout.fillWidth: true
                                 spacing: 0
-                                Text { text: ui.result; color: window.orange; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true }
-                                Text { text: window.selectedFormat === "roulette" ? window.ss("roulette_custom_title") : window.localizedResultTitle(appController.resultTitle); color: window.text; font.family: "Rajdhani"; font.pixelSize: 22; font.weight: Font.DemiBold }
+                                Text { textFormat: Text.PlainText; text: ui.result; color: window.orange; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true }
+                                Text { textFormat: Text.PlainText; text: window.selectedFormat === "roulette" ? window.ss("roulette_custom_title") : window.localizedResultTitle(appController.resultTitle); color: window.text; font.family: "Rajdhani"; font.pixelSize: 22; font.weight: Font.DemiBold }
                             }
-                            Text { text: window.selectedFormat === "roulette" ? (window.rouletteSelectedCount() + " " + window.ss("roulette_selected") + " · " + window.rouletteSlots + " " + window.ss("roulette_slots")) : window.localizedResultSummary(appController.resultSummary); color: window.muted; font.family: "Open Sans"; font.pixelSize: 11 }
+                            Text { textFormat: Text.PlainText; text: window.selectedFormat === "roulette" ? (window.rouletteSelectedCount() + " " + window.ss("roulette_selected") + " · " + window.rouletteSlots + " " + window.ss("roulette_slots")) : window.localizedResultSummary(appController.resultSummary); color: window.muted; font.family: "Open Sans"; font.pixelSize: 11 }
                         }
 
                         Item {
@@ -1822,8 +1822,8 @@ ApplicationWindow {
                                 anchors.centerIn: parent
                                 spacing: 10
                                 visible: window.selectedFormat !== "roulette" && !appController.hasResults
-                                Text { anchors.horizontalCenter: parent.horizontalCenter; text: window.localizedBackendText(appController.resultTitle); color: window.text; font.family: "Rajdhani"; font.pixelSize: 22; font.bold: true }
-                                Text { anchors.horizontalCenter: parent.horizontalCenter; text: window.localizedBackendText(appController.status); color: window.muted; font.family: "Open Sans"; font.pixelSize: 12 }
+                                Text { textFormat: Text.PlainText; anchors.horizontalCenter: parent.horizontalCenter; text: window.localizedBackendText(appController.resultTitle); color: window.text; font.family: "Rajdhani"; font.pixelSize: 22; font.bold: true }
+                                Text { textFormat: Text.PlainText; anchors.horizontalCenter: parent.horizontalCenter; text: window.localizedBackendText(appController.status); color: window.muted; font.family: "Open Sans"; font.pixelSize: 12 }
                                 Rectangle { anchors.horizontalCenter: parent.horizontalCenter; width: 180; height: 3; color: window.orange }
                             }
 
@@ -1944,7 +1944,7 @@ ApplicationWindow {
                                                     cache: true
                                                     asynchronous: false
                                                 }
-                                                Text {
+                                                Text { textFormat: Text.PlainText;
                                                     anchors.centerIn: parent
                                                     width: parent.width - 18
                                                     text: window.rouletteSpinning ? "…" : window.rouletteWinner ? window.rouletteDisplayName(window.rouletteWinner) : window.rouletteEntries.length ? window.ss("roulette_spin_hint") : "?"
@@ -1994,7 +1994,7 @@ ApplicationWindow {
                                                 anchors.centerIn: parent
                                                 width: parent.width - 20
                                                 spacing: 3
-                                                Text {
+                                                Text { textFormat: Text.PlainText;
                                                     anchors.horizontalCenter: parent.horizontalCenter
                                                     text: window.rouletteMessage.length ? window.rouletteMessage : window.ss("roulette_pick_heroes")
                                                     color: window.rouletteWinner ? window.orange : window.text
@@ -2005,7 +2005,7 @@ ApplicationWindow {
                                                     elide: Text.ElideRight
                                                     width: parent.width
                                                 }
-                                                Text {
+                                                Text { textFormat: Text.PlainText;
                                                     anchors.horizontalCenter: parent.horizontalCenter
                                                     text: window.ss("roulette_rule_note")
                                                     color: window.muted
@@ -2030,8 +2030,8 @@ ApplicationWindow {
                                             anchors.fill: parent
                                             anchors.margins: 8
                                             spacing: 6
-                                            Text { text: window.ss("roulette_entries"); color: window.orange; font.family: "Rajdhani"; font.pixelSize: 14; font.bold: true }
-                                            Text { Layout.fillWidth: true; text: window.rouletteEntries.length ? window.rouletteEntries.length + " " + window.ss("roulette_slots") : window.ss("roulette_not_built"); color: window.muted; font.family: "Open Sans"; font.pixelSize: 10; wrapMode: Text.Wrap }
+                                            Text { textFormat: Text.PlainText; text: window.ss("roulette_entries"); color: window.orange; font.family: "Rajdhani"; font.pixelSize: 14; font.bold: true }
+                                            Text { textFormat: Text.PlainText; Layout.fillWidth: true; text: window.rouletteEntries.length ? window.rouletteEntries.length + " " + window.ss("roulette_slots") : window.ss("roulette_not_built"); color: window.muted; font.family: "Open Sans"; font.pixelSize: 10; wrapMode: Text.Wrap }
                                             ListView {
                                                 id: rouletteEntryList
                                                 Layout.fillWidth: true
@@ -2054,13 +2054,13 @@ ApplicationWindow {
                                                         anchors.fill: parent
                                                         anchors.margins: 4
                                                         spacing: 6
-                                                        Text { Layout.preferredWidth: 26; text: index + 1; color: window.orange; font.family: "Rajdhani"; font.pixelSize: 12; font.bold: true; horizontalAlignment: Text.AlignHCenter }
+                                                        Text { textFormat: Text.PlainText; Layout.preferredWidth: 26; text: index + 1; color: window.orange; font.family: "Rajdhani"; font.pixelSize: 12; font.bold: true; horizontalAlignment: Text.AlignHCenter }
                                                         Image { Layout.preferredWidth: 36; Layout.preferredHeight: 36; source: window.overwatchPortrait(modelData); sourceSize.width: 48; sourceSize.height: 48; fillMode: Image.PreserveAspectCrop; cache: true; asynchronous: false }
                                                         ColumnLayout {
                                                             Layout.fillWidth: true
                                                             spacing: 0
-                                                            Text { Layout.fillWidth: true; text: window.rouletteDisplayName(modelData); color: window.text; font.family: "Rajdhani"; font.pixelSize: 11; font.bold: true; elide: Text.ElideRight }
-                                                            Text { text: window.rouletteGroupName(modelData.role).toUpperCase(); color: modelData.role === "tank" ? "#42c8ff" : modelData.role === "damage" ? "#ff5b69" : "#5ce1a2"; font.family: "Rajdhani"; font.pixelSize: 8; font.bold: true }
+                                                            Text { textFormat: Text.PlainText; Layout.fillWidth: true; text: window.rouletteDisplayName(modelData); color: window.text; font.family: "Rajdhani"; font.pixelSize: 11; font.bold: true; elide: Text.ElideRight }
+                                                            Text { textFormat: Text.PlainText; text: window.rouletteGroupName(modelData.role).toUpperCase(); color: modelData.role === "tank" ? "#42c8ff" : modelData.role === "damage" ? "#ff5b69" : "#5ce1a2"; font.family: "Rajdhani"; font.pixelSize: 8; font.bold: true }
                                                         }
                                                     }
                                                 }
@@ -2125,7 +2125,7 @@ ApplicationWindow {
                             visible: window.selectedFormat !== "roulette" && appController.status.length && appController.hasResults
                             color: "#102941"
                             border.color: window.line
-                            Text { anchors.fill: parent; anchors.margins: 6; text: window.localizedBackendText(appController.status); color: "#b8cee1"; font.family: "Open Sans"; font.pixelSize: 10; verticalAlignment: Text.AlignVCenter; elide: Text.ElideRight }
+                            Text { textFormat: Text.PlainText; anchors.fill: parent; anchors.margins: 6; text: window.localizedBackendText(appController.status); color: "#b8cee1"; font.family: "Open Sans"; font.pixelSize: 10; verticalAlignment: Text.AlignVCenter; elide: Text.ElideRight }
                         }
                     }
                 }
@@ -2245,7 +2245,7 @@ ApplicationWindow {
             ColumnLayout {
                 Layout.fillWidth: true
                 spacing: 1
-                Text {
+                Text { textFormat: Text.PlainText;
                     Layout.fillWidth: true
                     text: appController.locale === "en-us"
                           ? "A SECRET HAS BEEN REVEALED!"
@@ -2256,7 +2256,7 @@ ApplicationWindow {
                     font.bold: true
                     elide: Text.ElideRight
                 }
-                Text {
+                Text { textFormat: Text.PlainText;
                     id: secretCode
                     Layout.fillWidth: true
                     text: "DPS78"
@@ -2266,7 +2266,7 @@ ApplicationWindow {
                     font.bold: true
                     elide: Text.ElideRight
                 }
-                Text {
+                Text { textFormat: Text.PlainText;
                     id: secretDescription
                     Layout.fillWidth: true
                     text: appController.locale === "en-us"

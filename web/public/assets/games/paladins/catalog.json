@@ -39,12 +39,6 @@
       "portrait": "imani.png"
     },
     {
-      "key": "kasumi",
-      "name": "Kasumi",
-      "role": "damage",
-      "portrait": "kasumi.png"
-    },
-    {
       "key": "kinessa",
       "name": "Kinessa",
       "role": "damage",
@@ -139,6 +133,12 @@
       "name": "Evie",
       "role": "flank",
       "portrait": "evie.png"
+    },
+    {
+      "key": "kasumi",
+      "name": "Kasumi",
+      "role": "flank",
+      "portrait": "kasumi.png"
     },
     {
       "key": "koga",
@@ -356,5 +356,11 @@
       "role": "support",
       "portrait": "ying.png"
     }
+  ],
+  "checked_at": "2026-12-09",
+  "verified_sources": [
+    "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5963413094344638713",
+    "https://store.steampowered.com/news/posts/?appgroupname=Paladins%C2%AE&appids=444090&enddate=1725403600&feed=steam_community_announcements",
+    "https://steamcommunity.com/app/444090/announcements/"
   ]
 }

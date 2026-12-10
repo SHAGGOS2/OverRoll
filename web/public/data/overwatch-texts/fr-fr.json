@@ -9,7 +9,7 @@
   },
   "anran/majorPerks/assets/perks/anran_major_01_short-fuse.webp": {
     "name": "Mèche courte",
-    "description": "Lorsque vous touchez une cible adverse avec Ruée ardente, son temps de recharge est réduit de 1,5 s."
+    "description": "Lorsque vous touchez une cible adverse avec Ruée ardente, son temps de recharge est réduit de 1 s."
   },
   "anran/majorPerks/assets/perks/anran_major_02_hungering-blaze.webp": {
     "name": "Flambée dévorante",
@@ -77,7 +77,7 @@
   },
   "ashe/stadiumPowers/assets/perks/ashe_stadium_12_pinbob.webp": {
     "name": "B.O.B. téléguidé",
-    "description": "Capacité : Une fois que B.O.B. a fini de charger, réactivez la capacité ultime pour le faire charger à nouveau. (Temps de recharge : 3 s).­ Les éliminations réinitialisent le temps de recharge et augmentent la durée de B.O.B. de 2 s."
+    "description": "Capacité : Une fois que B.O.B. a fini de charger, réactivez la capacité ultime pour le faire charger à nouveau. (Temps de recharge : 3 s). Les éliminations réinitialisent le temps de recharge et augmentent la durée de B.O.B. de 2 s."
   },
   "bastion/minorPerks/assets/perks/bastion_minor_01_smart-bomb.webp": {
     "name": "Bombe intelligente",
@@ -101,7 +101,7 @@
   },
   "cassidy/minorPerks/assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png": {
     "name": "En selle",
-    "description": "Après l’utilisation de Roulade, Cassidy obtient un bonus de vitesse de déplacement de 60 % qui se dissipe en 1,5 s."
+    "description": "Après l’utilisation de Roulade, Cassidy obtient un bonus de vitesse de déplacement de 45 % qui se dissipe en 2 s."
   },
   "cassidy/majorPerks/assets/perks/cassidy_major_01_rollin--round-up.webp": {
     "name": "Roulade guérisseuse",
@@ -125,7 +125,7 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_04_think-flasht.webp": {
     "name": "Grenade instinctive",
-    "description": "Vous lâchez une grenade flash lorsque vous initiez une roulade.­ La durée d’entrave de Grenade flash est augmentée de 25 %."
+    "description": "Vous lâchez une grenade flash lorsque vous initiez une roulade. La durée d’entrave de Grenade flash est augmentée de 25 %."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_05_easy-rider.webp": {
     "name": "Easy Rider",
@@ -141,11 +141,11 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_08_barrage-blastin.webp": {
     "name": "Déluge de balles",
-    "description": "La première fois que vous tombez à court de munitions lorsque Mitraillage est actif, vous rechargez immédiatement et continuez à tirer, mais les dégâts sont réduits de 60 %."
+    "description": "La première fois que vous tombez à court de munitions lorsque Mitraillage est actif, vous rechargez immédiatement et continuez à tirer, mais les dégâts sont réduits de 50 %."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_major_02_silver-bullet.webp": {
     "name": "Balle d’argent",
-    "description": "Mitraillage est remplacé par Capacité : Vous tirez une balle perforante de Pacificateur qui inflige 50 points de dégâts supplémentaires en 2,5 s. Le temps de recharge est réinitialisé lorsque vous utilisez une capacité ou un gadget."
+    "description": "Mitraillage est remplacé par Capacité : Vous tirez une balle perforante de Pacificateur qui inflige 60 points de dégâts supplémentaires en 2,5 s. Le temps de recharge est réinitialisé lorsque vous utilisez une capacité ou un gadget."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_10_buck-wild.webp": {
     "name": "Fou de la gâchette",
@@ -173,7 +173,7 @@
   },
   "echo/majorPerks/assets/perks/echo_minor_01_focused-rush.webp": {
     "name": "Assaut focalisé",
-    "description": "La portée de Rayon focalisé est augmentée de 8 m et votre vitesse de déplacement de 25 % lorsqu’il est actif."
+    "description": "La portée de Rayon focalisé est augmentée de 8 m et votre vitesse de déplacement de 20 % lorsqu’il est actif."
   },
   "emre/minorPerks/assets/perks/emre_minor_01_suppressive-security.webp": {
     "name": "Sécurité répressive",
@@ -181,7 +181,7 @@
   },
   "emre/minorPerks/assets/perks/emre_minor_02_enhanced-agility.webp": {
     "name": "Agilité améliorée",
-    "description": "Le bonus de vitesse de déplacement de Pistolet drainant est augmenté de 20 % lorsque vous ne tirez pas."
+    "description": "Le bonus de vitesse de déplacement de Pistolet drainant est augmenté de 15 % lorsque vous ne tirez pas."
   },
   "emre/majorPerks/assets/perks/emre_major_01_heat-sink.webp": {
     "name": "Dissipateur thermique",
@@ -193,7 +193,7 @@
   },
   "freja/minorPerks/assets/perks/freja_minor_01_relentless-barrage.webp": {
     "name": "Barrage impitoyable",
-    "description": "Les dégâts directs infligés par Dans le mille rendent 5 carreaux."
+    "description": "Les tirs directs infligés par Dans le mille rendent 5 carreaux."
   },
   "freja/minorPerks/assets/perks/freja_minor_02_momentum-boost.webp": {
     "name": "Prise d’inertie",
@@ -221,11 +221,11 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_04_cyclone.webp": {
     "name": "Cyclone",
-    "description": "Lorsque vous utilisez Courant ascendant, vous tirez un carreau de ­ Dans le mille dont les dégâts d’explosion sont réduits de 25 % à l’endroit ciblé par votre viseur."
+    "description": "Lorsque vous utilisez Courant ascendant, vous tirez un carreau de Dans le mille dont les dégâts d’explosion sont réduits de 25 % à l’endroit ciblé par votre viseur."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_05_peak-performance.webp": {
     "name": "Performance maximale",
-    "description": "La hauteur de Courant ascendant est augmentée de 20 %.­ Tant que vous attaquez avec votre arbalète Rafale, votre vitesse de chute est réduite de 80 %.­ Lorsque vous êtes en l’air, votre vitesse de déplacement augmente de 20 %."
+    "description": "La hauteur de Courant ascendant est augmentée de 20 %. Tant que vous attaquez avec votre arbalète Rafale, votre vitesse de chute est réduite de 80 %. Lorsque vous êtes en l’air, votre vitesse de déplacement augmente de 20 %."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_06_deep-pockets.webp": {
     "name": "Poches profondes",
@@ -241,7 +241,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_09_lille-f-lde.webp": {
     "name": "Lille Fælde",
-    "description": "Après Courant ascendant, votre prochain Dans le mille depuis les airs lance un mini tir de bolas qui n’attire pas l’adversaire et inflige des dégâts réduits de 40 %."
+    "description": "Après Courant ascendant, votre prochain Dans le mille depuis les airs lance un mini tir de bolas qui n’attire pas l’adversaire et inflige des dégâts réduits de 50 %."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_10_mighty-gust.webp": {
     "name": "Bourrasque puissante",
@@ -249,7 +249,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_11_so-cooked.webp": {
     "name": "Cuisson parfaite",
-    "description": "La zone de dégâts de Tir de bolas persiste pendant 2 s et inflige des dégâts augmentés de 20 %.­ Les éliminations à l’aide de Tir de bolas comptent pour Chasseuse de primes."
+    "description": "La zone de dégâts de Tir de bolas persiste pendant 2 s et inflige des dégâts augmentés de 20 %. Les éliminations à l’aide de Tir de bolas comptent pour Chasseuse de primes."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_12_thread-the-needle.webp": {
     "name": "Enfiler l’aiguille",
@@ -273,7 +273,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_01_sacred-shuriken.webp": {
     "name": "Shuriken sacré",
-    "description": "La vitesse des projectiles du tir principal de Shuriken est augmentée de 50 %. Le tir principal de Shuriken­ lance 2 shurikens supplémentaires qui ne consomment pas de munitions."
+    "description": "La vitesse des projectiles du tir principal de Shuriken est augmentée de 50 %. Le tir principal de Shuriken lance 2 shurikens supplémentaires qui ne consomment pas de munitions."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_02_hanamura-healing.webp": {
     "name": "Soins d’Hanamura",
@@ -285,7 +285,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_04_wyrm-s-maw.webp": {
     "name": "Gueule de wyrm",
-    "description": "Après avoir infligé des dégâts avec vos shurikens, votre prochaine frappe du vent voit ses dégâts augmentés de 10 % et sa portée de 5 %. Cet effet peut se cumuler 5 fois."
+    "description": "Après avoir infligé des dégâts avec vos shurikens, votre prochaine frappe du vent voit ses dégâts augmentés de 15 % et sa portée de 5 %. Cet effet peut se cumuler 5 fois."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_05_iaido-strike.webp": {
     "name": "Technique d’iaido",
@@ -301,11 +301,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_08_laceration.webp": {
     "name": "Lacération",
-    "description": "Frappe du vent inflige 30 % points de dégâts supplémentaires en 3 s.­ Pour chaque cible supplémentaire touchée par Frappe du vent, le temps de recharge de Frappe du vent est réduit de 2,5 s."
+    "description": "Frappe du vent inflige 30 % points de dégâts supplémentaires en 3 s. Pour chaque cible supplémentaire touchée par Frappe du vent, le temps de recharge de Frappe du vent est réduit de 2,5 s."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_09_deflect-o-bot.webp": {
     "name": "Riposte-o-tron",
-    "description": "Vitesse des projectiles renvoyés augmentée de 200 %.­ Vous renvoyez automatiquement les projectiles en direction des adversaires. Pendant les 0,3 premières secondes de Riposte, les tirs renvoyés infligent 50 % de dégâts critiques supplémentaires."
+    "description": "Vitesse des projectiles renvoyés augmentée de 200 %. Vous renvoyez automatiquement les projectiles en direction des adversaires. Pendant les 0,3 premières secondes de Riposte, les tirs renvoyés infligent 50 % de dégâts critiques supplémentaires."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_10_hashimoto-s-bane.webp": {
     "name": "Fléau des Hashimoto",
@@ -313,11 +313,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_11_dragon-s-breath.webp": {
     "name": "Souffle du dragon",
-    "description": "Les frappes de Lame du dragon projettent un large projectile perforant qui inflige 100 % des dégâts de Lame du dragon et inflige également des dégâts augmentés de 25 % aux adversaires en l’air."
+    "description": "Les frappes de Lame du dragon envoient un large projectile perforant qui inflige 100 % des dégâts de Lame du dragon et inflige également des dégâts augmentés de 25 % aux adversaires en l’air."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_12_spirit-of-sojiro.webp": {
     "name": "Esprit de Sojiro",
-    "description": "Durée de Riposte augmentée de 1 s.­ Riposte vous protège désormais des attaques venant des deux côtés."
+    "description": "Durée de Riposte augmentée de 1 s. Riposte vous protège désormais des attaques venant des deux côtés."
   },
   "hanzo/minorPerks/assets/perks/hanzo_minor_01_sonic-disruption.webp": {
     "name": "Perturbation sonique",
@@ -401,7 +401,7 @@
   },
   "mei/minorPerks/assets/perks/mei_minor_01_skating-rink.webp": {
     "name": "Patinoire",
-    "description": "Blizzard augmente la vitesse de déplacement des personnages alliés dans son rayon de 25 % et leur rend 50 points de vie par seconde."
+    "description": "Blizzard augmente la vitesse de déplacement des personnages alliés dans son rayon de 20 % et leur rend 50 points de vie par seconde."
   },
   "mei/minorPerks/assets/perks/mei_minor_02_glacial-propulsion.webp": {
     "name": "Propulsion glaciale",
@@ -429,7 +429,7 @@
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_04_frost-armor.webp": {
     "name": "Armure de glace",
-    "description": "Vous gagnez des points d’armure à hauteur de 3 % des dégâts infligés par le tir principal de ­ Canon endothermique, jusqu’à un maximum de 100, et ce jusqu’à la fin de la manche."
+    "description": "Vous gagnez des points d’armure à hauteur de 3 % des dégâts infligés par le tir principal de Canon endothermique, jusqu’à un maximum de 100, et ce jusqu’à la fin de la manche."
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_05_snowball-flight.webp": {
     "name": "Envol de boules de neige",
@@ -533,7 +533,7 @@
   },
   "reaper/minorPerks/assets/perks/reaper_minor_02_lingering-wraith.webp": {
     "name": "Spectre résiduel",
-    "description": "Lorsque vous quittez votre forme spectrale, votre vitesse de déplacement est augmentée de 30 % pendant 2 s."
+    "description": "Lorsque vous quittez votre forme spectrale, votre vitesse de déplacement est augmentée de 20 % pendant 2 s."
   },
   "reaper/majorPerks/assets/perks/reaper_major_01_shadow-blink.webp": {
     "name": "Transfert des ombres",
@@ -541,7 +541,7 @@
   },
   "reaper/majorPerks/assets/perks/reaper_major_02_trigger-finger.webp": {
     "name": "Doigt sur la détente",
-    "description": "Lorsque vous utilisez une capacité ou rechargez votre arme, le temps de recharge de Sinistres gâchettes est réinitialisé."
+    "description": "Lorsque vous utilisez une capacité, le temps de recharge de Sinistres gâchettes est réinitialisé."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_01_revolving-ruin.webp": {
     "name": "Ruine tourbillonnante",
@@ -557,7 +557,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_04_strangle-step.webp": {
     "name": "Pas étouffant",
-    "description": "La vitesse de lancement de Voie des ombres est augmentée de 15 %.­ Après l’utilisation de Voie des ombres, votre effet de vol de vie est doublé pendant 3 s."
+    "description": "La vitesse de lancement de Voie des ombres est augmentée de 15 %. Après l’utilisation de Voie des ombres, votre effet de vol de vie est doublé pendant 3 s."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_05_spirited-to-slay.webp": {
     "name": "Esprit de massacre",
@@ -589,7 +589,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_12_wretched-wings.webp": {
     "name": "Ailes abjectes",
-    "description": "Vous pouvez voler pendant l’utilisation de Forme spectrale.­ Lorsque vous êtes en l’air, appuyer sur la touche de saut pour planer."
+    "description": "Vous pouvez voler pendant l’utilisation de Forme spectrale. Lorsque vous êtes en l’air, appuyer sur la touche de saut pour planer."
   },
   "shion/minorPerks/assets/perks/shion_minor_01_2785c741990d138c.png": {
     "name": "Instinct de survie",
@@ -609,7 +609,7 @@
   },
   "sierra/minorPerks/assets/perks/sierra_minor_01_full-flight.webp": {
     "name": "Vol libre",
-    "description": "Les portées du vol et du grappin de Drone d’ancrage sont augmentées de 25 %."
+    "description": "Les portées du vol et du grappin de Drone d’ancrage sont augmentées de 20 %."
   },
   "sierra/minorPerks/assets/perks/sierra_minor_02_tight-grip.webp": {
     "name": "Prise solide",
@@ -637,7 +637,7 @@
   },
   "sojourn/majorPerks/assets/perks/sojourn_major_02_dual-thrusters.webp": {
     "name": "Bipropulseurs",
-    "description": "Tacle gagne une deuxième charge et son saut en hauteur devient un déplacement latéral."
+    "description": "Tacle gagne une deuxième charge et son saut en hauteur devient un déplacement latéral. Augmente le temps de recharge de 2 s."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_01_unconventional-tactics.webp": {
     "name": "Tactiques non conventionnelles",
@@ -657,15 +657,15 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_05_fine-tuned-thrusters.webp": {
     "name": "Propulseurs recalibrés",
-    "description": "La durée de Tacle est augmentée de 1 s.­ Les éliminations réinitialisent le temps de recharge de Tacle."
+    "description": "La durée de Tacle est augmentée de 1 s. Les éliminations réinitialisent le temps de recharge de Tacle."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_06_drill-kick.webp": {
     "name": "Coup de pied glissé",
-    "description": "La vitesse de Tacle est augmentée de 50 %.­ Pendant Tacle, vous obtenez 25 % de réduction des dégâts et infligez 75 points de dégâts aux adversaires à proximité."
+    "description": "La vitesse de Tacle est augmentée de 50 %. Pendant Tacle, vous obtenez 25 % de réduction des dégâts et infligez 85 points de dégâts aux adversaires à proximité."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_07_hard-stuck.webp": {
     "name": "Colle forte",
-    "description": "Le projectile de Tir disruptif peut adhérer aux cibles adverses. Les projectiles de Tir disruptif qui adhèrent aux cibles adverses infligent 25 % de dégâts en moins."
+    "description": "Le projectile de Tir disruptif peut adhérer aux cibles adverses. Les projectiles de Tir disruptif qui adhèrent aux cibles adverses infligent 10 % de dégâts en moins."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_08_enhanced-targeting-system.webp": {
     "name": "Système de ciblage amélioré",
@@ -677,7 +677,7 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_10_aftershock.webp": {
     "name": "Réplique",
-    "description": "Les tirs chargés à pleine charge ou les coups critiques de Tir chargé déclenchent une explosion qui inflige 50 % de dégâts aux adversaires à proximité."
+    "description": "Les tirs chargés à pleine charge ou les coups critiques de Tir chargé déclenchent une explosion qui inflige 60 % de dégâts aux adversaires à proximité."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_11_zoom-zoom-zoom.webp": {
     "name": "Accélération glissée",
@@ -697,7 +697,7 @@
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_01_full-stride.webp": {
     "name": "Pleine vitesse",
-    "description": "Le bonus de vitesse de déplacement de Sprint augmente progressivement de 25 % supplémentaires en 2 s."
+    "description": "Le bonus de vitesse de déplacement de Sprint augmente progressivement de 20 % supplémentaires en 1,5 s."
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_02_stim-pack.webp": {
     "name": "Stimulant",
@@ -713,7 +713,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_03_run-and-gun.webp": {
     "name": "Tir sportif",
-    "description": "Lorsque vous tirez avec Fusil à impulsions et utilisez des capacités, Sprint n’est pas interrompu. ­ Si vous infligez des dégâts pendant Sprint, la vitesse de déplacement de Sprint est augmentée de 1 % et vous obtenez 1 % de vol de vie pendant 5 s, jusqu’à un maximum de 25 %."
+    "description": "Lorsque vous tirez avec Fusil à impulsions et utilisez des capacités, Sprint n’est pas interrompu. Si vous infligez des dégâts pendant Sprint, la vitesse de déplacement de Sprint est augmentée de 1 % et vous obtenez 1 % de vol de vie pendant 5 s, jusqu’à un maximum de 25 %."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_04_chaingun.webp": {
     "name": "Fusil automatique",
@@ -733,7 +733,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_08_aura-cloud.webp": {
     "name": "Nuage d’aura",
-    "description": "Rayon de Champ biotique augmenté de 40 %.­ Les adversaires à l’intérieur de votre champ biotique subissent des dégâts égaux à 100 % de ses soins."
+    "description": "Rayon de Champ biotique augmenté de 40 %. Les adversaires à l’intérieur de votre champ biotique subissent des dégâts égaux à 100 % de ses soins."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_09_on-me.webp": {
     "name": "Avec moi !",
@@ -785,7 +785,7 @@
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_01_hammer-time.webp": {
     "name": "Martel en tête",
-    "description": "Votre vitesse de déplacement est augmentée de 20 % lorsque Marteau de forge est équipé."
+    "description": "Votre vitesse de déplacement est augmentée de 15 % lorsque Marteau de forge est équipé."
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_02_pre-heated.webp": {
     "name": "Préchauffage",
@@ -837,7 +837,7 @@
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_10_hammer-throw.webp": {
     "name": "Lancer de marteau",
-    "description": "Capacité : Lorsque Marteau de forge est équipé, utilisez votre tir secondaire pour le lancer. Le marteau soigne avec une efficacité de 200 % les tourelles et les personnages alliés.­ (Temps de recharge : 2 s)"
+    "description": "Capacité : Lorsque Marteau de forge est équipé, utilisez votre tir secondaire pour le lancer. Le marteau soigne avec une efficacité de 200 % les tourelles et les personnages alliés. (Temps de recharge : 2 s)"
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_11_turriplets.webp": {
     "name": "Trirelles",
@@ -929,11 +929,11 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_01_rampant-onslaught.webp": {
     "name": "Assaut irrépressible",
-    "description": "Les cumuls max. d’Assaut sont augmentés de 1 toutes les 2 éliminations, jusqu’à un maximum de 3."
+    "description": "Les cumuls max. d’Assaut sont augmentés de 1 toutes les 3 éliminations, jusqu’à un maximum de 3."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_02_undying-fury.webp": {
     "name": "Fureur immortelle",
-    "description": "Au lieu de mourir, vous êtes entravée et empêchez les personnages alliés de vous soigner, vous obtenez un surplus de points de vie égal à vos points de vie max. qui disparaît progressivement et vos cumuls d’Assaut et votre effet vol de vie sont doublés. ­ (Temps de recharge : 90 s)"
+    "description": "Au lieu de mourir, vous êtes entravée et empêchez les personnages alliés de vous soigner, vous obtenez un surplus de points de vie égal à vos points de vie max. qui disparaît progressivement et vos cumuls d’Assaut et votre effet vol de vie sont doublés. (Temps de recharge : 90 s)"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_03_skycut.webp": {
     "name": "Tranche-cieux",
@@ -945,7 +945,7 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_05_defiance-core.webp": {
     "name": "Au cœur du défi",
-    "description": "L’énergie de Posture défensive se régénère désormais même lorsque vous bloquez les dégâts, à un taux de 75 %.­ Pour chaque projection de lame lancée, les temps de recharge d’Élan tournoyant et d’Entaille fulgurante sont réduits de 0,5 s."
+    "description": "L’énergie de Posture défensive se régénère désormais même lorsque vous bloquez les dégâts, à un taux de 75 %. Pour chaque projection de lame lancée, les temps de recharge d’Élan tournoyant et d’Entaille fulgurante sont réduits de 0,5 s."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_06_riposte.webp": {
     "name": "Riposte",
@@ -969,15 +969,15 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_11_furious-friction.webp": {
     "name": "Friction enragée",
-    "description": "Le taux de régénération d’énergie de Posture défensive augmente de 25 %. ­ Lorsque vous infligez des dégâts avec Projection de lame, vous obtenez 50 % de régénération d’énergie bonus pendant 3 s."
+    "description": "Le taux de régénération d’énergie de Posture défensive augmente de 25 %. Lorsque vous infligez des dégâts avec Projection de lame, vous obtenez 50 % de régénération d’énergie bonus pendant 3 s."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_12_apex-bloodlust.webp": {
     "name": "Soif inextinguible de sang",
-    "description": "Vous obtenez 4 % de vol de vie et les temps de recharge de vos capacités sont réduits de 3 % par cumul d’Assaut que vous possédez."
+    "description": "Vous obtenez 3 % de vol de vie et les temps de recharge de vos capacités sont réduits de 3 % par cumul d’Assaut que vous possédez."
   },
   "venture/minorPerks/assets/perks/venture_minor_01_deep-burrow.webp": {
     "name": "Enfouissement profond",
-    "description": "Lorsque vous êtes sous terre, la distance de Forage rapide est augmentée de 75 %."
+    "description": "Lorsque vous êtes sous terre, la distance de Forage rapide est augmentée de 50 %."
   },
   "venture/minorPerks/assets/perks/venture_minor_02_excavation-exhilaration.webp": {
     "name": "Excavation exaltante",
@@ -1013,7 +1013,7 @@
   },
   "ana/minorPerks/assets/perks/ana_minor_02_speed-serum.webp": {
     "name": "Sérum de vitesse",
-    "description": "Nanoboost augmente la vitesse de déplacement d’Ana et de sa cible de 30 %."
+    "description": "Nanoboost augmente la vitesse de déplacement d’Ana et de sa cible de 25 %."
   },
   "ana/majorPerks/assets/perks/ana_major_01_biotic-bounce.webp": {
     "name": "Rebond biotique",
@@ -1021,7 +1021,7 @@
   },
   "ana/majorPerks/assets/perks/ana_major_02_headhunter.webp": {
     "name": "Chasse aux têtes",
-    "description": "Fusil biotique peut infliger des coups critiques aux adversaires."
+    "description": "Les tirs à la lunette du fusil biotique peuvent infliger des coups critiques aux adversaires."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_01_no-scope-needed.webp": {
     "name": "Pas besoin de lunette",
@@ -1041,7 +1041,7 @@
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_05_home-remedy.webp": {
     "name": "Remède maison",
-    "description": "Rayon de Grenade biotique augmenté de 30 %.­ Grenade biotique octroie un surplus de points de vie égal à 30 % de vos points de vie max. pour toute la durée de Grenade biotique."
+    "description": "Rayon de Grenade biotique augmenté de 30 %. Grenade biotique octroie un surplus de points de vie égal à 30 % de vos points de vie max. pour toute la durée de Grenade biotique."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_06_venomous.webp": {
     "name": "Vénéneuse",
@@ -1097,7 +1097,7 @@
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_01_inspiring-strike.webp": {
     "name": "Frappe inspirante",
-    "description": "Charge de bouclier augmente de 30 % votre vitesse de déplacement pendant 2 s. Les soins d’Inspiration sont instantanés lorsqu’ils sont déclenchés par Charge de bouclier."
+    "description": "Charge de bouclier augmente de 25 % votre vitesse de déplacement pendant 2 s. Les soins d’Inspiration sont instantanés lorsqu’ils sont déclenchés par Charge de bouclier."
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_02_whiplash.webp": {
     "name": "Coup de fouet",
@@ -1113,7 +1113,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_03_burst-aid.webp": {
     "name": "Salve de soins",
-    "description": "Capacité : Utilisez Recharger pour consommer 1 charge de Module de réparation, récupérer 20 % de vos points de vie max. et obtenir un bonus de vitesse de déplacement de 50 %.­ (Temps de recharge : 3 s)"
+    "description": "Capacité : Utilisez Recharger pour consommer 1 charge de Module de réparation, récupérer 20 % de vos points de vie max. et obtenir un bonus de vitesse de déplacement de 50 %. (Temps de recharge : 3 s)"
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_04_optimizer.webp": {
     "name": "Optimisatrice",
@@ -1149,7 +1149,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_12_consecrated-ground.webp": {
     "name": "Terre consacrée",
-    "description": "Charge de capacité ultime initiale augmentée de 25 %.­ Lorsque Ralliement est actif, Inspiration se déclenche toutes les 1,5 s et les temps de recharge des capacités sont réduits de 25 %."
+    "description": "Charge de capacité ultime initiale augmentée de 25 %. Lorsque Ralliement est actif, Inspiration se déclenche toutes les 1,5 s et les temps de recharge des capacités sont réduits de 25 %."
   },
   "illari/minorPerks/assets/perks/illari_minor_01_rapid-construction.webp": {
     "name": "Construction accélérée",
@@ -1169,7 +1169,7 @@
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_01_ulterior-motive.webp": {
     "name": "Aide intéressée",
-    "description": "Vous récupérez un montant de carburant égal à 15 % des soins prodigués par Coussinets biotiques."
+    "description": "Vous récupérez un montant de carburant égal à 12 % des soins prodigués par Coussinets biotiques."
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_02_transport-shielding.webp": {
     "name": "Bouclier de transport",
@@ -1197,15 +1197,15 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_04_tow-beans.webp": {
     "name": "Chat perché",
-    "description": "Lorsque vous relâchez une cible de Soutien aéroporté ou Chat-trappe, vous gagnez 20 % de points de carburant. ­ Vous récupérez 1 % de carburant par tranche de 10 points de dégâts infligés."
+    "description": "Lorsque vous relâchez une cible de Soutien aéroporté ou Chat-trappe, vous gagnez 20 % de points de carburant. Vous récupérez 1 % de carburant par tranche de 10 points de dégâts infligés."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_05_frenzy.webp": {
     "name": "Frénésie",
-    "description": "Capacité : votre prochain coup en mêlée ralentit et inflige 40 points de dégâts en 3 s, et il augmente la vitesse d’attaque de vos coups en mêlée de 100 % pendant 1 s. ­ (Temps de recharge : 8 s)."
+    "description": "Capacité : votre prochain coup en mêlée ralentit et inflige 40 points de dégâts en 3 s, et il augmente la vitesse d’attaque de vos coups en mêlée de 100 % pendant 1 s. (Temps de recharge : 8 s)."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_06_zoomies.webp": {
     "name": "Folie féline",
-    "description": "Après avoir activé Vol frénétique pendant 0,5 s, la prochaine fois que vous entrez en collision avec un personnage adverse, vous provoquez une explosion qui inflige jusqu’à 120 points de dégâts et vous récupérez jusqu’à 40 % de points de carburant en fonction de la distance parcourue. ­ (Temps de recharge : 1,5 s)"
+    "description": "Après avoir activé Vol frénétique pendant 0,5 s, la prochaine fois que vous entrez en collision avec un personnage adverse, vous provoquez une explosion qui inflige jusqu’à 120 points de dégâts et vous récupérez jusqu’à 40 % de points de carburant en fonction de la distance parcourue. (Temps de recharge : 1,5 s)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_07_lindholm-inspiration.webp": {
     "name": "Inspiration des Lindholm",
@@ -1221,11 +1221,11 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_10_bell-bomb.webp": {
     "name": "Bombe à clochette",
-    "description": "Capacité : Soutien aéroporté transporte une balle de jeu explosive dont l’explosion inflige jusqu’à 120 points de dégâts à l’impact. ­ (Temps de recharge : 6 s)"
+    "description": "Capacité : Soutien aéroporté transporte une balle de jeu explosive dont l’explosion inflige jusqu’à 120 points de dégâts à l’impact. (Temps de recharge : 6 s)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_11_scratch-ageddon.webp": {
     "name": "Griff-ageddon",
-    "description": "La charge de capacité ultime initiale est augmentée de 25 %.­ Chat-trappe griffe chaque adversaire à proximité à l’impact, ce qui les ralentit et leur inflige 150 points de dégâts en 3 s."
+    "description": "La charge de capacité ultime initiale est augmentée de 25 %. Chat-trappe griffe chaque adversaire à proximité à l’impact, ce qui les ralentit et leur inflige 150 points de dégâts en 3 s."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_12_bouncing-biscuits.webp": {
     "name": "Biscuits rebondissants",
@@ -1309,7 +1309,7 @@
   },
   "kiriko/majorPerks/assets/perks/kiriko_major_02_foxtrot.webp": {
     "name": "Foxtrot",
-    "description": "Suzu de protection augmente de 30 % la vitesse de déplacement des personnages alliés pendant 4 s."
+    "description": "Suzu de protection augmente de 25 % la vitesse de déplacement des personnages alliés pendant 4 s."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_01_foxy-fireworks.webp": {
     "name": "Feux d’artifice rusés",
@@ -1333,7 +1333,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_06_supported-shooting.webp": {
     "name": "Tirs assistés",
-    "description": "Rayon d’efficacité d’O-fuda de guérison augmenté de 100 %­ Lorsque O-fuda de guérison soigne des personnages alliés, ceux-ci voient leur vitesse d’attaque augmentée de 20 % pendant 3 s."
+    "description": "Rayon d’efficacité d’O-fuda de guérison augmenté de 100 % Lorsque O-fuda de guérison soigne des personnages alliés, ceux-ci voient leur vitesse d’attaque augmentée de 20 % pendant 3 s."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_07_fleet-foot.webp": {
     "name": "Pied léger",
@@ -1357,7 +1357,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_12_our-bikes.webp": {
     "name": "Nos motos",
-    "description": "Après l’utilisation de Ruée de kitsune, les temps de recharge de toutes les autres capacités sont réinitialisés. ­ Les personnages alliés affectés par Ruée de kitsune récupèrent 80 points de vie par seconde."
+    "description": "Après l’utilisation de Ruée de kitsune, les temps de recharge de toutes les autres capacités sont réinitialisés. Les personnages alliés affectés par Ruée de kitsune récupèrent 80 points de vie par seconde."
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_01_petal-protection.webp": {
     "name": "Protection de pétales",
@@ -1365,7 +1365,7 @@
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_02_dashing-escape.webp": {
     "name": "Évasion fringante",
-    "description": "La distance d’Élan régénérant est augmentée de 30 %."
+    "description": "La distance d’Élan régénérant est augmentée de 20 %."
   },
   "lifeweaver/majorPerks/assets/perks/lifeweaver_major_01_sow-the-seed.webp": {
     "name": "Ensemencement",
@@ -1445,7 +1445,7 @@
   },
   "mercy/minorPerks/assets/perks/mercy_minor_02_winged-reach.webp": {
     "name": "Portée d’ailes",
-    "description": "Portée d’Ange gardien augmentée de 30 %."
+    "description": "La portée d’Ange gardien est augmentée de 20 %."
   },
   "mercy/majorPerks/assets/perks/mercy_major_01_chain-boost.webp": {
     "name": "Amplification en chaîne",
@@ -1469,7 +1469,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_04_equivalent-exchange.webp": {
     "name": "Échange équivalent",
-    "description": "Résurrection dispose de 3 charges et son temps de lancement est réduit de 33 %, mais son temps de recharge ne se réinitialise plus. ­ Infligez 750 points de dégâts avec Miséricorde pour régénérer 1charge."
+    "description": "Résurrection dispose de 3 charges et son temps de lancement est réduit de 33 %, mais son temps de recharge ne se réinitialise plus. Infligez 750 points de dégâts avec Miséricorde pour régénérer 1charge."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_05_the-whambulance.webp": {
     "name": "Tirer sur l’ambulance",
@@ -1481,7 +1481,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_07_serenity.webp": {
     "name": "Sérénité",
-    "description": "Guérison favorable rend 10 % de points de vie supplémentaires et vous soigne même lorsque vous aidez un personnage allié ayant tous ses points de vie. ­ Caducée peut octroyer jusqu’à 50 points de vie en surplus."
+    "description": "Guérison favorable rend 10 % de points de vie supplémentaires et vous soigne même lorsque vous aidez un personnage allié ayant tous ses points de vie. Caducée peut octroyer jusqu’à 50 points de vie en surplus."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_08_distortion.webp": {
     "name": "Distorsion",
@@ -1493,7 +1493,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_10_angelic-acrobatics.webp": {
     "name": "Acrobaties angéliques",
-    "description": "Vitesse de décollage d’Ange gardien augmentée de 15 %.­ Le temps de recharge d’Ange gardien commence dès que vous sautez ou vous accroupissez."
+    "description": "Vitesse de décollage d’Ange gardien augmentée de 15 %. Le temps de recharge d’Ange gardien commence dès que vous sautez ou vous accroupissez."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_11_supply-surge.webp": {
     "name": "Surapprovisionnement",
@@ -1517,7 +1517,7 @@
   },
   "mizuki/majorPerks/assets/perks/mizuki_major_02_quickstep.webp": {
     "name": "Marche rapide",
-    "description": "Tant que Retour de katashiro est activé, les personnages alliés se trouvant dans Aura curative obtiennent un bonus de 20 % de vitesse de déplacement."
+    "description": "Tant que Retour de katashiro est activé, les personnages alliés se trouvant dans Aura curative obtiennent un bonus de 15 % de vitesse de déplacement."
   },
   "moira/minorPerks/assets/perks/moira_minor_01_destruction-s-divide.webp": {
     "name": "Scission de destruction",
@@ -1617,7 +1617,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_05_bifurcation.webp": {
     "name": "Bifurcation",
-    "description": "Après avoir utilisé une capacité, l’effet actif de Courant vivifiant affecte aussi la cible précédente avec une efficacité des soins de 100 % pendant 5 s. Vous pouvez placer un effet passif de Courant vivifiant supplémentaire."
+    "description": "Après avoir utilisé une capacité ou un gadget, l’effet actif de Courant vivifiant affecte aussi la cible précédente avec une efficacité des soins de 100 % pendant 5 s. Vous pouvez placer un effet passif de Courant vivifiant supplémentaire."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_06_tidal-save.webp": {
     "name": "Écume protectrice",
@@ -1633,7 +1633,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_09_splash-strike.webp": {
     "name": "Coup éclaboussant",
-    "description": "Lorsque Ruée torrentielle est active, si vous utilisez Coup en mêlée dans les airs, vous créez une petite vague protectrice avec une efficacité de 75 % autour de vous.­ (Temps de recharge : 8 s)"
+    "description": "Lorsque Ruée torrentielle est active, si vous utilisez Coup en mêlée dans les airs, vous créez une petite vague protectrice avec une efficacité de 75 % autour de vous. (Temps de recharge : 8 s)"
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_10_waveshatter.webp": {
     "name": "Fracas des vagues",
@@ -1641,7 +1641,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_11_current-confluence.webp": {
     "name": "Confluence de courants",
-    "description": "Durée de Courant vivifiant augmentée de 25 %.­ Les personnages alliés affectés par l’effet passif de Courant vivifiant ou l’effet de soins bonus de Vague protectrice sont soignés à hauteur de 30 % des dégâts que vous infligez."
+    "description": "Durée de Courant vivifiant augmentée de 25 %. Les personnages alliés affectés par l’effet passif de Courant vivifiant ou l’effet de soins bonus de Vague protectrice sont soignés à hauteur de 30 % des dégâts que vous infligez."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_major_01_ebb-and-flow.webp": {
     "name": "Flux et reflux",
@@ -1717,7 +1717,7 @@
   },
   "dva/minorPerks/assets/perks/dva_minor_02_extended-boosters.webp": {
     "name": "Turboréacteurs renforcés",
-    "description": "Quand Turboréacteurs touche une cible adverse, ses dégâts sont augmentés de 40 % et sa durée est prolongée de 0,5 s."
+    "description": "Quand Turboréacteurs touche une cible adverse, ses dégâts sont augmentés de 40 % et sa durée est prolongée de 0,4 s."
   },
   "dva/majorPerks/assets/perks/dva_major_01_shield-system.webp": {
     "name": "Système de bouclier",
@@ -1745,11 +1745,11 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_05_ignition-burst.webp": {
     "name": "Allumage explosif",
-    "description": "Les dégâts de Turboréacteurs brûlent les adversaires et leur inflige 40 points de dégâts en 2 s."
+    "description": "Les dégâts de Turboréacteurs brûlent les adversaires et leur inflige 30 points de dégâts en 2 s."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_06_meka-punch.webp": {
     "name": "Frappe MEKA",
-    "description": "Tant que vos turboréacteurs sont actifs, la vitesse d’attaque de vos coups en mêlée est augmentée de 50 %. ­ Les éliminations réalisées avec des coups en mêlée et Turboréacteurs réinitialisent le temps de recharge de Turboréacteurs."
+    "description": "Tant que vos turboréacteurs sont actifs, la vitesse d’attaque de vos coups en mêlée est augmentée de 50 %. Les éliminations réalisées avec des coups en mêlée et Turboréacteurs réinitialisent le temps de recharge de Turboréacteurs."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_07_tokki-slam.webp": {
     "name": "Frappe de Tokki",
@@ -1757,7 +1757,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_08_facetanking.webp": {
     "name": "Tank ultime",
-    "description": "Lorsque vous bloquez 150 points de dégâts avec Matrice défensive, vous vous soignez à hauteur de 15 % de ces dégâts et soignez tous les personnages alliés dans un rayon de 6 m à hauteur de 25 % de ces dégâts."
+    "description": "Lorsque vous bloquez 150 points de dégâts avec Matrice défensive, vous vous soignez à hauteur de 10 % de ces dégâts et soignez tous les personnages alliés dans un rayon de 6 m à hauteur de 25 % de ces dégâts."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_09_stat-boost.webp": {
     "name": "Boost de stats",
@@ -1773,7 +1773,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_12_df1b48ee1dca0920.png": {
     "name": "Bouclier d’évacuation MEKA",
-    "description": "Le rayon d’Appel du méca est augmenté de 50 %.­ Lorsque vous vous éjectez ou réintégrez votre méca, vous octroyez un surplus de points de vie équivalent à 20 % de vos points de vie max. à tous les personnages alliés proches pendant 5 s."
+    "description": "Le rayon d’Appel du méca est augmenté de 50 %. Lorsque vous vous éjectez ou réintégrez votre méca, vous octroyez un surplus de points de vie équivalent à 20 % de vos points de vie max. à tous les personnages alliés proches pendant 5 s."
   },
   "domina/minorPerks/assets/perks/domina_minor_01_efficient-design.webp": {
     "name": "Conception efficace",
@@ -2273,7 +2273,7 @@
   },
   "winston/minorPerks/assets/perks/winston_minor_01_electric-charge.webp": {
     "name": "Charge électrique",
-    "description": "La vitesse de déplacement de Winston est augmentée de 10 % pour chaque cible adverse à laquelle il inflige des dégâts avec le tir principal du Canon Tesla, jusqu’à 30 % maximum."
+    "description": "La vitesse de déplacement de Winston est augmentée de 7 % pour chaque cible adverse à laquelle il inflige des dégâts avec le tir principal du Canon Tesla, jusqu’à 30 % maximum."
   },
   "winston/minorPerks/assets/perks/winston_minor_02_heavy-landing.webp": {
     "name": "Atterrissage brutal",
@@ -2285,7 +2285,7 @@
   },
   "winston/majorPerks/assets/perks/winston_major_02_revitalizing-barrier.webp": {
     "name": "Barrière revitalisante",
-    "description": "Générateur d’écran rend 35 points de vie par seconde aux personnages alliés dans sa zone d’effet."
+    "description": "Générateur d’écran rend 30 points de vie par seconde aux personnages alliés dans sa zone d’effet."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_01_circuit-breaker.webp": {
     "name": "Disjoncteur",
@@ -2293,7 +2293,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_02_electro-cluster.webp": {
     "name": "Faisceau électrique",
-    "description": "La portée maximum du tir principal de Canon Tesla est augmentée de 15 %.­ Les dégâts du tir principal de Canon Tesla sont augmentés de 2 % par cible touchée."
+    "description": "La portée maximum du tir principal de Canon Tesla est augmentée de 15 %. Les dégâts du tir principal de Canon Tesla sont augmentés de 2 % par cible touchée."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_03_lightning-rod.webp": {
     "name": "Paratonnerre",
@@ -2305,7 +2305,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_05_primal-punch.webp": {
     "name": "Poing primordial",
-    "description": "Les éliminations réalisées avec un coup en mêlée, Propulseurs ou le tir secondaire de Canon Tesla réinitialisent le temps de recharge de Propulseurs.­ Les dégâts de votre coup en mêlée augmentent de 3 % pour chaque tranche de 25 points d’armure dont vous bénéficiez."
+    "description": "Les éliminations réalisées avec un coup en mêlée, Propulseurs ou le tir secondaire de Canon Tesla réinitialisent le temps de recharge de Propulseurs. Les dégâts de votre coup en mêlée augmentent de 3 % pour chaque tranche de 25 points d’armure dont vous bénéficiez."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_06_moon-landing.webp": {
     "name": "Alunissage",
@@ -2321,11 +2321,11 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_09_tesla-field.webp": {
     "name": "Champ Tesla",
-    "description": "Les adversaires se trouvant dans le générateur d’écran subissent 40 points de dégâts électriques par seconde."
+    "description": "Les adversaires se trouvant dans le générateur d’écran subissent 30 points de dégâts électriques par seconde."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp": {
     "name": "Relais de surtension",
-    "description": "Les personnages alliés protégés par le générateur d’écran récupèrent 30 points de vie par seconde."
+    "description": "Les personnages alliés protégés par le générateur d’écran récupèrent 20 points de vie par seconde."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp": {
     "name": "Onde primordiale",
@@ -2333,11 +2333,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp": {
     "name": "Lanceurs Lucheng",
-    "description": "Les dégâts des propulseurs deviennent électriques et sont augmentés d’un maximum de 75 % de points en l’air. Pendant Rage primordiale, ce montant est doublé."
-  },
-  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
-    "name": "Rouleau compresseur",
-    "description": "Les impacts de Roulé-boulé infligent 100 % de dégâts supplémentaires aux tanks."
+    "description": "Les dégâts des propulseurs deviennent électriques et sont augmentés d’un maximum de 100 % de points en l’air. Pendant Rage primordiale, ce montant est doublé."
   },
   "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp": {
     "name": "Multi-balle",
@@ -2347,17 +2343,13 @@
     "name": "Instant suspendu",
     "description": "Vous mettez plus de temps pour préparer votre pilonnage, mais vous pouvez contrôler vos déplacements dans les airs et vous infligez jusqu’à 50 % de dégâts supplémentaires."
   },
-  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp": {
-    "name": "Écran dynamique",
-    "description": "À son activation, Bouclier dynamique génère un écran qui dure 1 s."
-  },
   "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp": {
     "name": "Bond vigoureux",
     "description": "L’effet de recul que vous subissez en utilisant votre tir secondaire augmente de 75 %."
   },
   "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp": {
     "name": "Vigilance",
-    "description": "Écran généré active la régénération de points de vie des personnages alliés et augmente leur vitesse de déplacement de 20 %."
+    "description": "Écran généré active la régénération de points de vie des personnages alliés et augmente leur vitesse de déplacement de 15 %."
   },
   "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp": {
     "name": "Trop plein d’énergie",
@@ -2389,7 +2381,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_06_lifelift.webp": {
     "name": "Bonus de vie",
-    "description": "Taille d’Écran de particules augmentée de 50 %.­ Les points de vie max. de vos écrans augmentent à hauteur de 50 % des points de vie max. bonus octroyé par les objets."
+    "description": "Taille d’Écran de particules augmentée de 50 %. Les points de vie max. de vos écrans augmentent à hauteur de 50 % des points de vie max. bonus octroyé par les objets."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_07_barrier-benefits.webp": {
     "name": "Avantages de l’écran",
@@ -2405,7 +2397,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_10_here-to-spot-you.webp": {
     "name": "Coup de main",
-    "description": "Portée d’Écran généré augmentée de 20 %.­ Écran généré vous attire vers le personnage allié ciblé et vous rend 30 % de vos points de vie max. en 3 s."
+    "description": "Portée d’Écran généré augmentée de 20 %. Écran généré vous attire vers le personnage allié ciblé et vous rend 30 % de vos points de vie max. en 3 s."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_11_fission-field.webp": {
     "name": "Champ de fission",
@@ -2413,7 +2405,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_12_graviton-anomaly.webp": {
     "name": "Anomalie gravitationnelle",
-    "description": "Coût de la capacité ultime réduit de 25 %.­ Les dégâts de base d’Orbe à gravitons passent à 30 et augmentent avec l’énergie, mais la durée de cette capacité est réduite de 25 %."
+    "description": "Coût de la capacité ultime réduit de 25 %. Les dégâts de base d’Orbe à gravitons passent à 30 et augmentent avec l’énergie, mais la durée de cette capacité est réduite de 25 %."
   },
   "dmon/minorPerks/assets/perks/dmon_minor_01_a49a4aa586ec9a0f.png": {
     "name": "Bête intérieure",
@@ -2425,7 +2417,7 @@
   },
   "dmon/majorPerks/assets/perks/dmon_major_01_b87f463706a6816a.png": {
     "name": "Frappe réparatrice",
-    "description": "Frappe propulsée obtient 150 % de vol de vie."
+    "description": "Frappe propulsée obtient 125 % de vol de vie."
   },
   "dmon/majorPerks/assets/perks/dmon_major_02_46d8466d7de4b04d.png": {
     "name": "Fusion concentrée",
@@ -2441,10 +2433,34 @@
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png": {
     "name": "Transfusion",
-    "description": "Réduit davantage le temps de recharge d’Imprégnation lorsque vous infligez des dégâts ou prodiguez des soins."
+    "description": "Réduit davantage le temps de recharge d’Imprégnation lorsque vous infligez des dégâts."
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png": {
     "name": "Coût de la vie",
     "description": "Vous sacrifiez 25 points de vie max. Les soins de Sceptre éternel sont augmentés de 20 %."
+  },
+  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png": {
+    "name": "Trousse de secours",
+    "description": "Les kits de soins rendent 100 points de vie supplémentaires."
+  },
+  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
+    "name": "Rouleau compresseur",
+    "description": "Les impacts de Roulé-boulé infligent 125 % de dégâts supplémentaires aux tanks."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png": {
+    "name": "Coupe-vent",
+    "description": "Paracoup dure 1 s de plus."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_4ea131615c69dd3c.png": {
+    "name": "Sur écoute",
+    "description": "Les kits de soins rendent 30 points de vie supplémentaires et révèlent les adversaires qui les utilisent."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_86414236a2cc3198.png": {
+    "name": "Recharge statique",
+    "description": "Vous convertissez 100 points de vie en points de bouclier. Castagne régénère 75 points de bouclier en 2 s à l’impact."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_ababb7ef23918d85.png": {
+    "name": "K.O.",
+    "description": "Les éliminations réinitialisent le temps de recharge de Castagne."
   }
 }

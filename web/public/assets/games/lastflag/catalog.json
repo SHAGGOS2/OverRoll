@@ -55,6 +55,18 @@
       "name": "Tango",
       "role": "contestant",
       "portrait": "tango.png"
+    },
+    {
+      "key": "graffiti",
+      "name": "Graffiti",
+      "role": "contestant",
+      "portrait": "graffiti.png"
     }
+  ],
+  "checked_at": "2026-12-09",
+  "verified_sources": [
+    "https://lastflag.com/contestants/",
+    "https://lastflag.com/contestants/graffiti",
+    "https://store.steampowered.com/news/app/2721340/view/684129312082758639"
   ]
 }

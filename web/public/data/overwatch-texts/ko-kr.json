@@ -9,7 +9,7 @@
   },
   "anran/majorPerks/assets/perks/anran_major_01_short-fuse.webp": {
     "name": "급한 성미",
-    "description": "맹염 질주로 적과 충돌하면 재사용 대기시간이 1.5초 감소합니다."
+    "description": "맹염 질주로 적과 충돌하면 재사용 대기시간이 1초 감소합니다."
   },
   "anran/majorPerks/assets/perks/anran_major_02_hungering-blaze.webp": {
     "name": "굶주린 불꽃",
@@ -77,7 +77,7 @@
   },
   "ashe/stadiumPowers/assets/perks/ashe_stadium_12_pinbob.webp": {
     "name": "B.O.B. 돌진",
-    "description": "기술: B.O.B.이 돌진한 후, 궁극기를 재사용하면 한 번 더 돌진합니다. (재사용 대기시간 3초).­ 적을 처치하면 재사용 대기시간이 초기화되고 B.O.B.의 지속 시간이 2초 추가됩니다."
+    "description": "기술: B.O.B.이 돌진한 후, 궁극기를 재사용하면 한 번 더 돌진합니다. (재사용 대기시간 3초). 적을 처치하면 재사용 대기시간이 초기화되고 B.O.B.의 지속 시간이 2초 추가됩니다."
   },
   "bastion/minorPerks/assets/perks/bastion_minor_01_smart-bomb.webp": {
     "name": "스마트 폭탄",
@@ -101,7 +101,7 @@
   },
   "cassidy/minorPerks/assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png": {
     "name": "이랴!",
-    "description": "구르기 사용 후, 캐서디가 1.5초에 걸쳐 사라지는 60%의 이동 속도 증가 효과를 얻습니다."
+    "description": "구르기 사용 후, 캐서디가 2초에 걸쳐 사라지는 45%의 이동 속도 증가 효과를 얻습니다."
   },
   "cassidy/majorPerks/assets/perks/cassidy_major_01_rollin--round-up.webp": {
     "name": "굴러 모으기",
@@ -141,11 +141,11 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_08_barrage-blastin.webp": {
     "name": "터지는 포화",
-    "description": "피스키퍼 난사가 활성화된 동안 탄약이 처음으로 떨어지면 즉시 재장전하고 피해가 60% 감소한 상태로 계속 발사합니다."
+    "description": "피스키퍼 난사가 활성화된 동안 탄약이 처음으로 떨어지면 즉시 재장전하고 피해가 50% 감소한 상태로 계속 발사합니다."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_major_02_silver-bullet.webp": {
     "name": "은탄환",
-    "description": "피스키퍼 난사가 다음 기술로 대체됩니다. 관통하는 피스키퍼 사격을 발사해 2.5초에 걸쳐 50의 추가 피해를 줍니다. 기술 또는 가젯 사용 시 재사용 대기시간이 초기화됩니다."
+    "description": "피스키퍼 난사가 다음 기술로 대체됩니다. 관통하는 피스키퍼 사격을 발사해 2.5초에 걸쳐 60의 추가 피해를 줍니다. 기술 또는 가젯 사용 시 재사용 대기시간이 초기화됩니다."
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_10_buck-wild.webp": {
     "name": "막무가내",
@@ -173,7 +173,7 @@
   },
   "echo/majorPerks/assets/perks/echo_minor_01_focused-rush.webp": {
     "name": "집중 돌진",
-    "description": "광선 집중의 사거리가 8미터 증가하고 활성화 시 이동 속도가 25% 증가합니다."
+    "description": "광선 집중의 사거리가 8미터 증가하고 활성화 시 이동 속도가 20% 증가합니다."
   },
   "emre/minorPerks/assets/perks/emre_minor_01_suppressive-security.webp": {
     "name": "제압 보장",
@@ -181,7 +181,7 @@
   },
   "emre/minorPerks/assets/perks/emre_minor_02_enhanced-agility.webp": {
     "name": "향상된 민첩성",
-    "description": "발사 중이 아닐 때 사이펀 블라스터의 이동 속도 보너스가 20% 증가합니다."
+    "description": "발사 중이 아닐 때 사이펀 블라스터의 이동 속도 보너스가 15% 증가합니다."
   },
   "emre/majorPerks/assets/perks/emre_major_01_heat-sink.webp": {
     "name": "히트 싱크",
@@ -225,7 +225,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_05_peak-performance.webp": {
     "name": "최고의 성과",
-    "description": "상승기류 높이 +20%­ 속사 석궁 발사 중 낙하 속도가 80% 감소합니다. 공중에 있을 경우 이동 속도가 20% 증가합니다."
+    "description": "상승기류 높이 +20% 속사 석궁 발사 중 낙하 속도가 80% 감소합니다. 공중에 있을 경우 이동 속도가 20% 증가합니다."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_06_deep-pockets.webp": {
     "name": "탄탄한 재력",
@@ -241,7 +241,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_09_lille-f-lde.webp": {
     "name": "작은 올가미",
-    "description": "상승기류 사용 후, 공중에서 시전하는 다음 정조준이 적을 끌어당기지 않으며 효과가 40% 감소한 소형 올가미 사격을 발사합니다."
+    "description": "상승기류 사용 후, 공중에서 시전하는 다음 정조준이 적을 끌어당기지 않으며 효과가 50% 감소한 소형 올가미 사격을 발사합니다."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_10_mighty-gust.webp": {
     "name": "강력한 질풍",
@@ -249,7 +249,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_11_so-cooked.webp": {
     "name": "잔열",
-    "description": "올가미 사격의 피해 구역이 20%의 추가 피해를 주고 2초 동안 지속됩니다.­ 올가미 사격 처치 시 현상금 사냥으로 간주됩니다."
+    "description": "올가미 사격의 피해 구역이 20%의 추가 피해를 주고 2초 동안 지속됩니다. 올가미 사격 처치 시 현상금 사냥으로 간주됩니다."
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_12_thread-the-needle.webp": {
     "name": "폭발 박음질",
@@ -273,7 +273,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_01_sacred-shuriken.webp": {
     "name": "신성한 수리검",
-    "description": "수리검 기본 발사 투사체 속도 +50%­ 수리검 기본 발사 시 탄약을 소모하지 않는 수리검을 2개 추가로 던집니다."
+    "description": "수리검 기본 발사 투사체 속도 +50% 수리검 기본 발사 시 탄약을 소모하지 않는 수리검을 2개 추가로 던집니다."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_02_hanamura-healing.webp": {
     "name": "하나무라 치유",
@@ -285,7 +285,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_04_wyrm-s-maw.webp": {
     "name": "용의 아가리",
-    "description": "수리검 피해를 주면 다음 질풍참 피해가 10%, 사거리가 5% 증가합니다(최대 5회 중첩)."
+    "description": "수리검 피해를 주면 다음 질풍참 피해가 15%, 사거리가 5% 증가합니다(최대 5회 중첩)."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_05_iaido-strike.webp": {
     "name": "거합 베기",
@@ -301,11 +301,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_08_laceration.webp": {
     "name": "열상",
-    "description": "질풍참이 3초에 걸쳐 30%의 추가 피해를 줍니다.­ 첫 대상 이후 추가 적 하나에게 질풍참으로 피해를 줄 때마다 질풍참 재사용 대기시간이 2.5초씩 감소합니다."
+    "description": "질풍참이 3초에 걸쳐 30%의 추가 피해를 줍니다. 첫 대상 이후 추가 적 하나에게 질풍참으로 피해를 줄 때마다 질풍참 재사용 대기시간이 2.5초씩 감소합니다."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_09_deflect-o-bot.webp": {
     "name": "튕겨내기봇",
-    "description": "튕겨낸 투사체 속도 +200%­ 적에게 자동으로 투사체를 튕깁니다. 튕겨내기 첫 0.3초 동안 튕겨낸 공격이 50%의 추가 치명타 피해를 줍니다."
+    "description": "튕겨낸 투사체 속도 +200% 적에게 자동으로 투사체를 튕깁니다. 튕겨내기 첫 0.3초 동안 튕겨낸 공격이 50%의 추가 치명타 피해를 줍니다."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_10_hashimoto-s-bane.webp": {
     "name": "하시모토의 파멸",
@@ -313,11 +313,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_11_dragon-s-breath.webp": {
     "name": "용의 숨결",
-    "description": "용검을 휘두르면 용검 피해의 100%만큼 피해를 주는 거대한 관통 투사체를 발사합니다. 공중에 뜬 적에게는 25%의 추가 피해를 줍니다."
+    "description": "용검을 휘두르면 용검 피해의 100%만큼 피해를 주는 거대한 관통 투사체를 발사합니다. 공중에 뜬 적에게는 피해가 25% 증가합니다."
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_12_spirit-of-sojiro.webp": {
     "name": "소지로의 영혼",
-    "description": "튕겨내기 지속 시간 +1초­ 튕겨내기가 이제 양쪽 공격을 모두 튕겨냅니다."
+    "description": "튕겨내기 지속 시간 +1초 튕겨내기가 이제 양쪽 공격을 모두 튕겨냅니다."
   },
   "hanzo/minorPerks/assets/perks/hanzo_minor_01_sonic-disruption.webp": {
     "name": "음파 분열",
@@ -401,7 +401,7 @@
   },
   "mei/minorPerks/assets/perks/mei_minor_01_skating-rink.webp": {
     "name": "스케이트장",
-    "description": "눈보라 내에 있는 아군의 이동 속도가 25% 증가하고, 생명력이 초당 50 치유됩니다."
+    "description": "눈보라 내에 있는 아군의 이동 속도가 20% 증가하고, 생명력이 초당 50 치유됩니다."
   },
   "mei/minorPerks/assets/perks/mei_minor_02_glacial-propulsion.webp": {
     "name": "빙하 추진력",
@@ -429,7 +429,7 @@
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_04_frost-armor.webp": {
     "name": "냉기 갑옷",
-    "description": "라운드가 끝날 때까지 냉각총 기본 발사로 준 피해의­ 3%에 해당하는 방어력을 얻습니다(최대 100)."
+    "description": "라운드가 끝날 때까지 냉각총 기본 발사로 준 피해의 3%에 해당하는 방어력을 얻습니다(최대 100)."
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_05_snowball-flight.webp": {
     "name": "눈싸움",
@@ -533,7 +533,7 @@
   },
   "reaper/minorPerks/assets/perks/reaper_minor_02_lingering-wraith.webp": {
     "name": "잔존하는 망령",
-    "description": "망령화를 종료하면 2초 동안 이동 속도가 30% 증가합니다."
+    "description": "망령화를 종료하면 2초 동안 이동 속도가 20% 증가합니다."
   },
   "reaper/majorPerks/assets/perks/reaper_major_01_shadow-blink.webp": {
     "name": "그림자 점멸",
@@ -541,7 +541,7 @@
   },
   "reaper/majorPerks/assets/perks/reaper_major_02_trigger-finger.webp": {
     "name": "방아쇠 손가락",
-    "description": "기술을 사용하거나 총을 재장전할 때마다 긴박한 방아쇠의 재사용 대기시간이 초기화됩니다."
+    "description": "기술을 사용할 때마다 긴박한 방아쇠의 재사용 대기시간이 초기화됩니다."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_01_revolving-ruin.webp": {
     "name": "회전식 파멸",
@@ -557,11 +557,11 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_04_strangle-step.webp": {
     "name": "조르는 걸음",
-    "description": "+15% 그림자 밟기 시전 속도.­ 그림자 밟기 사용 후 3초 동안 생명력 흡수량이 두 배가 됩니다."
+    "description": "+15% 그림자 밟기 시전 속도. 그림자 밟기 사용 후 3초 동안 생명력 흡수량이 두 배가 됩니다."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_05_spirited-to-slay.webp": {
     "name": "살육의 혼",
-    "description": "처치 시 망령화 재사용 대기시간이­ 50% 감소하고 그림자 밟기 재사용 대기시간이 100% 감소합니다."
+    "description": "처치 시 망령화 재사용 대기시간이 50% 감소하고 그림자 밟기 재사용 대기시간이 100% 감소합니다."
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_06_bloodletters.webp": {
     "name": "선혈탄",
@@ -589,7 +589,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_12_wretched-wings.webp": {
     "name": "끔찍한 날개",
-    "description": "망령화 상태일 때 비행할 수 있게 됩니다.­ 공중에 있을 때 점프하면 활강합니다."
+    "description": "망령화 상태일 때 비행할 수 있게 됩니다. 공중에 있을 때 점프하면 활강합니다."
   },
   "shion/minorPerks/assets/perks/shion_minor_01_2785c741990d138c.png": {
     "name": "생존 본능",
@@ -609,7 +609,7 @@
   },
   "sierra/minorPerks/assets/perks/sierra_minor_01_full-flight.webp": {
     "name": "전력 비행",
-    "description": "앵커 드론의 비행 및 갈고리 범위가 25% 증가합니다."
+    "description": "앵커 드론의 비행 및 갈고리 범위가 20% 증가합니다."
   },
   "sierra/minorPerks/assets/perks/sierra_minor_02_tight-grip.webp": {
     "name": "단단한 손아귀",
@@ -637,7 +637,7 @@
   },
   "sojourn/majorPerks/assets/perks/sojourn_major_02_dual-thrusters.webp": {
     "name": "이중 추진기",
-    "description": "파워 슬라이드가 충전 횟수가 1 증가하고, 점프 시 횡방향으로 이동할 수 있습니다."
+    "description": "파워 슬라이드의 충전 횟수가 1 증가하고, 점프 시 횡방향으로 이동할 수 있습니다. 재사용 대기시간이 2초 증가합니다."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_01_unconventional-tactics.webp": {
     "name": "변칙 전술",
@@ -657,15 +657,15 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_05_fine-tuned-thrusters.webp": {
     "name": "미세조정 추진기",
-    "description": "파워 슬라이드 지속 시간 +1초­ 처치 시 파워 슬라이드 재사용 대기시간이 초기화됩니다."
+    "description": "파워 슬라이드 지속 시간 +1초 처치 시 파워 슬라이드 재사용 대기시간이 초기화됩니다."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_06_drill-kick.webp": {
     "name": "드릴 발차기",
-    "description": "파워 슬라이드 속도 +50%­ 파워 슬라이드 도중 25%의 피해 감소를 얻고 주변 적에게 75의 피해를 줍니다."
+    "description": "파워 슬라이드 속도 +50% 파워 슬라이드 도중 25%의 피해 감소를 얻고 주변 적에게 85의 피해를 줍니다."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_07_hard-stuck.webp": {
     "name": "강력 부착",
-    "description": "분열 사격이 적에게 달라붙습니다. 적에게 부착된 분열 사격은 피해가 25% 감소합니다."
+    "description": "분열 사격이 적에게 달라붙습니다. 적에게 부착된 분열 사격은 피해가 10% 감소합니다."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_08_enhanced-targeting-system.webp": {
     "name": "강화 조준 시스템",
@@ -677,7 +677,7 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_10_aftershock.webp": {
     "name": "여진",
-    "description": "완전히 충전된 충전된 사격 또는 충전된 사격 치명타 적중 시, 폭발이 일어나 주변 다른 적에게 50%의 피해를 줍니다."
+    "description": "완전히 충전된 충전된 사격 또는 충전된 사격 치명타 적중 시, 폭발이 일어나 주변 다른 적에게 60%의 피해를 줍니다."
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_11_zoom-zoom-zoom.webp": {
     "name": "슝슝슝",
@@ -697,7 +697,7 @@
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_01_full-stride.webp": {
     "name": "전속력",
-    "description": "질주의 이동 속도 보너스가 2초 동안 점진적으로 25% 추가로 증가합니다."
+    "description": "질주의 이동 속도 보너스가 1.5초 동안 점진적으로 20% 추가로 증가합니다."
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_02_stim-pack.webp": {
     "name": "전투자극제",
@@ -713,7 +713,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_03_run-and-gun.webp": {
     "name": "쏘고 달리기",
-    "description": "펄스 소총을 발사하고 기술을 사용해도 질주가 중단되지 않습니다.­ 질주 도중 피해를 주면 5초 동안 1%의 질주 이동 속도와 생명력 흡수를 얻습니다(최대 25%)."
+    "description": "펄스 소총을 발사하고 기술을 사용해도 질주가 중단되지 않습니다. 질주 도중 피해를 주면 5초 동안 1%의 질주 이동 속도와 생명력 흡수를 얻습니다(최대 25%)."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_04_chaingun.webp": {
     "name": "기관포",
@@ -733,7 +733,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_08_aura-cloud.webp": {
     "name": "오라 구름",
-    "description": "생체장 반경 +40%­ 생체장 안에 있는 적이 생체장 치유량의 100%에 해당하는 피해를 받습니다."
+    "description": "생체장 반경 +40% 생체장 안에 있는 적이 생체장 치유량의 100%에 해당하는 피해를 받습니다."
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_09_on-me.webp": {
     "name": "나에게로!",
@@ -785,7 +785,7 @@
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_01_hammer-time.webp": {
     "name": "망치질 개시",
-    "description": "대장간 망치를 장착한 동안 이동 속도가 20% 증가합니다."
+    "description": "대장간 망치를 장착한 동안 이동 속도가 15% 증가합니다."
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_02_pre-heated.webp": {
     "name": "예열 완료",
@@ -793,7 +793,7 @@
   },
   "torbjorn/majorPerks/assets/perks/torbjorn_major_01_5f3ae1fcd2f9a78a.png": {
     "name": "고정 나사",
-    "description": "포탑 설치의 투척 거리가 25% 증가합니다. 이제 포탑을 벽이나 천장에 설치할 수 있습니다."
+    "description": "포탑 설치의 투척 거리가 25% 증가하고, 이제 포탑을 벽이나 천장에 설치할 수 있습니다."
   },
   "torbjorn/majorPerks/assets/perks/torbjorn_major_02_overloaded-turret.webp": {
     "name": "포탑 과부하",
@@ -837,7 +837,7 @@
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_10_hammer-throw.webp": {
     "name": "망치 던지기",
-    "description": "기술: 대장간 망치를 장착한 동안 보조 발사를 사용해 던집니다. 포탑 및 아군을 상대로는 효과가 200%입니다.­ (재사용 대기시간 2초)"
+    "description": "기술: 대장간 망치를 장착한 동안 보조 발사를 사용해 던집니다. 포탑 및 아군을 상대로는 효과가 200%입니다. (재사용 대기시간 2초)"
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_11_turriplets.webp": {
     "name": "세쌍둥이 포탑",
@@ -929,11 +929,11 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_01_rampant-onslaught.webp": {
     "name": "마구잡이 맹공격",
-    "description": "맹공의 최대 중첩 횟수가 적을 2번 처치할 때마다 1 증가합니다(최대 3)."
+    "description": "맹공의 최대 중첩 횟수가 적을 3번 처치할 때마다 1 증가합니다(최대 3)."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_02_undying-fury.webp": {
     "name": "불사의 분노",
-    "description": "처치되면 사망하는 대신 방해받음 상태가 되고 아군의 치유를 받을 수 없으며, 최대 생명력과 동일한 수치의 점차 감소하는 추가 생명력을 얻습니다. 맹공 중첩과 생명력 흡수는 두 배가 됩니다. ­ (재사용 대기시간 90초)"
+    "description": "처치되면 사망하는 대신 방해받음 상태가 되고 아군의 치유를 받을 수 없으며, 최대 생명력과 동일한 수치의 점차 감소하는 추가 생명력을 얻습니다. 맹공 중첩과 생명력 흡수는 두 배가 됩니다. (재사용 대기시간 90초)"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_03_skycut.webp": {
     "name": "하늘 베기",
@@ -969,15 +969,15 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_11_furious-friction.webp": {
     "name": "맹렬한 충돌",
-    "description": "수호 태세의 에너지 재생률이 25% 증가합니다.­ 칼날 투영으로 피해를 주면 3초 동안 재생률이 추가로 50% 증가합니다."
+    "description": "수호 태세의 에너지 재생률이 25% 증가합니다. 칼날 투영으로 피해를 주면 3초 동안 재생률이 추가로 50% 증가합니다."
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_12_apex-bloodlust.webp": {
     "name": "정점의 핏빛 욕망",
-    "description": "보유한 맹공 중첩 하나당 4%의 생명력 흡수를 얻고 기술 재사용 대기시간이 3% 빠르게 충전됩니다."
+    "description": "보유한 맹공 중첩 하나당 3%의 생명력 흡수를 얻고 기술 재사용 대기시간이 3% 빠르게 충전됩니다."
   },
   "venture/minorPerks/assets/perks/venture_minor_01_deep-burrow.webp": {
     "name": "심층 잠복",
-    "description": "잠복 상태에서 드릴 돌진의 거리가 75% 길어집니다."
+    "description": "잠복 상태에서 드릴 돌진의 거리가 50% 길어집니다."
   },
   "venture/minorPerks/assets/perks/venture_minor_02_excavation-exhilaration.webp": {
     "name": "발굴의 쾌감",
@@ -1013,7 +1013,7 @@
   },
   "ana/minorPerks/assets/perks/ana_minor_02_speed-serum.webp": {
     "name": "가속 혈청",
-    "description": "나노 강화제가 아나와 대상 모두의 이동 속도를 30% 증가시킵니다."
+    "description": "나노 강화제가 아나와 대상 모두의 이동 속도를 25% 증가시킵니다."
   },
   "ana/majorPerks/assets/perks/ana_major_01_biotic-bounce.webp": {
     "name": "생체 수류탄 튕기기",
@@ -1021,7 +1021,7 @@
   },
   "ana/majorPerks/assets/perks/ana_major_02_headhunter.webp": {
     "name": "인간사냥꾼",
-    "description": "생체 소총이 적에게 치명타를 줄 수 있습니다."
+    "description": "생체 소총 저격 공격이 적에게 치명타를 줄 수 있습니다."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_01_no-scope-needed.webp": {
     "name": "조준경 따위 필요 없어",
@@ -1041,7 +1041,7 @@
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_05_home-remedy.webp": {
     "name": "가정 치료",
-    "description": "생체 수류탄 반경 +30%­ 생체 수류탄이 생체 수류탄 지속 시간 동안 최대 생명력의 30%에 해당하는 추가 생명력을 부여합니다."
+    "description": "생체 수류탄 반경 +30% 생체 수류탄이 생체 수류탄 지속 시간 동안 최대 생명력의 30%에 해당하는 추가 생명력을 부여합니다."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_06_venomous.webp": {
     "name": "맹독성",
@@ -1057,7 +1057,7 @@
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_09_artsy-dartsy.webp": {
     "name": "예술적 수면총",
-    "description": "수면총 기본 피해 +75­ 생체 소총 조준경으로 조준하는 동안 생체 소총을 통해 수면총을 300% 빨라진 투사체 속도로 발사할 수 있습니다."
+    "description": "수면총 기본 피해 +75 생체 소총 조준경으로 조준하는 동안 생체 소총을 통해 수면총을 300% 빨라진 투사체 속도로 발사할 수 있습니다."
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_10_fountain-of-soothe.webp": {
     "name": "위로의 샘",
@@ -1097,7 +1097,7 @@
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_01_inspiring-strike.webp": {
     "name": "격려 타격",
-    "description": "방패 밀쳐내기 사용 시 2초 동안 이동 속도가 30% 증가합니다. 방패 밀쳐내기로 격려가 활성화될 경우 즉시 치유됩니다."
+    "description": "방패 밀쳐내기 사용 시 2초 동안 이동 속도가 25% 증가합니다. 방패 밀쳐내기로 격려가 활성화될 경우 즉시 치유됩니다."
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_02_whiplash.webp": {
     "name": "채찍질",
@@ -1113,7 +1113,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_03_burst-aid.webp": {
     "name": "폭발적인 치유",
-    "description": "기술: 재장전 사용 시 수리 팩 충전량을 1 소모하고, 최대 생명력의 20%만큼 치유하며 이동 속도가 50% 폭발적으로 증가합니다.­ (재사용 대기시간 3초)."
+    "description": "기술: 재장전 사용 시 수리 팩 충전량을 1 소모하고, 최대 생명력의 20%만큼 치유하며 이동 속도가 50% 폭발적으로 증가합니다. (재사용 대기시간 3초)."
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_04_optimizer.webp": {
     "name": "최적화",
@@ -1149,7 +1149,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_12_consecrated-ground.webp": {
     "name": "축성된 땅",
-    "description": "시작 궁극기 충전 +25%­ 집결이 활성화되어 있는 동안 1.5초마다 격려가 발동하고 기술의 재사용 대기시간이 25% 빠르게 충전됩니다."
+    "description": "시작 궁극기 충전 +25% 집결이 활성화되어 있는 동안 1.5초마다 격려가 발동하고 기술의 재사용 대기시간이 25% 빠르게 충전됩니다."
   },
   "illari/minorPerks/assets/perks/illari_minor_01_rapid-construction.webp": {
     "name": "빠른 조립",
@@ -1169,7 +1169,7 @@
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_01_ulterior-motive.webp": {
     "name": "숨은 동기",
-    "description": "생체 냥냥탄 치유량의 15%만큼 연료가 회복됩니다."
+    "description": "생체 냥냥탄 치유량의 12%만큼 연료가 회복됩니다."
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_02_transport-shielding.webp": {
     "name": "운송 보호막",
@@ -1201,11 +1201,11 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_05_frenzy.webp": {
     "name": "광란",
-    "description": "기술: 다음 빠른 근접 공격 시 감속을 일으키고 3초 동안 40의 피해를 주며 1초 동안 빠른 근접 공격의 공격 속도가 100% 증가합니다.­ (재사용 대기시간 8초)"
+    "description": "기술: 다음 빠른 근접 공격 시 감속을 일으키고 3초 동안 40의 피해를 주며 1초 동안 빠른 근접 공격의 공격 속도가 100% 증가합니다. (재사용 대기시간 8초)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_06_zoomies.webp": {
     "name": "광란의 질주",
-    "description": "정신 없는 비행을 0.5초 동안 활성화한 후 그다음에 적과 충돌하면 폭발하여 최대 120의 피해를 주고, 이동한 거리를 기준으로 최대 40%의 연료를 회복합니다. ­ (재사용 대기시간 1.5초)"
+    "description": "정신 없는 비행을 0.5초 동안 활성화한 후 그다음에 적과 충돌하면 폭발하여 최대 120의 피해를 주고, 이동한 거리를 기준으로 최대 40%의 연료를 회복합니다. (재사용 대기시간 1.5초)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_07_lindholm-inspiration.webp": {
     "name": "린드홀름의 영감",
@@ -1221,11 +1221,11 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_10_bell-bomb.webp": {
     "name": "방울 폭탄",
-    "description": "기술: 생명줄이 폭발하는 장난감 공을 견인하며, 이 공은 충돌 시 폭발하면서 최대 120의 피해를 줍니다. ­ (재사용 대기시간 6초)"
+    "description": "기술: 생명줄이 폭발하는 장난감 공을 견인하며, 이 공은 충돌 시 폭발하면서 최대 120의 피해를 줍니다. (재사용 대기시간 6초)"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_11_scratch-ageddon.webp": {
     "name": "지옥의 할퀴기",
-    "description": "시작 궁극기 충전량 +25%­ 납치한다냥 충돌 시 주변의 모든 적을 할퀴어 감속시키고 3초 동안 150의 피해를 줍니다."
+    "description": "시작 궁극기 충전량 +25% 납치한다냥 충돌 시 주변의 모든 적을 할퀴어 감속시키고 3초 동안 150의 피해를 줍니다."
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_12_bouncing-biscuits.webp": {
     "name": "통통 튀는 꾹꾹이",
@@ -1309,7 +1309,7 @@
   },
   "kiriko/majorPerks/assets/perks/kiriko_major_02_foxtrot.webp": {
     "name": "여우걸음",
-    "description": "정화의 방울이 4초 동안 아군의 이동 속도를 30% 증가시킵니다."
+    "description": "정화의 방울이 4초 동안 아군의 이동 속도를 25% 증가시킵니다."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_01_foxy-fireworks.webp": {
     "name": "여우 폭죽",
@@ -1333,7 +1333,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_06_supported-shooting.webp": {
     "name": "지원 사격",
-    "description": "치유의 부적 추적 범위 +100%­ 치유의 부적이 아군을 치유하면 아군의 공격 속도가 3초 동안 20% 증가합니다."
+    "description": "치유의 부적 추적 범위 +100% 치유의 부적이 아군을 치유하면 아군의 공격 속도가 3초 동안 20% 증가합니다."
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_07_fleet-foot.webp": {
     "name": "재빠른 발",
@@ -1357,7 +1357,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_12_our-bikes.webp": {
     "name": "우리 자전거",
-    "description": "여우길 사용 후 다른 모든 기술 재사용 대기시간을 초기화합니다. ­ 여우길의 영향을 받는 아군이 1초마다 80만큼 치유됩니다."
+    "description": "여우길 사용 후 다른 모든 기술 재사용 대기시간을 초기화합니다. 여우길의 영향을 받는 아군이 1초마다 80만큼 치유됩니다."
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_01_petal-protection.webp": {
     "name": "꽃잎 보호",
@@ -1365,7 +1365,7 @@
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_02_dashing-escape.webp": {
     "name": "질주 탈출",
-    "description": "산들 걸음의 거리가 30% 증가합니다."
+    "description": "산들 걸음의 거리가 20% 증가합니다."
   },
   "lifeweaver/majorPerks/assets/perks/lifeweaver_major_01_sow-the-seed.webp": {
     "name": "씨앗 뿌리기",
@@ -1445,7 +1445,7 @@
   },
   "mercy/minorPerks/assets/perks/mercy_minor_02_winged-reach.webp": {
     "name": "날개의 영역",
-    "description": "수호천사의 사거리가 30% 증가합니다."
+    "description": "수호천사의 사거리가 20% 증가합니다."
   },
   "mercy/majorPerks/assets/perks/mercy_major_01_chain-boost.webp": {
     "name": "연쇄 증폭",
@@ -1469,7 +1469,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_04_equivalent-exchange.webp": {
     "name": "등가교환",
-    "description": "부활의 시전 시간이 33% 감소하고 3회 충전할 수 있지만, 재사용 대기시간이 초기화되지 않습니다. ­ 카두세우스 블라스터로 750의 피해를 주면 충전 횟수를 1회 회복합니다."
+    "description": "부활의 시전 시간이 33% 감소하고 3회 충전할 수 있지만, 재사용 대기시간이 초기화되지 않습니다. 카두세우스 블라스터로 750의 피해를 주면 충전 횟수를 1회 회복합니다."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_05_the-whambulance.webp": {
     "name": "아이구 그랬어요",
@@ -1481,7 +1481,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_07_serenity.webp": {
     "name": "고요",
-    "description": "연민의 치유 치유량이 10% 증가하고, 생명력이 가득 찬 아군을 치유 중일 때에도 자신을 치유합니다. ­ 카두세우스 지팡이가 최대 50까지 초과 치유합니다."
+    "description": "연민의 치유 치유량이 10% 증가하고, 생명력이 가득 찬 아군을 치유 중일 때에도 자신을 치유합니다. 카두세우스 지팡이가 최대 50까지 초과 치유합니다."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_08_distortion.webp": {
     "name": "왜곡",
@@ -1493,7 +1493,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_10_angelic-acrobatics.webp": {
     "name": "천사의 곡예",
-    "description": "수호천사 도약 속도 +15%­ 수호천사의 재사용 대기시간이 점프하거나 웅크리는 즉시 시작됩니다."
+    "description": "수호천사 도약 속도 +15% 수호천사의 재사용 대기시간이 점프하거나 웅크리는 즉시 시작됩니다."
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_11_supply-surge.webp": {
     "name": "보급품 쇄도",
@@ -1517,7 +1517,7 @@
   },
   "mizuki/majorPerks/assets/perks/mizuki_major_02_quickstep.webp": {
     "name": "잰걸음",
-    "description": "종이 인형 분신술을 사용 중일 때, 회복 오라 내에 있는 아군의 이동 속도가 20% 증가합니다."
+    "description": "종이 인형 분신술을 사용 중일 때, 회복 오라 내에 있는 아군의 이동 속도가 15% 증가합니다."
   },
   "moira/minorPerks/assets/perks/moira_minor_01_destruction-s-divide.webp": {
     "name": "파괴의 분할",
@@ -1617,7 +1617,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_05_bifurcation.webp": {
     "name": "분기점",
-    "description": "기술 사용 후, 활성 회복의 물결이 이전 대상에게 연쇄되어 5초 동안 100%만큼 치유합니다. 추가 지속 회복의 물결 하나를 배치할 수 있습니다."
+    "description": "기술 또는 가젯 사용 후, 활성 회복의 물결이 이전 대상에게 연쇄되어 5초 동안 100%만큼 치유합니다. 추가 지속 회복의 물결 하나를 배치할 수 있습니다."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_06_tidal-save.webp": {
     "name": "파도의 구원",
@@ -1633,7 +1633,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_09_splash-strike.webp": {
     "name": "물보라 강타",
-    "description": "격류가 활성화된 동안, 공중에서 빠른 근접 공격을 사용하면 잠깐 동안 주변에 효율이 75%인 수호의 파도를 생성합니다.­ (재사용 대기시간 8초)."
+    "description": "격류가 활성화된 동안, 공중에서 빠른 근접 공격을 사용하면 잠깐 동안 주변에 효율이 75%인 수호의 파도를 생성합니다. (재사용 대기시간 8초)."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_10_waveshatter.webp": {
     "name": "파도 분쇄자",
@@ -1641,7 +1641,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_11_current-confluence.webp": {
     "name": "격류의 합일",
-    "description": "회복의 물결 지속 시간 +25%­ 지속 회복의 물결 또는 수호의 파도의 증가한 치유 효과에 영향을 받는 아군이 내가 주는 피해의 30%만큼 치유됩니다."
+    "description": "회복의 물결 지속 시간 +25% 지속 회복의 물결 또는 수호의 파도의 증가한 치유 효과에 영향을 받는 아군이 내가 주는 피해의 30%만큼 치유됩니다."
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_major_01_ebb-and-flow.webp": {
     "name": "밀물과 썰물",
@@ -1717,7 +1717,7 @@
   },
   "dva/minorPerks/assets/perks/dva_minor_02_extended-boosters.webp": {
     "name": "확장 부스터",
-    "description": "부스터가 적에게 적중하면 40% 증가한 피해를 주며 지속 시간이 0.5초 연장됩니다."
+    "description": "부스터가 적에게 적중하면 40% 증가한 피해를 주며 지속 시간이 0.4초 연장됩니다."
   },
   "dva/majorPerks/assets/perks/dva_major_01_shield-system.webp": {
     "name": "보호막 시스템",
@@ -1733,7 +1733,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_02_legendary-loadout.webp": {
     "name": "전설 장비",
-    "description": "마이크로 미사일이 중로켓 6발로 대체됩니다.­ 중로켓은 375% 증가한 폭발 피해를 주고 반경이 100% 증가합니다."
+    "description": "마이크로 미사일이 중로켓 6발로 대체됩니다. 중로켓은 375% 증가한 폭발 피해를 주고 반경이 100% 증가합니다."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_03_overstocked.webp": {
     "name": "재고 과잉",
@@ -1745,11 +1745,11 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_05_ignition-burst.webp": {
     "name": "점화 폭발",
-    "description": "부스터가 적을 밀쳐내고 불태워 2초에 걸쳐 40의 피해를 줍니다."
+    "description": "부스터가 적을 밀쳐내고 불태워 2초에 걸쳐 30의 피해를 줍니다."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_06_meka-punch.webp": {
     "name": "MEKA 펀치",
-    "description": "부스터 사용 중에 빠른 근접 공격의 공격 속도가 50% 증가합니다. ­ 빠른 근접 공격으로 처치하면 부스터 재사용 대기시간을 초기화합니다."
+    "description": "부스터 사용 중에 빠른 근접 공격의 공격 속도가 50% 증가합니다. 빠른 근접 공격으로 처치하면 부스터 재사용 대기시간을 초기화합니다."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_07_tokki-slam.webp": {
     "name": "토끼 강타",
@@ -1757,7 +1757,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_08_facetanking.webp": {
     "name": "정면 돌격",
-    "description": "방어 매트릭스로­ 막은 피해의 150만큼을 치유합니다."
+    "description": "방어 매트릭스로 막은 피해의 150만큼을 치유합니다."
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_09_stat-boost.webp": {
     "name": "능력치 증폭",
@@ -1773,7 +1773,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_12_df1b48ee1dca0920.png": {
     "name": "MEKA 탈출 보호막",
-    "description": "메카 호출 반경+50%­ 메카에서 탈출하거나 다시 탑승할 때, 주변 아군에게 최대 생명력의 20%에 해당하는 추가 생명력을 5초 동안 부여합니다."
+    "description": "메카 호출 반경+50% 메카에서 탈출하거나 다시 탑승할 때, 주변 아군에게 최대 생명력의 20%에 해당하는 추가 생명력을 5초 동안 부여합니다."
   },
   "domina/minorPerks/assets/perks/domina_minor_01_efficient-design.webp": {
     "name": "효율적인 설계",
@@ -2273,7 +2273,7 @@
   },
   "winston/minorPerks/assets/perks/winston_minor_01_electric-charge.webp": {
     "name": "전하",
-    "description": "테슬라 캐논의 기본 발사로 피해를 준 적 하나당 윈스턴의 이동 속도가 10% 증가합니다(최대 30%)."
+    "description": "테슬라 캐논의 기본 발사로 피해를 준 적 하나당 윈스턴의 이동 속도가 7% 증가합니다(최대 30%)."
   },
   "winston/minorPerks/assets/perks/winston_minor_02_heavy-landing.webp": {
     "name": "묵직한 착륙",
@@ -2285,7 +2285,7 @@
   },
   "winston/majorPerks/assets/perks/winston_major_02_revitalizing-barrier.webp": {
     "name": "활력 충전 방벽",
-    "description": "방벽 생성기가 내부에 있는 아군의 생명력을 초당 35 치유합니다."
+    "description": "방벽 생성기가 내부에 있는 아군의 생명력을 초당 30 치유합니다."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_01_circuit-breaker.webp": {
     "name": "서킷 브레이커",
@@ -2293,7 +2293,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_02_electro-cluster.webp": {
     "name": "전기 클러스터",
-    "description": "테슬라 캐논 기본 발사 최대 사거리 +15%­ 테슬라 캐논의 기본 발사가 적중한 적 하나당 2% 증가한 피해를 줍니다."
+    "description": "테슬라 캐논 기본 발사 최대 사거리 +15% 테슬라 캐논의 기본 발사가 적중한 적 하나당 2% 증가한 피해를 줍니다."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_03_lightning-rod.webp": {
     "name": "피뢰침",
@@ -2305,7 +2305,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_05_primal-punch.webp": {
     "name": "원시 주먹",
-    "description": "근접 공격, 점프 팩 또는 테슬라 캐논 보조 발사로 적을 처치하면 점프 팩 재사용 대기시간이 초기화됩니다.­ 내 방어력 25마다 근접 공격 피해가 3% 증가합니다."
+    "description": "근접 공격, 점프 팩 또는 테슬라 캐논 보조 발사로 적을 처치하면 점프 팩 재사용 대기시간이 초기화됩니다. 내 방어력 25마다 근접 공격 피해가 3% 증가합니다."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_06_moon-landing.webp": {
     "name": "달 착륙",
@@ -2321,11 +2321,11 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_09_tesla-field.webp": {
     "name": "테슬라장",
-    "description": "방벽 생성기 내부에 있는 적이 1초마다 40의 전기 피해를 받습니다."
+    "description": "방벽 생성기 내부에 있는 적이 1초마다 30의 전기 피해를 받습니다."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp": {
     "name": "전기 충격 보호장치",
-    "description": "방벽 생성기 내부의 아군이 1초마다 30만큼 치유됩니다."
+    "description": "방벽 생성기 내부의 아군이 1초마다 20만큼 치유됩니다."
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp": {
     "name": "원시의 강타",
@@ -2333,11 +2333,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp": {
     "name": "루청 발사기",
-    "description": "점프 팩 피해가 전기 피해가 되며, 공중에 있을 때 최대 75%까지 증가합니다. 원시의 분노 상태일 때는 이 효과가 두 배로 증가합니다."
-  },
-  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
-    "name": "증기 롤러",
-    "description": "구르기가 돌격 영웅에게 적중 시 100% 추가 피해를 줍니다."
+    "description": "점프 팩 피해가 전기 피해가 되며, 공중에 있을 때 최대 100%까지 증가합니다. 원시의 분노 상태일 때는 이 효과가 두 배로 증가합니다."
   },
   "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp": {
     "name": "멀티볼",
@@ -2347,17 +2343,13 @@
     "name": "체공 시간",
     "description": "파일드라이버가 더 오래 시전되며 공중에서 방향 조작이 가능해지고 50%의 추가 피해를 줍니다."
   },
-  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp": {
-    "name": "적응형 방벽",
-    "description": "적응형 보호막 활성화 시, 1초간 유지되는 방벽을 생성합니다."
-  },
   "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp": {
     "name": "점프 소동",
     "description": "보조 발사로 자신을 밀쳐내는 거리가 75% 증가합니다."
   },
   "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp": {
     "name": "지원 관찰",
-    "description": "방벽 씌우기가 아군의 생명력 재생을 활성화시키고 이동 속도를 20% 증가시킵니다."
+    "description": "방벽 씌우기가 아군의 생명력 재생을 활성화시키고 이동 속도를 15% 증가시킵니다."
   },
   "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp": {
     "name": "출력 증폭",
@@ -2389,7 +2381,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_06_lifelift.webp": {
     "name": "생명의 리프팅",
-    "description": "입자 방벽 크기 +50%­ 방벽 내구도가 아이템으로 얻은 추가 최대 생명력의 50%만큼 증가합니다."
+    "description": "입자 방벽 크기 +50% 방벽 내구도가 아이템으로 얻은 추가 최대 생명력의 50%만큼 증가합니다."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_07_barrier-benefits.webp": {
     "name": "보호막 혜택",
@@ -2405,7 +2397,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_10_here-to-spot-you.webp": {
     "name": "너 찾으러 왔단다",
-    "description": "방벽 씌우기 거리 +20%­ 방벽 씌우기 사용 시 대상 아군 위치로 이동하며, 3초에 걸쳐 자신을 최대 생명력의 30%만큼 치유합니다."
+    "description": "방벽 씌우기 거리 +20% 방벽 씌우기 사용 시 대상 아군 위치로 이동하며, 3초에 걸쳐 자신을 최대 생명력의 30%만큼 치유합니다."
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_11_fission-field.webp": {
     "name": "분열장",
@@ -2413,7 +2405,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_12_graviton-anomaly.webp": {
     "name": "중력자탄 변칙",
-    "description": "궁극기 비용 감소 +25%­ 중력자탄 기본 피해가 30으로 증가합니다. 이 피해는 에너지에 따라 증가합니다. 대신 지속 시간이 25% 감소합니다."
+    "description": "궁극기 비용 감소 +25% 중력자탄 기본 피해가 30으로 증가합니다. 이 피해는 에너지에 따라 증가합니다. 대신 지속 시간이 25% 감소합니다."
   },
   "dmon/minorPerks/assets/perks/dmon_minor_01_a49a4aa586ec9a0f.png": {
     "name": "내면의 야수",
@@ -2425,7 +2417,7 @@
   },
   "dmon/majorPerks/assets/perks/dmon_major_01_b87f463706a6816a.png": {
     "name": "추가 강타",
-    "description": "돌진 강타가 150%의 생명력 흡수 효과를 얻습니다."
+    "description": "돌진 강타가 125%의 생명력 흡수 효과를 얻습니다."
   },
   "dmon/majorPerks/assets/perks/dmon_major_02_46d8466d7de4b04d.png": {
     "name": "집중 융합",
@@ -2441,10 +2433,34 @@
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png": {
     "name": "수혈",
-    "description": "준 피해와 치유에 따라 주입의 재사용 대기시간이 감소합니다."
+    "description": "준 피해에 따라 주입의 재사용 대기시간이 감소합니다."
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png": {
     "name": "생명의 대가",
     "description": "최대 생명력을 25 희생합니다. 영겁의 홀 치유량이 20% 증가합니다."
+  },
+  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png": {
+    "name": "수집벽",
+    "description": "생명력 팩이 추가로 100의 생명력을 치유합니다."
+  },
+  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
+    "name": "증기 롤러",
+    "description": "구르기가 돌격 영웅에게 적중 시 125% 추가 피해를 줍니다."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png": {
+    "name": "폭풍 방호",
+    "description": "전천후 우산 지속 시간이 1초 증가합니다."
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_4ea131615c69dd3c.png": {
+    "name": "도청",
+    "description": "생명력 팩으로 생명력을 30 추가로 회복하고, 생명력 팩을 주운 적을 드러냅니다."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_86414236a2cc3198.png": {
+    "name": "정전기 충전",
+    "description": "생명력 100을 보호막으로 전환합니다. 주먹다짐 적중 시 2초에 걸쳐 보호막을 75 재생합니다."
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_ababb7ef23918d85.png": {
+    "name": "녹아웃",
+    "description": "처치 시 주먹다짐 재사용 대기시간을 초기화합니다."
   }
 }

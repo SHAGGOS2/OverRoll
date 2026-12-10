@@ -1,9 +1,29 @@
 {
   "schema_version": 1,
-  "source": "https://www.thefinals.wiki/wiki/Builds",
+  "source": "https://www.reachthefinals.com/patchnotes/12-00",
   "heroes": [
-    {"key": "light", "name": "Ligero", "role": "light", "portrait": "light.svg"},
-    {"key": "medium", "name": "Medio", "role": "medium", "portrait": "medium.svg"},
-    {"key": "heavy", "name": "Pesado", "role": "heavy", "portrait": "heavy.svg"}
+    {
+      "key": "light",
+      "name": "Ligero",
+      "role": "light",
+      "portrait": "light.svg"
+    },
+    {
+      "key": "medium",
+      "name": "Medio",
+      "role": "medium",
+      "portrait": "medium.svg"
+    },
+    {
+      "key": "heavy",
+      "name": "Pesado",
+      "role": "heavy",
+      "portrait": "heavy.svg"
+    }
+  ],
+  "checked_at": "2026-12-09",
+  "verified_sources": [
+    "https://www.reachthefinals.com/patchnotes/12-00",
+    "https://id.embark.games/the-finals/support/faq/206-create-a-custom-loadout-1770727116"
   ]
 }

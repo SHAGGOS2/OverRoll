@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "source": "https://marvel-rivals-teambuilder.pages.dev/team-ups.html",
-  "updated": "2026-09-18",
-  "season": "10",
+  "source": "https://www.marvelrivals.com/heroes/teamup.html",
+  "updated": "2026-12-09",
+  "season": "11",
   "teamups": [
     {
       "key": "hel-yeah-honey",
@@ -426,7 +426,7 @@
     },
     {
       "key": "gods-of-thunder",
-      "name": "GODS OF THUNDER",
+      "name": "GOD OF THUNDER",
       "receiver": "rivals-storm",
       "anchor": "rivals-thor",
       "heroes": [
@@ -456,7 +456,7 @@
     },
     {
       "key": "hel-tendrils",
-      "name": "HEL TENDRILS",
+      "name": "Hel Tendrils",
       "receiver": "rivals-hela",
       "anchor": "rivals-venom",
       "heroes": [
@@ -936,7 +936,7 @@
     },
     {
       "key": "two-in-one",
-      "name": "TWO-IN-ONE",
+      "name": "TWO IN ONE",
       "receiver": "rivals-the-thing",
       "anchor": "rivals-human-torch",
       "heroes": [
@@ -1056,7 +1056,7 @@
     },
     {
       "key": "new-moon-s-shadow",
-      "name": "NEW MOON'S SHADOW",
+      "name": "NO MOON'S SHADOW",
       "receiver": "rivals-the-hood",
       "anchor": "rivals-moon-knight",
       "heroes": [
@@ -1066,7 +1066,7 @@
     },
     {
       "key": "ragnarok",
-      "name": "RAGNARÖK",
+      "name": "Ragnarök",
       "receiver": "rivals-gorr-the-god-butcher",
       "anchor": "rivals-hela",
       "heroes": [
@@ -1082,6 +1082,26 @@
       "heroes": [
         "rivals-gorr-the-god-butcher",
         "rivals-venom"
+      ]
+    },
+    {
+      "key": "time-crystal",
+      "name": "TIME CRYSTAL",
+      "receiver": "rivals-nightcrawler",
+      "anchor": "rivals-rogue",
+      "heroes": [
+        "rivals-nightcrawler",
+        "rivals-rogue"
+      ]
+    },
+    {
+      "key": "hope-soul",
+      "name": "HOPE & SOUL",
+      "receiver": "rivals-nightcrawler",
+      "anchor": "rivals-magik",
+      "heroes": [
+        "rivals-nightcrawler",
+        "rivals-magik"
       ]
     }
   ]

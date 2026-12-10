@@ -1,5 +1,6 @@
 import GameSidebar from './GameSidebar'
 import { createPlayerId } from './playerIdentity'
+import { readCatalogJson, validateRosterCatalog, validateTeamups, validateFinalsLoadouts } from './catalogSecurity'
 import AnimatedLayer from './AnimatedLayer'
 import SharedRoulette from './SharedRoulette'
 import BarCard from './BarCard'
@@ -67,23 +68,12 @@ type CatalogHero = {
   portrait: string
 }
 
-type CatalogPayload = {
-  source?: string
-  updated?: string
-  heroes: CatalogHero[]
-}
-
 type Teamup = {
   key: string
   name: string
   heroes: string[]
   receiver?: string
   anchor?: string
-}
-
-type TeamupsPayload = {
-  season?: string
-  teamups: Teamup[]
 }
 
 type FinalsRawLoadouts = Record<string, {
@@ -185,7 +175,7 @@ export const rosterGameDefinitions: RosterGameDefinition[] = [
     defaultPlayers: 6,
     maxPlayers: 6,
     rolePattern: ['vanguard', 'vanguard', 'duelist', 'duelist', 'strategist', 'strategist'],
-    catalogLabel: '54 héroes',
+    catalogLabel: '55 héroes',
     formatLabel: '6 jugadores',
     supportsTeamups: true,
     roles: [
@@ -203,7 +193,7 @@ export const rosterGameDefinitions: RosterGameDefinition[] = [
     defaultPlayers: 5,
     maxPlayers: 5,
     rolePattern: ['controller', 'duelist', 'initiator', 'sentinel', 'duelist'],
-    catalogLabel: '29 agentes',
+    catalogLabel: '30 agentes',
     formatLabel: '5 jugadores',
     roles: [
       { id: 'controller', label: 'Controlador', color: '#9c8cff', icon: 'assets/games/valorant/ui/controller.svg' },
@@ -231,7 +221,7 @@ export const rosterGameDefinitions: RosterGameDefinition[] = [
     accent: '#efcd4f',
     defaultPlayers: 5,
     maxPlayers: 5,
-    catalogLabel: '9 concursantes',
+    catalogLabel: '10 concursantes',
     formatLabel: '5 jugadores',
     roles: [{ id: 'contestant', label: 'Concursante', color: '#efcd4f' }],
   },
@@ -303,6 +293,7 @@ export const rosterGameDefinitions: RosterGameDefinition[] = [
 function readStorage<T>(key: string, fallback: T): T {
   try {
     const raw = window.localStorage.getItem(key)
+    if (raw && raw.length > 2_000_000) return fallback
     if (!raw) return fallback
     return JSON.parse(raw) as T
   } catch {
@@ -521,13 +512,16 @@ export default function RosterModule({
 
   useEffect(() => {
     let cancelled = false
+    const controller = new AbortController()
+    const timeout = window.setTimeout(() => controller.abort(), 10000)
     setLoadError('')
     setStatus(`Cargando ${game.name}…`)
-    fetch(`${baseUrl}assets/games/${gameId}/catalog.json`, { cache: 'no-store' })
+    fetch(`${baseUrl}assets/games/${gameId}/catalog.json`, { cache: 'no-store', signal: controller.signal })
       .then((response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`)
-        return response.json() as Promise<CatalogPayload>
+        return readCatalogJson(response)
       })
+      .then(validateRosterCatalog)
       .then((payload) => {
         if (cancelled) return
         if (!Array.isArray(payload.heroes)) throw new Error('Catálogo inválido')
@@ -550,11 +544,12 @@ export default function RosterModule({
 
     if (game.supportsTeamups) {
       setTeamupsReady(false)
-      fetch(`${baseUrl}assets/games/rivals/teamups.json`, { cache: 'no-store' })
-        .then((response) => response.json() as Promise<TeamupsPayload>)
-        .then((payload) => {
+      fetch(`${baseUrl}assets/games/rivals/teamups.json`, { cache: 'no-store', signal: controller.signal })
+        .then(readCatalogJson)
+        .then(validateTeamups)
+        .then((teamups) => {
           if (!cancelled) {
-            setTeamups(payload.teamups ?? [])
+            setTeamups(teamups)
             setTeamupsReady(true)
           }
         })
@@ -562,8 +557,9 @@ export default function RosterModule({
     }
 
     if (game.supportsLoadouts) {
-      fetch(`${baseUrl}assets/games/thefinals/loadouts.json`, { cache: 'no-store' })
-        .then((response) => response.json() as Promise<FinalsRawLoadouts>)
+      fetch(`${baseUrl}assets/games/thefinals/loadouts.json`, { cache: 'no-store', signal: controller.signal })
+        .then(readCatalogJson)
+        .then(validateFinalsLoadouts)
         .then((payload) => {
           if (!cancelled) {
             setFinalsLoadouts(payload)
@@ -573,7 +569,7 @@ export default function RosterModule({
         .catch(() => undefined)
     }
 
-    return () => { cancelled = true }
+    return () => { cancelled = true; controller.abort(); window.clearTimeout(timeout) }
   }, [baseUrl, game.catalogLabel, game.name, game.roles, game.supportsLoadouts, game.supportsTeamups, gameId])
 
   useEffect(() => {

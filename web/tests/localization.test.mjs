@@ -37,8 +37,8 @@ test('official terminology is specific to the game and Spanish region',()=>{
  assert.equal(translateGameText('overwatch','es-mx','Tanque · Luchador'),'Tanque · Matón')
 })
 test('localized publisher character lists cover every current OW/VALORANT name and never invent unsupported Chinese translations',()=>{
- for(const [game,count] of [['overwatch',54],['valorant',29]]){
-  assert.equal(Object.keys(officialGameNames[game]).length,8)
+ for(const [game,count] of [['overwatch',55],['valorant',30]]){
+  assert.equal(Object.keys(officialGameNames[game]).length,game==='overwatch'?9:8)
   for(const names of Object.values(officialGameNames[game]))assert.equal(Object.keys(names).length,count)
  }
  assert.equal(translateGameText('valorant','ko-kr','Sage'),'세이지')

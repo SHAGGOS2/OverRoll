@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+web/dist/
+__pycache__/
+*.py[cod]
+.venv/

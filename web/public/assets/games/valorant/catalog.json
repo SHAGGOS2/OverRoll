@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source": "https://valorant-api.com/v1/agents?isPlayableCharacter=true",
+  "source": "Official Riot Games roster: https://playvalorant.com/en-us/agents/ ; game artwork: https://valorant-api.com/v1/agents?isPlayableCharacter=true",
   "heroes": [
     {
       "key": "astra",
@@ -43,6 +43,14 @@
       "name": "Viper",
       "role": "controller",
       "portrait": "viper.png"
+    },
+    {
+      "key": "hush",
+      "name": "Hush",
+      "role": "duelist",
+      "portrait": "hush.png",
+      "reference": "https://playvalorant.com/en-us/agents/hush/",
+      "portrait_source": "https://media.valorant-api.com/agents/ddd5a15c-4fbe-42fa-3789-11a55ca5ee04/displayicon.png"
     },
     {
       "key": "iso",
@@ -176,5 +184,6 @@
       "role": "sentinel",
       "portrait": "vyse.png"
     }
-  ]
+  ],
+  "updated": "2026-12-09"
 }

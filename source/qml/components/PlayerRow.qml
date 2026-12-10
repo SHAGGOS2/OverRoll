@@ -28,7 +28,7 @@ Rectangle {
             Layout.preferredWidth: 27
             Layout.fillHeight: true
             color: "#f6a21a"
-            Text {
+            Text { textFormat: Text.PlainText;
                 anchors.centerIn: parent
                 text: String(row.playerIndex + 1).padStart(2, "0")
                 color: "#09111b"
@@ -99,7 +99,7 @@ Rectangle {
             font.pixelSize: 10
             currentIndex: indexOfValue(row.profileId)
             onActivated: row.controller.assignPlayerProfile(row.playerIndex, currentValue)
-            contentItem: Text {
+            contentItem: Text { textFormat: Text.PlainText;
                 text: profileBox.displayText
                 color: row.profileName.length ? "#ffb32f" : "#a4bdd3"
                 font.family: "Rajdhani"

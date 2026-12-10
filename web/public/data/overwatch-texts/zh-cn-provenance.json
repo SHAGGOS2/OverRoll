@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-20",
+  "checked": "2026-12-10",
   "keyFormat": "hero/group/canonical-icon",
   "entries": {
     "anran/minorPerks/assets/perks/anran_minor_01_smoulder.webp": {
@@ -26,14 +26,9 @@
     },
     "anran/majorPerks/assets/perks/anran_major_01_short-fuse.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/anran/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/anran/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999998,
-      "iconMatchMargin": 0.7048570776735896
+      "checked": "2026-12-10"
     },
     "anran/majorPerks/assets/perks/anran_major_02_hungering-blaze.webp": {
       "source": "editorial-en-us",
@@ -273,11 +268,9 @@
     },
     "cassidy/minorPerks/assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/cassidy/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/cassidy/",
-      "nameSource": "editorial-zh-tw"
+      "checked": "2026-12-10"
     },
     "cassidy/majorPerks/assets/perks/cassidy_major_01_rollin--round-up.webp": {
       "source": "editorial-en-us",
@@ -380,22 +373,15 @@
     },
     "cassidy/stadiumPowers/assets/perks/cassidy_stadium_08_barrage-blastin.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/cassidy/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/cassidy/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC80000000027FF",
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.20914921593575841
+      "checked": "2026-12-10"
     },
     "cassidy/stadiumPowers/assets/perks/cassidy_major_02_silver-bullet.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/cassidy/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/cassidy/",
-      "nameSource": "editorial-zh-tw"
+      "checked": "2026-12-10"
     },
     "cassidy/stadiumPowers/assets/perks/cassidy_stadium_10_buck-wild.webp": {
       "source": "editorial-en-us",
@@ -462,11 +448,9 @@
     },
     "echo/majorPerks/assets/perks/echo_minor_01_focused-rush.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/echo/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/echo/",
-      "nameSource": "editorial-zh-tw"
+      "checked": "2026-12-10"
     },
     "emre/minorPerks/assets/perks/emre_minor_01_suppressive-security.webp": {
       "source": "editorial-en-us",
@@ -481,14 +465,9 @@
     },
     "emre/minorPerks/assets/perks/emre_minor_02_enhanced-agility.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/emre/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/emre/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.5511642991370713
+      "checked": "2026-12-10"
     },
     "emre/majorPerks/assets/perks/emre_major_01_heat-sink.webp": {
       "source": "editorial-en-us",
@@ -646,14 +625,9 @@
     },
     "freja/stadiumPowers/assets/perks/freja_stadium_09_lille-f-lde.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/freja/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/freja/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC800000000260D",
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.16454453094470245
+      "checked": "2026-12-10"
     },
     "freja/stadiumPowers/assets/perks/freja_stadium_10_mighty-gust.webp": {
       "source": "editorial-en-us",
@@ -768,14 +742,9 @@
     },
     "genji/stadiumPowers/assets/perks/genji_stadium_04_wyrm-s-maw.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/genji/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/genji/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC8000000000EDF",
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.1746545925938705
+      "checked": "2026-12-10"
     },
     "genji/stadiumPowers/assets/perks/genji_stadium_05_iaido-strike.webp": {
       "source": "editorial-en-us",
@@ -1087,14 +1056,9 @@
     },
     "mei/minorPerks/assets/perks/mei_minor_01_skating-rink.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/mei/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/mei/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000002,
-      "iconMatchMargin": 0.5492147664316264
+      "checked": "2026-12-10"
     },
     "mei/minorPerks/assets/perks/mei_minor_02_glacial-propulsion.webp": {
       "source": "editorial-en-us",
@@ -1450,14 +1414,9 @@
     },
     "reaper/minorPerks/assets/perks/reaper_minor_02_lingering-wraith.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/reaper/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/reaper/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999998,
-      "iconMatchMargin": 0.572417417410322
+      "checked": "2026-12-10"
     },
     "reaper/majorPerks/assets/perks/reaper_major_01_shadow-blink.webp": {
       "source": "editorial-en-us",
@@ -1472,14 +1431,9 @@
     },
     "reaper/majorPerks/assets/perks/reaper_major_02_trigger-finger.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/reaper/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/reaper/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000002,
-      "iconMatchMargin": 0.47975513897174993
+      "checked": "2026-12-10"
     },
     "reaper/stadiumPowers/assets/perks/reaper_stadium_01_revolving-ruin.webp": {
       "source": "editorial-en-us",
@@ -1645,14 +1599,9 @@
     },
     "sierra/minorPerks/assets/perks/sierra_minor_01_full-flight.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/sierra/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/sierra/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999998,
-      "iconMatchMargin": 0.6963474123057036
+      "checked": "2026-12-10"
     },
     "sierra/minorPerks/assets/perks/sierra_minor_02_tight-grip.webp": {
       "source": "editorial-en-us",
@@ -1722,14 +1671,9 @@
     },
     "sojourn/majorPerks/assets/perks/sojourn_major_02_dual-thrusters.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/sojourn/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/sojourn/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999999,
-      "iconMatchMargin": 0.4451095722145114
+      "checked": "2026-12-10"
     },
     "sojourn/stadiumPowers/assets/perks/sojourn_stadium_01_unconventional-tactics.webp": {
       "source": "editorial-en-us",
@@ -1788,25 +1732,15 @@
     },
     "sojourn/stadiumPowers/assets/perks/sojourn_stadium_06_drill-kick.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/sojourn/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/sojourn/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC800000000266B",
-      "iconMatchScore": 0.9999999999999998,
-      "iconMatchMargin": 0.2696986646631797
+      "checked": "2026-12-10"
     },
     "sojourn/stadiumPowers/assets/perks/sojourn_stadium_07_hard-stuck.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/sojourn/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/sojourn/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC8000000002664",
-      "iconMatchScore": 0.9999999999999998,
-      "iconMatchMargin": 0.12003359267944669
+      "checked": "2026-12-10"
     },
     "sojourn/stadiumPowers/assets/perks/sojourn_stadium_08_enhanced-targeting-system.webp": {
       "source": "editorial-en-us",
@@ -1832,14 +1766,9 @@
     },
     "sojourn/stadiumPowers/assets/perks/sojourn_stadium_10_aftershock.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/sojourn/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/sojourn/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC8000000002760",
-      "iconMatchScore": 1.0000000000000004,
-      "iconMatchMargin": 0.12003359267944735
+      "checked": "2026-12-10"
     },
     "sojourn/stadiumPowers/assets/perks/sojourn_stadium_11_zoom-zoom-zoom.webp": {
       "source": "editorial-en-us",
@@ -1887,14 +1816,9 @@
     },
     "soldier-76/majorPerks/assets/perks/soldier-76_major_01_full-stride.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/soldier-76/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/soldier-76/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000002,
-      "iconMatchMargin": 0.4988086199667502
+      "checked": "2026-12-10"
     },
     "soldier-76/majorPerks/assets/perks/soldier-76_major_02_stim-pack.webp": {
       "source": "editorial-en-us",
@@ -2119,14 +2043,9 @@
     },
     "torbjorn/minorPerks/assets/perks/torbjorn_minor_01_hammer-time.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/torbjorn/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/torbjorn/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000002,
-      "iconMatchMargin": 0.5254949782138988
+      "checked": "2026-12-10"
     },
     "torbjorn/minorPerks/assets/perks/torbjorn_minor_02_pre-heated.webp": {
       "source": "editorial-en-us",
@@ -2512,14 +2431,9 @@
     },
     "vendetta/stadiumPowers/assets/perks/vendetta_stadium_01_rampant-onslaught.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/vendetta/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/vendetta/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC800000000285D",
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.15653097636163715
+      "checked": "2026-12-10"
     },
     "vendetta/stadiumPowers/assets/perks/vendetta_stadium_02_undying-fury.webp": {
       "source": "editorial-en-us",
@@ -2633,25 +2547,15 @@
     },
     "vendetta/stadiumPowers/assets/perks/vendetta_stadium_12_apex-bloodlust.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/vendetta/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/vendetta/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC8000000002871",
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.15653097636163715
+      "checked": "2026-12-10"
     },
     "venture/minorPerks/assets/perks/venture_minor_01_deep-burrow.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/venture/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/venture/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999996,
-      "iconMatchMargin": 0.5800900673268206
+      "checked": "2026-12-10"
     },
     "venture/minorPerks/assets/perks/venture_minor_02_excavation-exhilaration.webp": {
       "source": "editorial-en-us",
@@ -2740,14 +2644,9 @@
     },
     "ana/minorPerks/assets/perks/ana_minor_02_speed-serum.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/ana/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/ana/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.5597470222286002
+      "checked": "2026-12-10"
     },
     "ana/majorPerks/assets/perks/ana_major_01_biotic-bounce.webp": {
       "source": "editorial-en-us",
@@ -2762,14 +2661,9 @@
     },
     "ana/majorPerks/assets/perks/ana_major_02_headhunter.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/ana/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/ana/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.6340627960860682
+      "checked": "2026-12-10"
     },
     "ana/stadiumPowers/assets/perks/ana_stadium_01_no-scope-needed.webp": {
       "source": "editorial-en-us",
@@ -2972,14 +2866,9 @@
     },
     "brigitte/majorPerks/assets/perks/brigitte_major_01_inspiring-strike.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/brigitte/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/brigitte/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999996,
-      "iconMatchMargin": 0.6824377696984137
+      "checked": "2026-12-10"
     },
     "brigitte/majorPerks/assets/perks/brigitte_major_02_whiplash.webp": {
       "source": "editorial-en-us",
@@ -3171,14 +3060,9 @@
     },
     "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_01_ulterior-motive.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/jetpack-cat/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/jetpack-cat/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999625263110582,
-      "iconMatchMargin": 0.6504156592152214
+      "checked": "2026-12-10"
     },
     "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_02_transport-shielding.webp": {
       "source": "editorial-en-us",
@@ -3491,14 +3375,9 @@
     },
     "kiriko/majorPerks/assets/perks/kiriko_major_02_foxtrot.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/kiriko/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/kiriko/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0,
-      "iconMatchMargin": 0.6141936692132226
+      "checked": "2026-12-10"
     },
     "kiriko/stadiumPowers/assets/perks/kiriko_stadium_01_foxy-fireworks.webp": {
       "source": "editorial-en-us",
@@ -3640,14 +3519,9 @@
     },
     "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_02_dashing-escape.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/lifeweaver/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/lifeweaver/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000004,
-      "iconMatchMargin": 0.7138872180820626
+      "checked": "2026-12-10"
     },
     "lifeweaver/majorPerks/assets/perks/lifeweaver_major_01_sow-the-seed.webp": {
       "source": "editorial-en-us",
@@ -3858,11 +3732,9 @@
     },
     "mercy/minorPerks/assets/perks/mercy_minor_02_winged-reach.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/mercy/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/mercy/",
-      "nameSource": "editorial-zh-tw"
+      "checked": "2026-12-10"
     },
     "mercy/majorPerks/assets/perks/mercy_major_01_chain-boost.webp": {
       "source": "editorial-en-us",
@@ -4051,14 +3923,9 @@
     },
     "mizuki/majorPerks/assets/perks/mizuki_major_02_quickstep.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/mizuki/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/mizuki/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999998,
-      "iconMatchMargin": 0.6122976216545386
+      "checked": "2026-12-10"
     },
     "moira/minorPerks/assets/perks/moira_minor_01_destruction-s-divide.webp": {
       "source": "editorial-en-us",
@@ -4323,14 +4190,9 @@
     },
     "wuyang/stadiumPowers/assets/perks/wuyang_stadium_05_bifurcation.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/wuyang/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/wuyang/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC800000000280B",
-      "iconMatchScore": 1.0000000000000004,
-      "iconMatchMargin": 0.33068086980137235
+      "checked": "2026-12-10"
     },
     "wuyang/stadiumPowers/assets/perks/wuyang_stadium_06_tidal-save.webp": {
       "source": "editorial-en-us",
@@ -4594,14 +4456,9 @@
     },
     "dva/minorPerks/assets/perks/dva_minor_02_extended-boosters.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/dva/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/dva/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000004,
-      "iconMatchMargin": 0.65860941776736
+      "checked": "2026-12-10"
     },
     "dva/majorPerks/assets/perks/dva_major_01_shield-system.webp": {
       "source": "editorial-en-us",
@@ -4672,14 +4529,9 @@
     },
     "dva/stadiumPowers/assets/perks/dva_stadium_05_ignition-burst.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/dva/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/dva/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC8000000000C94",
-      "iconMatchScore": 1.0000000000000002,
-      "iconMatchMargin": 0.1608871065297488
+      "checked": "2026-12-10"
     },
     "dva/stadiumPowers/assets/perks/dva_stadium_06_meka-punch.webp": {
       "source": "editorial-en-us",
@@ -4705,15 +4557,9 @@
     },
     "dva/stadiumPowers/assets/perks/dva_stadium_08_facetanking.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/dva/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/dva/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC8000000000A87",
-      "iconMatchScore": 0.9999999999999998,
-      "iconMatchMargin": 0.08689833944635117,
-      "mechanicsCorrection": true
+      "checked": "2026-12-10"
     },
     "dva/stadiumPowers/assets/perks/dva_stadium_09_stat-boost.webp": {
       "source": "editorial-en-us",
@@ -6073,14 +5919,9 @@
     },
     "winston/minorPerks/assets/perks/winston_minor_01_electric-charge.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/winston/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/winston/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999996,
-      "iconMatchMargin": 0.5866939191796675
+      "checked": "2026-12-10"
     },
     "winston/minorPerks/assets/perks/winston_minor_02_heavy-landing.webp": {
       "source": "editorial-en-us",
@@ -6106,14 +5947,9 @@
     },
     "winston/majorPerks/assets/perks/winston_major_02_revitalizing-barrier.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/winston/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/winston/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000002,
-      "iconMatchMargin": 0.5289969889792187
+      "checked": "2026-12-10"
     },
     "winston/stadiumPowers/assets/perks/winston_stadium_01_circuit-breaker.webp": {
       "source": "editorial-en-us",
@@ -6205,25 +6041,15 @@
     },
     "winston/stadiumPowers/assets/perks/winston_stadium_09_tesla-field.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/winston/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/winston/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC80000000002F5",
-      "iconMatchScore": 0.9999665777026385,
-      "iconMatchMargin": 0.2272141195263886
+      "checked": "2026-12-10"
     },
     "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/winston/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/winston/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC800000000269A",
-      "iconMatchScore": 0.9999941873875836,
-      "iconMatchMargin": 0.19448535377449827
+      "checked": "2026-12-10"
     },
     "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp": {
       "source": "editorial-en-us",
@@ -6238,25 +6064,9 @@
     },
     "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/winston/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/winston/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": "0x0CC800000000269D",
-      "iconMatchScore": 0.9999784937513752,
-      "iconMatchMargin": 0.18269031820276505
-    },
-    "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
-      "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
-      "reference": "https://overwatch.blizzard.com/en-us/heroes/wrecking-ball/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/wrecking-ball/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999999,
-      "iconMatchMargin": 0.5087934019805864
+      "checked": "2026-12-10"
     },
     "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp": {
       "source": "editorial-en-us",
@@ -6280,17 +6090,6 @@
       "iconMatchScore": 1.0,
       "iconMatchMargin": 0.42673568333557266
     },
-    "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp": {
-      "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
-      "reference": "https://overwatch.blizzard.com/en-us/heroes/wrecking-ball/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/wrecking-ball/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 0.9999999999999994,
-      "iconMatchMargin": 0.4267356833355721
-    },
     "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp": {
       "source": "editorial-en-us",
       "baseLocale": "zh-tw",
@@ -6304,14 +6103,9 @@
     },
     "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/zarya/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/zarya/",
-      "nameSource": "publisher-zh-cn",
-      "cnGameId": null,
-      "iconMatchScore": 1.0000000000000004,
-      "iconMatchMargin": 0.5975035016611474
+      "checked": "2026-12-10"
     },
     "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp": {
       "source": "editorial-en-us",
@@ -6485,11 +6279,9 @@
     },
     "dmon/majorPerks/assets/perks/dmon_major_01_b87f463706a6816a.png": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/dmon/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/dmon/",
-      "nameSource": "editorial-zh-tw"
+      "checked": "2026-12-10"
     },
     "dmon/majorPerks/assets/perks/dmon_major_02_46d8466d7de4b04d.png": {
       "source": "editorial-en-us",
@@ -6517,11 +6309,9 @@
     },
     "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png": {
       "source": "editorial-en-us",
-      "baseLocale": "zh-tw",
-      "adaptation": "Unicode ICU Traditional-Simplified + Mainland ability terminology; checked against current publisher en-US",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
       "reference": "https://overwatch.blizzard.com/en-us/heroes/doctrine/",
-      "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/doctrine/",
-      "nameSource": "editorial-zh-tw"
+      "checked": "2026-12-10"
     },
     "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png": {
       "source": "editorial-en-us",
@@ -6530,6 +6320,42 @@
       "reference": "https://overwatch.blizzard.com/en-us/heroes/doctrine/",
       "traditionalSource": "https://overwatch.blizzard.com/zh-tw/heroes/doctrine/",
       "nameSource": "editorial-zh-tw"
+    },
+    "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png": {
+      "source": "editorial-en-us",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
+      "reference": "https://overwatch.blizzard.com/en-us/heroes/wrecking-ball/",
+      "checked": "2026-12-10"
+    },
+    "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
+      "source": "editorial-en-us",
+      "adaptation": "Existing Simplified Chinese terminology updated against current publisher English mechanics.",
+      "reference": "https://overwatch.blizzard.com/en-us/heroes/wrecking-ball/",
+      "checked": "2026-12-10"
+    },
+    "hudson/minorPerks/assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png": {
+      "source": "publisher-zh-cn",
+      "reference": "https://ld5.res.netease.com/pc/zt/20241115153332/static/heroConfigs.json",
+      "heroId": "hudson",
+      "publisherField": "MinorPerk1"
+    },
+    "hudson/minorPerks/assets/perks/hudson_minorPerks_4ea131615c69dd3c.png": {
+      "source": "publisher-zh-cn",
+      "reference": "https://ld5.res.netease.com/pc/zt/20241115153332/static/heroConfigs.json",
+      "heroId": "hudson",
+      "publisherField": "MinorPerk2"
+    },
+    "hudson/majorPerks/assets/perks/hudson_majorPerks_86414236a2cc3198.png": {
+      "source": "publisher-zh-cn",
+      "reference": "https://ld5.res.netease.com/pc/zt/20241115153332/static/heroConfigs.json",
+      "heroId": "hudson",
+      "publisherField": "MajorPerk1"
+    },
+    "hudson/majorPerks/assets/perks/hudson_majorPerks_ababb7ef23918d85.png": {
+      "source": "publisher-zh-cn",
+      "reference": "https://ld5.res.netease.com/pc/zt/20241115153332/static/heroConfigs.json",
+      "heroId": "hudson",
+      "publisherField": "MajorPerk2"
     }
   },
   "editorialKeys": [
@@ -7115,10 +6941,8 @@
     "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp",
     "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp",
     "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp",
-    "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp",
     "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp",
     "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_01_hang-time.webp",
-    "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp",
     "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp",
     "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp",
     "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp",
@@ -7142,6 +6966,8 @@
     "doctrine/minorPerks/assets/perks/doctrine_minor_01_65d3986853fa5e6f.png",
     "doctrine/minorPerks/assets/perks/doctrine_minor_02_32ffd184fd6bf247.png",
     "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png",
-    "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png"
+    "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png",
+    "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png",
+    "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp"
   ]
 }

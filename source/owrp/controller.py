@@ -6,6 +6,7 @@ import json
 import os
 import random
 import re
+import secrets
 import sys
 import time
 from pathlib import Path
@@ -15,6 +16,7 @@ from PySide6.QtCore import Property, QProcess, QProcessEnvironment, QTimer, QUrl
 from PySide6.QtGui import QGuiApplication, QImage
 
 from .models import DictListModel, PICK_ROLES, PLAYER_ROLES, PROFILE_HERO_ROLES, TeamProxyModel
+from .profile_validation import clean_keys, clean_name, profile_rows, read_profile_file
 from tools import update_snapshot
 
 
@@ -916,34 +918,19 @@ class AppController(QObject):
         self.hero_by_key = {str(hero.get("key")): hero for hero in self.heroes}
 
     def _load_profiles(self) -> None:
-        payload = self._load_json(self.user_root / "data/profiles.json", {})
+        payload = read_profile_file(self.user_root / "data/profiles.json")
         self.profile_mode = str(payload.get("mode", "classic"))
         if self.profile_mode not in PROFILE_MODES:
             self.profile_mode = "classic"
         self.profiles: dict[str, dict[str, Any]] = {}
-        for raw in payload.get("profiles", []):
-            if not isinstance(raw, dict):
-                continue
-            profile_id = str(raw.get("id") or f"profile_{random.randint(1000, 999999)}")
-            game_payload = raw.get("games") if isinstance(raw.get("games"), dict) else {}
-            ow_payload = game_payload.get("overwatch") if isinstance(game_payload.get("overwatch"), dict) else {}
-            groups = raw.get("heroes") if isinstance(raw.get("heroes"), dict) else ow_payload.get("heroes", {})
-            self.profiles[profile_id] = {
-                "id": profile_id,
-                "name": str(raw.get("name") or "Nuevo perfil"),
-                "heroes": {bucket: sorted({str(key) for key in groups.get(bucket, [])}) for bucket in PROFILE_BUCKETS},
-                "games": self._normalize_profile_games(game_payload),
-            }
-        self.player_profile_ids = [str(value) for value in payload.get("player_profiles", [])] if isinstance(payload.get("player_profiles"), list) else []
+        for profile in profile_rows(payload):
+            profile["games"] = self._normalize_profile_games(profile["games"])
+            self.profiles[profile["id"]] = profile
+        self.player_profile_ids = [value if isinstance(value, str) and value in self.profiles else "" for value in payload.get("player_profiles", [])[:12]] if isinstance(payload.get("player_profiles"), list) else []
         if self.profiles:
             self._current_profile_id = next(iter(sorted(self.profiles, key=lambda key: self.profiles[key]["name"].lower())))
 
     def _normalize_profile_games(self, games: Any) -> dict[str, Any]:
-        def clean_keys(value: Any, limit: int = 512) -> list[str]:
-            if not isinstance(value, list):
-                return []
-            return sorted({str(key)[:100] for key in value})[:limit]
-
         source = games if isinstance(games, dict) else {}
         result: dict[str, Any] = {}
         for game_id in (
@@ -1133,7 +1120,7 @@ class AppController(QObject):
     @Slot(int, str)
     def setPlayerName(self, index: int, name: str) -> None:
         if 0 <= index < len(self.players) and not self.players[index].get("profileId"):
-            self.players[index]["name"] = name.strip() or f"Jugador {index + 1}"
+            self.players[index]["name"] = clean_name(name, f"Jugador {index + 1}")
             self._player_model.update_row(index, self._player_row(self.players[index]))
             self.stateChanged.emit()
 
@@ -1960,7 +1947,7 @@ class AppController(QObject):
     @Slot(str)
     def renameCurrentProfile(self, name: str) -> None:
         profile = self.profiles.get(self._current_profile_id)
-        name = name.strip()
+        name = clean_name(name)
         if profile and name:
             profile["name"] = name
             for player in self.players:
@@ -2285,28 +2272,15 @@ class AppController(QObject):
                 return
         except OSError:
             return
-        payload = self._load_json(path, {})
+        payload = read_profile_file(path)
         imported = 0
-        rows = payload.get("profiles", []) if isinstance(payload, dict) else []
-        for raw in rows[:100] if isinstance(rows, list) else []:
-            if not isinstance(raw, dict):
-                continue
-            raw_id = str(raw.get("id") or f"profile_{int(time.time() * 1000)}_{imported}")[:80]
-            profile_id = re.sub(r"[^A-Za-z0-9_.-]", "_", raw_id) or f"profile_{int(time.time() * 1000)}_{imported}"
+        for profile in profile_rows(payload, self._text("new_profile")):
+            profile_id = profile["id"]
             while profile_id in self.profiles:
-                profile_id = f"{profile_id}_{imported + 1}"
-            games = raw.get("games") if isinstance(raw.get("games"), dict) else {}
-            ow_data = games.get("overwatch") if isinstance(games.get("overwatch"), dict) else {}
-            groups = raw.get("heroes") if isinstance(raw.get("heroes"), dict) else ow_data.get("heroes", {})
-            self.profiles[profile_id] = {
-                "id": profile_id,
-                "name": str(raw.get("name") or self._text("new_profile"))[:64],
-                "heroes": {
-                    bucket: sorted({str(k)[:100] for k in groups.get(bucket, [])})[:256]
-                    for bucket in PROFILE_BUCKETS
-                },
-                "games": self._normalize_profile_games(games),
-            }
+                profile_id = f"profile_{secrets.token_hex(12)}"
+            profile["id"] = profile_id
+            profile["games"] = self._normalize_profile_games(profile["games"])
+            self.profiles[profile_id] = profile
             imported += 1
         if imported:
             self._current_profile_id = next(reversed(self.profiles))

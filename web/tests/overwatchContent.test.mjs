@@ -8,11 +8,11 @@ const groups=['minorPerks','majorPerks','stadiumPowers']
 const entries=heroes.flatMap(hero=>groups.flatMap(group=>hero[group].map(perk=>({hero,group,perk,key:perkTextKey(hero.key,group,perk)}))))
 const locales=['es-mx','es-es','en-us','de-de','fr-fr','pt-br','ja-jp','ko-kr','zh-cn']
 
-test('all 612 perks and powers have complete names and descriptions in every advertised locale',()=>{
- assert.equal(entries.length,612);assert.equal(new Set(entries.map(entry=>entry.key)).size,612)
+test('all 616 perks and powers have complete names and descriptions in every advertised locale',()=>{
+ assert.equal(entries.length,616);assert.equal(new Set(entries.map(entry=>entry.key)).size,616)
  for(const locale of locales){
   const catalog=validatePerkCatalog(JSON.parse(fs.readFileSync(new URL(`overwatch-texts/${locale}.json`,root))))
-  assert.equal(Object.keys(catalog).length,612,locale)
+  assert.equal(Object.keys(catalog).length,616,locale)
   for(const {hero,group,perk,key} of entries){const text=readPerkText(catalog,locale,hero.key,group,perk);assert(text?.name&&text?.description,locale+': '+key);assert(!/[<>][a-z/]/i.test(text.description))}
  }
 })

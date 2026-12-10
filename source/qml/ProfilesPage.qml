@@ -56,7 +56,7 @@ Item {
         background: Rectangle { color: "#071521"; border.color: window.cyan }
         contentItem: ColumnLayout {
             spacing: 6
-            Text {
+            Text { textFormat: Text.PlainText;
                 Layout.fillWidth: true
                 text: appController.currentProfileName || ui.no_profile
                 color: window.orange
@@ -83,14 +83,14 @@ Item {
             ColumnLayout {
                 Layout.fillWidth: true
                 spacing: 0
-                Text {
+                Text { textFormat: Text.PlainText;
                     text: ui.profiles
                     color: window.text
                     font.family: "Rajdhani"
                     font.pixelSize: 27
                     font.weight: Font.DemiBold
                 }
-                Text {
+                Text { textFormat: Text.PlainText;
                     Layout.fillWidth: true
                     text: ui.classify_help
                     color: window.muted
@@ -122,7 +122,7 @@ Item {
                 anchors.fill: parent
                 anchors.margins: 7
                 spacing: 6
-                Text {
+                Text { textFormat: Text.PlainText;
                     text: root.localText("JUEGO DEL PERFIL", "PROFILE GAME", "JOGO DO PERFIL", "JEU DU PROFIL", "PROFILSPIEL", "プロフィールのゲーム", "프로필 게임")
                     color: window.orange
                     font.family: "Rajdhani"
@@ -167,7 +167,7 @@ Item {
                 spacing: 5
                 RowLayout {
                     Layout.fillWidth: true
-                    Text {
+                    Text { textFormat: Text.PlainText;
                         text: ui.profile_mode
                         color: window.orange
                         font.family: "Rajdhani"
@@ -186,7 +186,7 @@ Item {
                         onActivated: appController.setProfileMode(currentValue)
                     }
                     Item { Layout.fillWidth: true }
-                    Text {
+                    Text { textFormat: Text.PlainText;
                         text: appController.currentProfileName || ui.no_profile
                         color: window.cyan
                         font.family: "Rajdhani"
@@ -194,7 +194,7 @@ Item {
                         font.bold: true
                     }
                 }
-                Text {
+                Text { textFormat: Text.PlainText;
                     Layout.fillWidth: true
                     text: window.profileModeDescription(appController.profileMode)
                     color: window.muted
@@ -234,7 +234,7 @@ Item {
                         width: profileSetupScroll.width - (profileSetupScroll.contentHeight > profileSetupScroll.height ? 10 : 0)
                         spacing: 8
 
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             width: parent.width
                             text: "1. " + ui.profile
                             color: window.orange
@@ -265,7 +265,7 @@ Item {
 
                         Rectangle { width: parent.width; height: 1; color: window.line }
 
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             width: parent.width
                             text: ui.profile_identity
                             color: window.text
@@ -296,7 +296,7 @@ Item {
 
                         Rectangle { width: parent.width; height: 1; color: window.line }
 
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             width: parent.width
                             text: "2. " + ui.assign_player
                             color: window.text
@@ -331,7 +331,7 @@ Item {
 
                         Rectangle { width: parent.width; height: 1; color: window.line }
 
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             width: parent.width
                             height: visible ? implicitHeight : 0
                             visible: appController.profileGame === "overwatch"
@@ -362,7 +362,7 @@ Item {
                                 }
                             }
                         }
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             width: parent.width
                             height: visible ? implicitHeight : 0
                             visible: appController.profileGame === "overwatch"
@@ -419,7 +419,7 @@ Item {
                                 window.synchronizeCurrentProfile()
                             }
                         }
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             width: parent.width
                             height: visible ? implicitHeight : 0
                             visible: appController.profileGame === "overwatch" && window.currentSyncConfig().mode !== "manual"
@@ -450,7 +450,7 @@ Item {
                         ColumnLayout {
                             Layout.fillWidth: true
                             spacing: 0
-                            Text {
+                            Text { textFormat: Text.PlainText;
                                 text: appController.profileGame === "pvzgw2"
                                       ? root.localText("COLECCIÓN DE VARIANTES", "VARIANT COLLECTION", "COLEÇÃO DE VARIANTES", "COLLECTION DE VARIANTES", "VARIANTEN-SAMMLUNG", "バリエーションコレクション", "변형 컬렉션")
                                       : ui.classify
@@ -459,7 +459,7 @@ Item {
                                 font.pixelSize: 20
                                 font.bold: true
                             }
-                            Text { text: appController.currentProfileName || ui.no_profile; color: window.orange; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true }
+                            Text { textFormat: Text.PlainText; text: appController.currentProfileName || ui.no_profile; color: window.orange; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true }
                         }
                         TextField {
                             id: profileSearchField
@@ -503,7 +503,7 @@ Item {
                             anchors.leftMargin: 56
                             anchors.rightMargin: 8
                             spacing: 5
-                            Text { Layout.fillWidth: true; text: ui.hero; color: window.muted; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true }
+                            Text { textFormat: Text.PlainText; Layout.fillWidth: true; text: ui.hero; color: window.muted; font.family: "Rajdhani"; font.pixelSize: 10; font.bold: true }
                             Repeater {
                                 model: appController.profileGame === "pvzgw2"
                                        ? [
@@ -512,7 +512,7 @@ Item {
                                            root.localText("Bloqueada", "Blocked", "Bloqueada", "Bloquée", "Blockiert", "ブロック", "차단")
                                          ]
                                        : [window.ss("bucket_main"), window.ss("bucket_used"), window.ss("bucket_practice"), window.ss("bucket_unused")]
-                                delegate: Text {
+                                delegate: Text { textFormat: Text.PlainText;
                                     required property string modelData
                                     Layout.preferredWidth: appController.profileGame === "pvzgw2" ? 104 : 94
                                     text: modelData
@@ -585,7 +585,7 @@ Item {
                                 ColumnLayout {
                                     Layout.fillWidth: true
                                     spacing: 0
-                                    Text {
+                                    Text { textFormat: Text.PlainText;
                                         Layout.fillWidth: true
                                         text: heroRow.game === "overwatch" ? window.heroName(heroRow.key, heroRow.name) : heroRow.name
                                         color: window.text
@@ -594,7 +594,7 @@ Item {
                                         font.bold: true
                                         elide: Text.ElideRight
                                     }
-                                    Text {
+                                    Text { textFormat: Text.PlainText;
                                         Layout.fillWidth: true
                                         visible: appController.profileGame !== "lastflag"
                                                  && appController.profileGame !== "fragpunk"
@@ -664,7 +664,7 @@ Item {
                     RowLayout {
                         Layout.fillWidth: true
                         Layout.preferredHeight: 40
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             Layout.fillWidth: true
                             text: appController.profileGame === "pvzgw2"
                                   ? root.localText(

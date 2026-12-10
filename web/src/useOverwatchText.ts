@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { SupportedLocale } from './localization'
 import { validatePerkCatalog, type PerkTextCatalog } from './overwatchText'
+import { readCatalogJson } from './catalogSecurity'
 const catalogs = new Map<string, PerkTextCatalog>()
 const pending = new Map<string, Promise<PerkTextCatalog>>()
 export function loadPerkCatalog(baseUrl: string, locale: SupportedLocale): Promise<PerkTextCatalog> {
@@ -12,7 +13,7 @@ export function loadPerkCatalog(baseUrl: string, locale: SupportedLocale): Promi
   const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 8000)
   const request = fetch(`${baseUrl}data/overwatch-texts/${locale}.json`, { cache: 'no-store', signal: controller.signal }).then((response) => {
     if (!response.ok) throw new Error('Content locale unavailable')
-    return response.json()
+    return readCatalogJson(response)
   }).then(validatePerkCatalog).then((catalog) => { catalogs.set(key, catalog); return catalog }).finally(() => { clearTimeout(timer); pending.delete(key) })
   pending.set(key, request)
   return request

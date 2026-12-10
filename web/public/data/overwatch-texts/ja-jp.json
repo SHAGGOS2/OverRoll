@@ -9,7 +9,7 @@
   },
   "anran/majorPerks/assets/perks/anran_major_01_short-fuse.webp": {
     "name": "怒火",
-    "description": "〈怒炎衝〉が敵にヒットすると、同アビリティのクールダウンが1.5秒減る"
+    "description": "〈怒炎衝〉が敵1人にヒットすると、同アビリティのクールダウンが1秒減るようになる"
   },
   "anran/majorPerks/assets/perks/anran_major_02_hungering-blaze.webp": {
     "name": "烈火",
@@ -77,7 +77,7 @@
   },
   "ashe/stadiumPowers/assets/perks/ashe_stadium_12_pinbob.webp": {
     "name": "執事突撃！",
-    "description": "アビリティ: 〈B.O.B〉の突進が終了した後にアルティメットを再入力すると、〈B.O.B〉が再び突進する（クールダウン: 3秒）­ アルティメット中にキルを達成するたびに、〈B.O.B〉の滞在時間が2秒長くなるほか、突進のクールダウンがリセットされる"
+    "description": "アビリティ: 〈B.O.B〉の突進が終了した後にアルティメットを再入力すると、〈B.O.B〉が再び突進する（クールダウン: 3秒） アルティメット中にキルを達成するたびに、〈B.O.B〉の滞在時間が2秒長くなるほか、突進のクールダウンがリセットされる"
   },
   "bastion/minorPerks/assets/perks/bastion_minor_01_smart-bomb.webp": {
     "name": "スマート・ボム",
@@ -101,7 +101,7 @@
   },
   "cassidy/minorPerks/assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png": {
     "name": "タンブルウィード",
-    "description": "〈コンバット・ロール〉発動後、キャスディ自身の移動速度が60%上昇する。このブーストは1.5秒かけて減衰する"
+    "description": "〈コンバット・ロール〉発動後、キャスディ自身の移動速度が45%上昇するようになる。このブーストは2秒かけて減衰する"
   },
   "cassidy/majorPerks/assets/perks/cassidy_major_01_rollin--round-up.webp": {
     "name": "ロール＆ヒール",
@@ -125,7 +125,7 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_04_think-flasht.webp": {
     "name": "シンク・フラッシュ",
-    "description": "〈コンバット・ロール〉の開始地点に〈フラッシュバン〉を設置する。­ 〈フラッシュバン〉の妨害時間が25%伸びる"
+    "description": "〈コンバット・ロール〉の開始地点に〈フラッシュバン〉を設置する。 〈フラッシュバン〉の妨害時間が25%伸びる"
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_05_easy-rider.webp": {
     "name": "イージー・ライダー",
@@ -141,11 +141,11 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_08_barrage-blastin.webp": {
     "name": "ファニング・ラッシュ",
-    "description": "〈ファニング撃ち〉中に弾切れになっても、弾が即時リロードされ、〈ファニング撃ち〉を続行できる。このリロードは1回の〈ファニング撃ち〉につき1度だけ発動する。またこのリロード後、弾のダメージは60%減る"
+    "description": "〈ファニング撃ち〉中に弾切れになっても、弾が即時リロードされ、〈ファニング撃ち〉を続行できる。このリロードは1回の〈ファニング撃ち〉につき1度だけ発動する。またこのリロード後、弾のダメージは50%減る"
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_major_02_silver-bullet.webp": {
     "name": "シルバー・バレット",
-    "description": "〈ファニング撃ち〉が、貫通弾を1発発射できるアビリティへと置き換わる。貫通弾を当てた敵には2.5秒かけて50の継続ダメージを追加で与えられる。このアビリティのクールダウンは別のアビリティまたはガジェットを使うとリセットされる"
+    "description": "〈ファニング撃ち〉が、貫通弾を1発発射できるアビリティへと置き換わる。貫通弾を当てた敵には2.5秒かけて60の継続ダメージを追加で与えられる。このアビリティのクールダウンは別のアビリティまたはガジェットを使うとリセットされる"
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_10_buck-wild.webp": {
     "name": "バック・ワイルド",
@@ -173,7 +173,7 @@
   },
   "echo/majorPerks/assets/perks/echo_minor_01_focused-rush.webp": {
     "name": "フォーカス・ラッシュ",
-    "description": "〈フォーカス・ビーム〉の射程が8メートル伸び、同アビリティ発動中の移動速度も25%上がる"
+    "description": "〈フォーカス・ビーム〉の射程が8メートル伸びるほか、同アビリティ発動中の移動速度が20%上がる"
   },
   "emre/minorPerks/assets/perks/emre_minor_01_suppressive-security.webp": {
     "name": "敵性対象、抑制",
@@ -181,7 +181,7 @@
   },
   "emre/minorPerks/assets/perks/emre_minor_02_enhanced-agility.webp": {
     "name": "俊敏性強化",
-    "description": "〈サイフォン・ブラスター〉の発動中、射撃していない間に限り、移動速度が20%上がる"
+    "description": "〈サイフォン・ブラスター〉発動中の移動速度ボーナスが、射撃していない間に限り15%上がる"
   },
   "emre/majorPerks/assets/perks/emre_major_01_heat-sink.webp": {
     "name": "放熱バレル",
@@ -221,11 +221,11 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_04_cyclone.webp": {
     "name": "サイクロン",
-    "description": "〈アップドラフト〉使用時、照準に向かって〈テイク・エイム〉の矢を1本発射する­ この矢の爆発ダメージは通常よりも25%少ない"
+    "description": "〈アップドラフト〉使用時、照準に向かって〈テイク・エイム〉の矢を1本発射する この矢の爆発ダメージは通常よりも25%少ない"
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_05_peak-performance.webp": {
     "name": "ピーク・パフォーマンス",
-    "description": "+20%〈アップドラフト〉高度­ 〈リバースドロー・クロスボウ〉発射中の降下速度が80%下がる­ 滞空中、移動速度が20%上がる"
+    "description": "+20%〈アップドラフト〉高度 〈リバースドロー・クロスボウ〉発射中の降下速度が80%下がる 滞空中、移動速度が20%上がる"
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_06_deep-pockets.webp": {
     "name": "ディープ・ポケット",
@@ -241,7 +241,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_09_lille-f-lde.webp": {
     "name": "リトル・トラップ",
-    "description": "〈アップドラフト〉の使用後、次に空中で放つ〈テイク・エイム〉のショットが、ミニ〈ボーラ・ショット〉になる。このボーラに引き寄せる力はなく、その効果も40%低い"
+    "description": "〈アップドラフト〉の使用後、次に空中で放つ〈テイク・エイム〉のショットが、ミニ〈ボーラ・ショット〉になる。このボーラに引き寄せる力はなく、その効果も50%低い"
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_10_mighty-gust.webp": {
     "name": "強烈なる突風",
@@ -249,7 +249,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_11_so-cooked.webp": {
     "name": "鎧袖一触",
-    "description": "〈ボーラ・ショット〉の範囲内のダメージが20%増え、2秒間持続する­ 〈ボーラ・ショット〉のキル数が〈バウンティ・ハンティング〉にカウントされる"
+    "description": "〈ボーラ・ショット〉の範囲内のダメージが20%増え、2秒間持続する 〈ボーラ・ショット〉のキル数が〈バウンティ・ハンティング〉にカウントされる"
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_12_thread-the-needle.webp": {
     "name": "精密射撃",
@@ -273,7 +273,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_01_sacred-shuriken.webp": {
     "name": "神手裏剣",
-    "description": "+50%〈手裏剣〉（メイン攻撃）­ 弾速一度に投げる〈手裏剣〉（メイン攻撃）の枚数が2増える。〈手裏剣〉1回あたりの消費枚数は変わらない"
+    "description": "+50%〈手裏剣〉（メイン攻撃） 弾速一度に投げる〈手裏剣〉（メイン攻撃）の枚数が2増える。〈手裏剣〉1回あたりの消費枚数は変わらない"
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_02_hanamura-healing.webp": {
     "name": "ハナムラ・ヒーリング",
@@ -285,7 +285,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_04_wyrm-s-maw.webp": {
     "name": "龍のあぎと",
-    "description": "〈手裏剣〉でダメージを与えると、次に繰り出す〈風斬り〉のダメージが10%、射程が5%アップする（5回まで蓄積）"
+    "description": "〈手裏剣〉でダメージを与えると、次に繰り出す〈風斬り〉のダメージが15%、射程が5%アップする（5回まで蓄積）"
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_05_iaido-strike.webp": {
     "name": "居合斬り",
@@ -301,11 +301,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_08_laceration.webp": {
     "name": "刀の傷",
-    "description": "〈風斬り〉に継続ダメージが付く。ダメージ量は3秒間に30%­ 〈風斬り〉で別のターゲット1人にダメージを与えるごとに、同アビリティのクールダウンが2.5秒短くなる"
+    "description": "〈風斬り〉に継続ダメージが付く。ダメージ量は3秒間に30% 〈風斬り〉で別のターゲット1人にダメージを与えるごとに、同アビリティのクールダウンが2.5秒短くなる"
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_09_deflect-o-bot.webp": {
     "name": "ハジキロボ",
-    "description": "+200%跳ね返した弾の速度­ 弾を敵へと自動的に跳ね返せるようになる。また、〈木の葉返し〉を発動してから0.3秒間、跳ね返した弾に50%のクリティカル・ダメージのボーナスが付く"
+    "description": "+200%跳ね返した弾の速度 弾を敵へと自動的に跳ね返せるようになる。また、〈木の葉返し〉を発動してから0.3秒間、跳ね返した弾に50%のクリティカル・ダメージのボーナスが付く"
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_10_hashimoto-s-bane.webp": {
     "name": "虎狩り",
@@ -313,11 +313,11 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_11_dragon-s-breath.webp": {
     "name": "龍神の吐息",
-    "description": "〈龍撃剣〉を振るうごとに、〈龍撃剣〉100%分のダメージと貫通力のある大きな投射物が射出される。この投射物を空中の敵に当てると、そのダメージは25%増える"
+    "description": "〈龍撃剣〉を振るうごとに、〈龍撃剣〉100%分のダメージと貫通力のある大きな投射物が1発放たれる。この投射物を空中の敵に当てると、そのダメージは25%増える"
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_12_spirit-of-sojiro.webp": {
     "name": "宗次郎の精神",
-    "description": "+1秒〈木の葉返し〉持続時間­ 〈木の葉返し〉で前後両方の攻撃を跳ね返せるようになる"
+    "description": "+1秒〈木の葉返し〉持続時間 〈木の葉返し〉で前後両方の攻撃を跳ね返せるようになる"
   },
   "hanzo/minorPerks/assets/perks/hanzo_minor_01_sonic-disruption.webp": {
     "name": "無明長矢",
@@ -401,7 +401,7 @@
   },
   "mei/minorPerks/assets/perks/mei_minor_01_skating-rink.webp": {
     "name": "スケート・リンク",
-    "description": "〈ブリザード〉範囲内にいる味方の移動速度が25%上がり、そのライフも毎秒50回復する"
+    "description": "〈ブリザード〉範囲内にいる味方の移動速度が20%上がり、そのライフも毎秒50回復するようになる"
   },
   "mei/minorPerks/assets/perks/mei_minor_02_glacial-propulsion.webp": {
     "name": "アイシクル・ジャンプ",
@@ -429,7 +429,7 @@
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_04_frost-armor.webp": {
     "name": "フロスト・アーマー",
-    "description": "〈凍結ブラスター〉のメイン攻撃で与えたダメージの3%分のアーマーをラウンド終了時まで得る­ 最大100獲得"
+    "description": "〈凍結ブラスター〉のメイン攻撃で与えたダメージの3%分のアーマーをラウンド終了時まで得る 最大100獲得"
   },
   "mei/stadiumPowers/assets/perks/mei_stadium_05_snowball-flight.webp": {
     "name": "スノーボール・フライト",
@@ -533,7 +533,7 @@
   },
   "reaper/minorPerks/assets/perks/reaper_minor_02_lingering-wraith.webp": {
     "name": "銀光の死霊",
-    "description": "〈レイス・フォーム〉の解除後2秒間、移動速度が30%上がる"
+    "description": "〈レイス・フォーム〉の解除後2秒間、移動速度が20%上がるようになる"
   },
   "reaper/majorPerks/assets/perks/reaper_major_01_shadow-blink.webp": {
     "name": "瞬く影",
@@ -541,7 +541,7 @@
   },
   "reaper/majorPerks/assets/perks/reaper_major_02_trigger-finger.webp": {
     "name": "トリガー・フィンガー",
-    "description": "アビリティを使うかリロードすると、〈恐怖の引き金〉のクールダウンがリセットされる"
+    "description": "アビリティを使うと〈恐怖の引き金〉のクールダウンがリセットされるようになる"
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_01_revolving-ruin.webp": {
     "name": "破滅の輪舞",
@@ -557,7 +557,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_04_strangle-step.webp": {
     "name": "搾取の舞",
-    "description": "+15%〈シャドウ・ステップ〉発動スピード­ 〈シャドウ・ステップ〉の使用後3秒間、ライフ吸収量が2倍になる"
+    "description": "+15%〈シャドウ・ステップ〉発動スピード 〈シャドウ・ステップ〉の使用後3秒間、ライフ吸収量が2倍になる"
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_05_spirited-to-slay.webp": {
     "name": "こみ上げる衝動",
@@ -589,7 +589,7 @@
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_12_wretched-wings.webp": {
     "name": "亡霊の翼",
-    "description": "〈レイス・フォーム〉の使用中、飛行できるようになる­ 空中でジャンプを押すと、滑空する"
+    "description": "〈レイス・フォーム〉の使用中、飛行できるようになる 空中でジャンプを押すと、滑空する"
   },
   "shion/minorPerks/assets/perks/shion_minor_01_2785c741990d138c.png": {
     "name": "生存本能",
@@ -609,7 +609,7 @@
   },
   "sierra/minorPerks/assets/perks/sierra_minor_01_full-flight.webp": {
     "name": "フル・フライト",
-    "description": "〈アンカー・ドローン〉の飛行距離とグラップルの範囲が25%アップする"
+    "description": "〈アンカー・ドローン〉の飛行距離とグラップルの範囲が20%アップする"
   },
   "sierra/minorPerks/assets/perks/sierra_minor_02_tight-grip.webp": {
     "name": "タイト・グリップ",
@@ -637,7 +637,7 @@
   },
   "sojourn/majorPerks/assets/perks/sojourn_major_02_dual-thrusters.webp": {
     "name": "デュアル・スラスター",
-    "description": "〈パワー・スライド〉をもう1回連続で使用できる。ただし、スライド時のジャンプ高は下がる"
+    "description": "〈パワー・スライド〉をもう1回連続で使用できるようになるほか、スライド距離が伸びる。ただし、スライド・ジャンプ高が下がり、クールダウンも2秒長くなる"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_01_unconventional-tactics.webp": {
     "name": "非正規戦闘術",
@@ -657,15 +657,15 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_05_fine-tuned-thrusters.webp": {
     "name": "フルカスタム・スラスター",
-    "description": "+1秒〈パワー・スライド〉持続時間­ 敵をキルすると、〈パワー・スライド〉のクールダウンがリセットされる"
+    "description": "+1秒〈パワー・スライド〉持続時間 敵をキルすると、〈パワー・スライド〉のクールダウンがリセットされる"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_06_drill-kick.webp": {
     "name": "ドリル・キック",
-    "description": "+50%〈パワー・スライド〉移動速度­ 〈パワー・スライド〉中、受けるダメージが25%減るほか、周囲の敵に75ダメージを与える"
+    "description": "+50%〈パワー・スライド〉移動速度 〈パワー・スライド〉中、受けるダメージが25%減るほか、周囲の敵に85ダメージを与える"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_07_hard-stuck.webp": {
     "name": "ハード・スタック",
-    "description": "〈ディスラプター・ショット〉が敵に吸着するが、その際のダメージは25%減る"
+    "description": "〈ディスラプター・ショット〉が敵に吸着するが、その際のダメージは10%減る"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_08_enhanced-targeting-system.webp": {
     "name": "自動照準システム",
@@ -677,7 +677,7 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_10_aftershock.webp": {
     "name": "アフターショック",
-    "description": "フル・チャージの〈チャージ・ショット〉を撃つか、同アビリティでクリティカル・ヒットを達成すると弾が炸裂し、ヒットしたターゲット周囲の敵に50%のダメージを与えることができる"
+    "description": "フル・チャージの〈チャージ・ショット〉を撃つか、同アビリティでクリティカル・ヒットを達成すると弾が炸裂し、ヒットしたターゲット周囲の敵に60%のダメージを与えることができる"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_11_zoom-zoom-zoom.webp": {
     "name": "REブースト",
@@ -697,7 +697,7 @@
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_01_full-stride.webp": {
     "name": "フル・ストライド",
-    "description": "〈スプリント〉中、移動速度のボーナスが2秒かけて25%増える"
+    "description": "〈スプリント〉中、移動速度のボーナスが1.5秒かけて20%増えるようになる"
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_02_stim-pack.webp": {
     "name": "スティム・パック",
@@ -713,7 +713,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_03_run-and-gun.webp": {
     "name": "ラン＆ガン",
-    "description": "〈スプリント〉しながら〈パルス・ライフル〉やアビリティを使えるようになる­ また〈スプリント〉中にダメージを与えると、それから5秒間、1%の〈スプリント〉移動速度ボーナスとライフ吸収能力を得る。最大25%蓄積"
+    "description": "〈スプリント〉しながら〈パルス・ライフル〉やアビリティを使えるようになる また〈スプリント〉中にダメージを与えると、それから5秒間、1%の〈スプリント〉移動速度ボーナスとライフ吸収能力を得る。最大25%蓄積"
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_04_chaingun.webp": {
     "name": "チェイン・ガン",
@@ -733,7 +733,7 @@
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_08_aura-cloud.webp": {
     "name": "オーラ・クラウド",
-    "description": "+40%〈バイオティック・フィールド〉効果範囲­ 〈バイオティック・フィールド〉内の敵に、その回復量100%分のダメージを与える"
+    "description": "+40%〈バイオティック・フィールド〉効果範囲 〈バイオティック・フィールド〉内の敵に、その回復量100%分のダメージを与える"
   },
   "soldier-76/stadiumPowers/assets/perks/soldier-76_stadium_09_on-me.webp": {
     "name": "俺に続け！",
@@ -785,7 +785,7 @@
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_01_hammer-time.webp": {
     "name": "ハンマー・タイム",
-    "description": "〈フォージ・ハンマー〉装備中の移動速度が20%上がる"
+    "description": "〈フォージ・ハンマー〉装備中の移動速度が15%上がる"
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_02_pre-heated.webp": {
     "name": "マグマ・ヒート",
@@ -793,7 +793,7 @@
   },
   "torbjorn/majorPerks/assets/perks/torbjorn_major_01_5f3ae1fcd2f9a78a.png": {
     "name": "アンカー・ボルト",
-    "description": "〈タレット設置〉の投擲距離が25%伸びる。タレットを壁や天井に設置できるようになる"
+    "description": "〈タレット設置〉の投擲距離が25%伸びるほか、タレットを壁や天井に設置できるようになる"
   },
   "torbjorn/majorPerks/assets/perks/torbjorn_major_02_overloaded-turret.webp": {
     "name": "タレット・オーバーロード",
@@ -837,7 +837,7 @@
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_10_hammer-throw.webp": {
     "name": "ハンマー投げ",
-    "description": "アビリティ: 〈フォージ・ハンマー〉の装備中にサブ攻撃を入力すると、ハンマーを投げ飛ばせる。タレットまたは味方に当てた際の効果は通常の200%­ （クールダウン: 2秒）"
+    "description": "アビリティ: 〈フォージ・ハンマー〉の装備中にサブ攻撃を入力すると、ハンマーを投げ飛ばせる。タレットまたは味方に当てた際の効果は通常の200% （クールダウン: 2秒）"
   },
   "torbjorn/stadiumPowers/assets/perks/torbjorn_stadium_11_turriplets.webp": {
     "name": "タレット3兄弟",
@@ -929,11 +929,11 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_01_rampant-onslaught.webp": {
     "name": "飢えし狼",
-    "description": "〈猛狼〉の最大蓄積数が、2キルごとに1増える。最大3"
+    "description": "〈猛狼〉の最大蓄積数が、3キルごとに1増える。最大3"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_02_undying-fury.webp": {
     "name": "潰えぬ怒り",
-    "description": "ライフが0になった際、デスせずに移動妨害と回復阻害を受けた状態でフィールドに留まり、自身の最大ライフ分の追加ライフを得る。ただし、この追加ライフは時間とともに減少する。またこの際、〈猛狼〉の蓄積数とライフ吸収効果は2倍になる­ （クールダウン: 90秒）"
+    "description": "ライフが0になった際、デスせずに移動妨害と回復阻害を受けた状態でフィールドに留まり、自身の最大ライフ分の追加ライフを得る。ただし、この追加ライフは時間とともに減少する。またこの際、〈猛狼〉の蓄積数とライフ吸収効果は2倍になる （クールダウン: 90秒）"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_03_skycut.webp": {
     "name": "斬撃波",
@@ -945,7 +945,7 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_05_defiance-core.webp": {
     "name": "ハードライト・ブースター",
-    "description": "〈ウォーディング・スタンス〉のエネルギーがブロック中も75%の速度で回復するようになる­ 〈ブレード・ウェーブ〉を放つたびに、〈ワールウィンド〉と〈ソアリング・スライス〉のクールダウンが0.5秒減る"
+    "description": "〈ウォーディング・スタンス〉のエネルギーがブロック中も75%の速度で回復するようになる 〈ブレード・ウェーブ〉を放つたびに、〈ワールウィンド〉と〈ソアリング・スライス〉のクールダウンが0.5秒減る"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_06_riposte.webp": {
     "name": "狼の眼差し",
@@ -969,15 +969,15 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_11_furious-friction.webp": {
     "name": "強化ウェーブ",
-    "description": "〈ウォーディング・スタンス〉のエネルギーの回復率が25%上がる­ 〈ブレード・ウェーブ〉でダメージを与えると、その後3秒間、エネルギーの回復率がさらに50%上がる"
+    "description": "〈ウォーディング・スタンス〉のエネルギーの回復率が25%上がる 〈ブレード・ウェーブ〉でダメージを与えると、その後3秒間、エネルギーの回復率がさらに50%上がる"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_12_apex-bloodlust.webp": {
     "name": "血への渇望",
-    "description": "〈猛狼〉が1つ蓄積するごとに、4%のライフ吸収能力を獲得し、アビリティのクールダウンも3%早くなる"
+    "description": "〈猛狼〉が1つ蓄積するごとに、3%のライフ吸収能力を獲得し、アビリティのクールダウンも3%早くなる"
   },
   "venture/minorPerks/assets/perks/venture_minor_01_deep-burrow.webp": {
     "name": "深度掘削",
-    "description": "地中にいる間、〈ドリル・ダッシュ〉の距離が75%伸びる"
+    "description": "地中にいる間の〈ドリル・ダッシュ〉の距離が50%伸びる"
   },
   "venture/minorPerks/assets/perks/venture_minor_02_excavation-exhilaration.webp": {
     "name": "世紀の大発掘",
@@ -1009,11 +1009,11 @@
   },
   "ana/minorPerks/assets/perks/ana_minor_01_ae02fae670005f98.png": {
     "name": "麻酔ガス",
-    "description": "〈スリープ・ダーツ〉が着弾時に爆発するようになる。この爆発には敵の移動速度を下げ、45の継続ダメージを3秒かけて与える効果がある"
+    "description": "〈スリープ・ダーツ〉が着弾時に爆発するようになる。この爆発には3秒間、45の継続ダメージを与え、敵の移動速度を下げる効果がある"
   },
   "ana/minorPerks/assets/perks/ana_minor_02_speed-serum.webp": {
     "name": "スピード・セラム",
-    "description": "〈ナノ・ブースト〉を使用すると、ターゲットとアナ自身の移動速度が30%上がる"
+    "description": "〈ナノ・ブースト〉使用時に、ターゲットとアナ自身の移動速度が25%上がるようになる"
   },
   "ana/majorPerks/assets/perks/ana_major_01_biotic-bounce.webp": {
     "name": "バイオティック・バウンス",
@@ -1021,7 +1021,7 @@
   },
   "ana/majorPerks/assets/perks/ana_major_02_headhunter.webp": {
     "name": "ヘッド・ハンティング",
-    "description": "〈バイオティック・ライフル〉でクリティカル攻撃を繰り出せる"
+    "description": "〈バイオティック・ライフル〉（スコープ射撃）でクリティカル攻撃を繰り出せるようになる"
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_01_no-scope-needed.webp": {
     "name": "スコープなんて飾り",
@@ -1041,7 +1041,7 @@
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_05_home-remedy.webp": {
     "name": "家伝薬",
-    "description": "+30%〈バイオティック・グレネード〉範囲­ 〈バイオティック・グレネード〉の持続時間分、自身の最大ライフ30%分の追加ライフが付与される"
+    "description": "+30%〈バイオティック・グレネード〉範囲 〈バイオティック・グレネード〉の持続時間分、自身の最大ライフ30%分の追加ライフが付与される"
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_06_venomous.webp": {
     "name": "ヴェノム",
@@ -1097,7 +1097,7 @@
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_01_inspiring-strike.webp": {
     "name": "奮起の一撃",
-    "description": "〈シールド・バッシュ〉を使用すると2秒間、移動速度が30%上がる。また、同アビリティで発動した〈インスパイア〉の回復が即時に適用される"
+    "description": "〈シールド・バッシュ〉の使用後2秒間、移動速度が25%上がるようになる。また、同アビリティで発動した〈インスパイア〉の回復が即時適用されるようになる"
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_02_whiplash.webp": {
     "name": "ウィップラッシュ",
@@ -1113,7 +1113,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_03_burst-aid.webp": {
     "name": "バースト・エイド",
-    "description": "アビリティ: リロードで〈リペア・パック〉のチャージを1つ消費して、ライフ最大値の20%分回復する。移動速度も50%上がる­ （クールダウン: 3秒）"
+    "description": "アビリティ: リロードで〈リペア・パック〉のチャージを1つ消費して、ライフ最大値の20%分回復する。移動速度も50%上がる （クールダウン: 3秒）"
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_04_optimizer.webp": {
     "name": "オプティマイザー",
@@ -1149,7 +1149,7 @@
   },
   "brigitte/stadiumPowers/assets/perks/brigitte_stadium_12_consecrated-ground.webp": {
     "name": "聖域",
-    "description": "+25%アルティメット・チャージ率（開始時）­ 〈ラリー〉の発動中、1.5秒ごとに〈インスパイア〉が発動し、クールダウンが25%短くなる"
+    "description": "+25%アルティメット・チャージ率（開始時） 〈ラリー〉の発動中、1.5秒ごとに〈インスパイア〉が発動し、クールダウンが25%短くなる"
   },
   "illari/minorPerks/assets/perks/illari_minor_01_rapid-construction.webp": {
     "name": "急速展開",
@@ -1169,7 +1169,7 @@
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_01_ulterior-motive.webp": {
     "name": "空中給油",
-    "description": "〈バイオティック・パウショット〉で与えた回復の15%分、燃料が回復する"
+    "description": "〈バイオティック・パウショット〉で与えた回復の12%分、燃料が回復する"
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_02_transport-shielding.webp": {
     "name": "運搬シールド",
@@ -1197,15 +1197,15 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_04_tow-beans.webp": {
     "name": "肉球スタンプ",
-    "description": "〈ライフライン〉または〈キャットナッパー〉に繋がれたヒーローをリリースした際、燃料が20%回復する­ また、ダメージを10与えるごとに燃料が1%回復する"
+    "description": "〈ライフライン〉または〈キャットナッパー〉に繋がれたヒーローをリリースした際、燃料が20%回復する また、ダメージを10与えるごとに燃料が1%回復する"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_05_frenzy.webp": {
     "name": "凶事の猫爪",
-    "description": "アビリティ: クイック近接攻撃が最初に当たった敵に3秒間、移動速度低下の状態異常と40の継続ダメージを与える。またクイック近接攻撃の攻撃速度が1秒間、100%上がる­ （クールダウン: 8秒）"
+    "description": "アビリティ: クイック近接攻撃が最初に当たった敵に3秒間、移動速度低下の状態異常と40の継続ダメージを与える。またクイック近接攻撃の攻撃速度が1秒間、100%上がる （クールダウン: 8秒）"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_06_zoomies.webp": {
     "name": "爆走フライト",
-    "description": "〈ワイルド・フライト〉を0.5秒以上維持して敵に体当たりすると、最大120ダメージの爆発が発生すると同時に、それまでのダッシュ距離に応じて燃料が最大40%回復する­ （クールダウン: 1.5秒）"
+    "description": "〈ワイルド・フライト〉を0.5秒以上維持して敵に体当たりすると、最大120ダメージの爆発が発生すると同時に、それまでのダッシュ距離に応じて燃料が最大40%回復する （クールダウン: 1.5秒）"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_07_lindholm-inspiration.webp": {
     "name": "にゃんスパイア",
@@ -1221,11 +1221,11 @@
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_10_bell-bomb.webp": {
     "name": "トイ・ボム",
-    "description": "アビリティ: 〈ライフライン〉に、爆発するおもちゃのボールが付く。ボールが直撃した際のダメージは最大120­ （クールダウン: 6秒）"
+    "description": "アビリティ: 〈ライフライン〉に、爆発するおもちゃのボールが付く。ボールが直撃した際のダメージは最大120 （クールダウン: 6秒）"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_11_scratch-ageddon.webp": {
     "name": "にゃルマゲドン",
-    "description": "+25%アルティメット・チャージ率（開始時）­ 〈キャットナッパー〉による突撃後3秒間、衝突地点付近にいるすべての敵に移動速度低下の状態異常と150の継続ダメージを与える"
+    "description": "+25%アルティメット・チャージ率（開始時） 〈キャットナッパー〉による突撃後3秒間、衝突地点付近にいるすべての敵に移動速度低下の状態異常と150の継続ダメージを与える"
   },
   "jetpack-cat/stadiumPowers/assets/perks/jetpack-cat_stadium_12_bouncing-biscuits.webp": {
     "name": "バウンシング・ショット",
@@ -1309,7 +1309,7 @@
   },
   "kiriko/majorPerks/assets/perks/kiriko_major_02_foxtrot.webp": {
     "name": "狐火",
-    "description": "〈鈴のご加護〉を使用すると4秒間、その効果を受けた味方の移動速度が30%上がる"
+    "description": "〈鈴のご加護〉の使用後4秒間、その効果を受けた味方の移動速度が25%上がるようになる"
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_01_foxy-fireworks.webp": {
     "name": "狐火の刃",
@@ -1333,7 +1333,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_06_supported-shooting.webp": {
     "name": "武者の御札",
-    "description": "+100%〈快気の御札〉追尾範囲­ 〈快気の御札〉で回復した味方の攻撃速度が3秒間、20%上がる"
+    "description": "+100%〈快気の御札〉追尾範囲 〈快気の御札〉で回復した味方の攻撃速度が3秒間、20%上がる"
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_07_fleet-foot.webp": {
     "name": "俊足",
@@ -1357,7 +1357,7 @@
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_12_our-bikes.webp": {
     "name": "サイクリスト・トレイル",
-    "description": "〈狐走り〉使用後、他のすべてのアビリティのクールダウンがリセットされる­ 〈狐走り〉の足跡を辿った味方のライフが毎秒80回復する"
+    "description": "〈狐走り〉使用後、他のすべてのアビリティのクールダウンがリセットされる 〈狐走り〉の足跡を辿った味方のライフが毎秒80回復する"
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_01_petal-protection.webp": {
     "name": "癒しの花弁",
@@ -1365,7 +1365,7 @@
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_02_dashing-escape.webp": {
     "name": "追い風",
-    "description": "〈若返りの風〉の距離が30%伸びる"
+    "description": "〈若返りの風〉の距離が20%伸びる"
   },
   "lifeweaver/majorPerks/assets/perks/lifeweaver_major_01_sow-the-seed.webp": {
     "name": "活力の種",
@@ -1445,7 +1445,7 @@
   },
   "mercy/minorPerks/assets/perks/mercy_minor_02_winged-reach.webp": {
     "name": "天使の翼",
-    "description": "〈ガーディアン・エンジェル〉の射程が30%伸びる"
+    "description": "〈ガーディアン・エンジェル〉の射程が20%伸びる"
   },
   "mercy/majorPerks/assets/perks/mercy_major_01_chain-boost.webp": {
     "name": "チェイン・ブースト",
@@ -1469,7 +1469,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_04_equivalent-exchange.webp": {
     "name": "対価と報酬",
-    "description": "〈リザレクト〉のチャージ数が3増え、発動にかかる時間が33%縮まる。ただし、チャージ数が自動で回復することはない­ 〈カデュケウス・ブラスター〉でダメージを750与えると、チャージ数が1回復する"
+    "description": "〈リザレクト〉のチャージ数が3増え、発動にかかる時間が33%縮まる。ただし、チャージ数が自動で回復することはない 〈カデュケウス・ブラスター〉でダメージを750与えると、チャージ数が1回復する"
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_05_the-whambulance.webp": {
     "name": "空飛ぶお医者様",
@@ -1481,7 +1481,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_07_serenity.webp": {
     "name": "セレニティ",
-    "description": "〈シンパセティック・リカバリー〉の回復量が10%増え、ライフがフルの味方を回復しても自己回復の効果を得る­ 〈カデュケウス・スタッフ〉で最大50の追加ライフを付与できる"
+    "description": "〈シンパセティック・リカバリー〉の回復量が10%増え、ライフがフルの味方を回復しても自己回復の効果を得る 〈カデュケウス・スタッフ〉で最大50の追加ライフを付与できる"
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_08_distortion.webp": {
     "name": "ディストーション",
@@ -1493,7 +1493,7 @@
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_10_angelic-acrobatics.webp": {
     "name": "天使の舞",
-    "description": "+15%〈ガーディアン・エンジェル〉発進速度­ 〈ガーディアン・エンジェル〉のクールダウンが、ジャンプするかしゃがむとすぐに始まる"
+    "description": "+15%〈ガーディアン・エンジェル〉発進速度 〈ガーディアン・エンジェル〉のクールダウンが、ジャンプするかしゃがむとすぐに始まる"
   },
   "mercy/stadiumPowers/assets/perks/mercy_stadium_11_supply-surge.webp": {
     "name": "波状支援",
@@ -1517,7 +1517,7 @@
   },
   "mizuki/majorPerks/assets/perks/mizuki_major_02_quickstep.webp": {
     "name": "変幻出没",
-    "description": "〈形代〉発動中、〈癒しの波動〉内の味方の移動速度が20%上がる"
+    "description": "〈形代〉発動中、〈癒しの波動〉内の味方の移動速度が15%上がるようになる"
   },
   "moira/minorPerks/assets/perks/moira_minor_01_destruction-s-divide.webp": {
     "name": "一極集中",
@@ -1617,7 +1617,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_05_bifurcation.webp": {
     "name": "恵みの水",
-    "description": "アビリティの使用後5秒間、〈養神泉〉のリソース回復が直前のターゲットに追加で付与される。追加ターゲットに対する回復量は通常の100%。また、〈養神泉〉（自動回復）をもう1人のターゲットに付与できるようになる"
+    "description": "アビリティまたはガジェットの使用後5秒間、〈養神泉〉のリソース回復が直前のターゲットに追加で付与される。追加ターゲットに対する回復量は通常の100%。また、〈養神泉〉（自動回復）をもう1人のターゲットに付与できるようになる"
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_06_tidal-save.webp": {
     "name": "守の波頭",
@@ -1633,7 +1633,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_09_splash-strike.webp": {
     "name": "波浪拳",
-    "description": "〈飛流歩〉で空中にいる間にクイック近接攻撃を繰り出すと、効果が75%の短い〈守衛波浪〉がウーヤンを基点に発生する­ （クールダウン: 8秒）"
+    "description": "〈飛流歩〉で空中にいる間にクイック近接攻撃を繰り出すと、効果が75%の短い〈守衛波浪〉がウーヤンを基点に発生する （クールダウン: 8秒）"
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_10_waveshatter.webp": {
     "name": "爆波",
@@ -1641,7 +1641,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_11_current-confluence.webp": {
     "name": "陰陽の調和",
-    "description": "+25%〈養神泉〉持続時間­ 〈養神泉〉（自動回復）または〈守衛波浪〉の影響下にある味方が、ウーヤン自身の与えたダメージの30%分回復する"
+    "description": "+25%〈養神泉〉持続時間 〈養神泉〉（自動回復）または〈守衛波浪〉の影響下にある味方が、ウーヤン自身の与えたダメージの30%分回復する"
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_major_01_ebb-and-flow.webp": {
     "name": "引潮",
@@ -1717,7 +1717,7 @@
   },
   "dva/minorPerks/assets/perks/dva_minor_02_extended-boosters.webp": {
     "name": "延長ブースター",
-    "description": "〈ブースター〉の体当たりダメージが40%増加する。また、〈ブースター〉の体当たりに成功すると、同アビリティの持続時間が0.5秒長くなる"
+    "description": "〈ブースター〉の体当たりダメージが40%増える。また、〈ブースター〉の体当たりに成功すると、同アビリティの持続時間が0.4秒伸びるようになる"
   },
   "dva/majorPerks/assets/perks/dva_major_01_shield-system.webp": {
     "name": "シールド・システム",
@@ -1745,11 +1745,11 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_05_ignition-burst.webp": {
     "name": "イグニッション・バースト",
-    "description": "〈ブースター〉でダメージを与えた敵が炎上し、2秒かけて40の継続ダメージが発生する"
+    "description": "〈ブースター〉でダメージを与えた敵が炎上し、2秒かけて30の継続ダメージが発生する"
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_06_meka-punch.webp": {
     "name": "MEKAパンチ",
-    "description": "〈ブースター〉の使用中に繰り出すクイック近接攻撃の攻撃速度が50%上がる­ クイック近接攻撃か〈ブースター〉でキルすると、〈ブースター〉のクールダウンがリセットされる"
+    "description": "〈ブースター〉の使用中に繰り出すクイック近接攻撃の攻撃速度が50%上がる クイック近接攻撃か〈ブースター〉でキルすると、〈ブースター〉のクールダウンがリセットされる"
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_07_tokki-slam.webp": {
     "name": "トッキ・スラム",
@@ -1757,7 +1757,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_08_facetanking.webp": {
     "name": "メディカル・マトリックス",
-    "description": "〈ディフェンス・マトリックス〉で150ダメージを軽減すると、自身がそのダメージの15%分回復し、6メートル以内のすべての味方もそのダメージの25%分回復する"
+    "description": "〈ディフェンス・マトリックス〉で150ダメージを軽減すると、自身がそのダメージの10%分回復し、6メートル以内のすべての味方もそのダメージの25%分回復する"
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_09_stat-boost.webp": {
     "name": "スタッツ・ブースト",
@@ -1773,7 +1773,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_12_df1b48ee1dca0920.png": {
     "name": "MEKA脱出シールド",
-    "description": "+50%〈メック召喚〉効果範囲­ メックを脱出または召喚してから5秒間、自身のライフ最大値20%分の追加ライフが付近の味方全員に付与される"
+    "description": "+50%〈メック召喚〉効果範囲 メックを脱出または召喚してから5秒間、自身のライフ最大値20%分の追加ライフが付近の味方全員に付与される"
   },
   "domina/minorPerks/assets/perks/domina_minor_01_efficient-design.webp": {
     "name": "効率的デザイン",
@@ -2273,7 +2273,7 @@
   },
   "winston/minorPerks/assets/perks/winston_minor_01_electric-charge.webp": {
     "name": "エレクトリック・チャージ",
-    "description": "〈テスラ・キャノン〉のメイン攻撃でダメージを与えた敵1人につき、移動速度が10%増える（最大30%）"
+    "description": "〈テスラ・キャノン〉のメイン攻撃で敵1人にダメージを与えると、移動速度が7%上がるようになる。この効果は別の敵にダメージを与えることで、最大30%蓄積する"
   },
   "winston/minorPerks/assets/perks/winston_minor_02_heavy-landing.webp": {
     "name": "ヘビー・ランディング",
@@ -2285,7 +2285,7 @@
   },
   "winston/majorPerks/assets/perks/winston_major_02_revitalizing-barrier.webp": {
     "name": "回復バリア",
-    "description": "〈バリア・プロジェクター〉内にいる味方のライフが毎秒35回復する（自身を含む）"
+    "description": "〈バリア・プロジェクター〉内にいる味方のライフが毎秒30回復する（自身を含む）"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_01_circuit-breaker.webp": {
     "name": "サーキット・ブレイカー",
@@ -2293,7 +2293,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_02_electro-cluster.webp": {
     "name": "流量強化",
-    "description": "+15%〈テスラ・キャノン〉メイン攻撃最大射程­ 〈テスラ・キャノン〉のメイン攻撃が敵1人にヒットするごとに、同アビリティのダメージが2%増える"
+    "description": "+15%〈テスラ・キャノン〉メイン攻撃最大射程 〈テスラ・キャノン〉のメイン攻撃が敵1人にヒットするごとに、同アビリティのダメージが2%増える"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_03_lightning-rod.webp": {
     "name": "ライトニング・ロッド",
@@ -2305,7 +2305,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_05_primal-punch.webp": {
     "name": "プリーモ・パンチ",
-    "description": "近接攻撃、〈ジャンプ・パック〉、または〈テスラ・キャノン〉のサブ攻撃で敵をキルすると、〈ジャンプ・パック〉のクールダウンがリセットされる­ アーマー25につき、近接攻撃のダメージが3%増える"
+    "description": "近接攻撃、〈ジャンプ・パック〉、または〈テスラ・キャノン〉のサブ攻撃で敵をキルすると、〈ジャンプ・パック〉のクールダウンがリセットされる アーマー25につき、近接攻撃のダメージが3%増える"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_06_moon-landing.webp": {
     "name": "月面着陸",
@@ -2321,11 +2321,11 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_09_tesla-field.webp": {
     "name": "テスラ・フィールド",
-    "description": "〈バリア・プロジェクター〉の範囲内にいる敵に、毎秒40の電撃ダメージを与える"
+    "description": "〈バリア・プロジェクター〉の範囲内にいる敵に、毎秒30の電撃ダメージを与える"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp": {
     "name": "サージ・プロテクター",
-    "description": "〈バリア・プロジェクター〉内にいる味方のライフが毎秒30回復する"
+    "description": "〈バリア・プロジェクター〉内にいる味方のライフが毎秒20回復する"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp": {
     "name": "轟力落",
@@ -2333,11 +2333,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp": {
     "name": "ルーチェン製ランチャー",
-    "description": "〈ジャンプ・パック〉のダメージが電撃になり、滞空中に最大75%増える。〈プライマル・レイジ〉中、この効果は2倍になる"
-  },
-  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
-    "name": "スチームローラー",
-    "description": "タンクに対する転がり攻撃のダメージが100%増える"
+    "description": "〈ジャンプ・パック〉のダメージが電撃になり、滞空中に最大100%増える。〈プライマル・レイジ〉中、この効果は2倍になる"
   },
   "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp": {
     "name": "マルチ・ボール",
@@ -2347,17 +2343,13 @@
     "name": "ハング・タイム",
     "description": "〈パイルドライバー〉の滞空時間が伸び、空中で姿勢をコントロールできるようになる。ダメージも50%増える"
   },
-  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp": {
-    "name": "アダプティブ・バリア",
-    "description": "〈アダプティブ・シールド〉発動時にバリアを1秒間得る"
-  },
   "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp": {
     "name": "ジャンプ・アップ",
     "description": "サブ攻撃で受ける自分へのノックバックが75%増える"
   },
   "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp": {
     "name": "スポッター",
-    "description": "〈バリア・ショット〉を付与した味方の自己回復が即座に始まり、移動速度が20%上昇する"
+    "description": "〈バリア・ショット〉を付与した味方の自己回復が即座に始まるほか、その味方の移動速度が15%上昇するようになる"
   },
   "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp": {
     "name": "エクストラ・エネルギー",
@@ -2389,7 +2381,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_06_lifelift.webp": {
     "name": "ライフ・リフト",
-    "description": "+50%〈パーティクル・バリア〉サイズ­ 〈バリア〉のライフが、アイテムから得たライフ最大値ボーナスの50%分増える"
+    "description": "+50%〈パーティクル・バリア〉サイズ 〈バリア〉のライフが、アイテムから得たライフ最大値ボーナスの50%分増える"
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_07_barrier-benefits.webp": {
     "name": "バリア・ベネフィット",
@@ -2405,7 +2397,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_10_here-to-spot-you.webp": {
     "name": "あたしが見守っている",
-    "description": "+20%〈バリア・ショット〉射程­ 〈バリア・ショット〉を与えた相手の元へと引っ張られ、3秒間かけてライフ最大値の30%分回復する"
+    "description": "+20%〈バリア・ショット〉射程 〈バリア・ショット〉を与えた相手の元へと引っ張られ、3秒間かけてライフ最大値の30%分回復する"
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_11_fission-field.webp": {
     "name": "核分裂フィールド",
@@ -2413,7 +2405,7 @@
   },
   "zarya/stadiumPowers/assets/perks/zarya_stadium_12_graviton-anomaly.webp": {
     "name": "グラビトン・アノマリー",
-    "description": "+25%アルティメット・コスト減少率­ 〈グラビトン・サージ〉の基礎ダメージが30に増える。ダメージもエネルギーに応じて増えるが、持続時間は25%短くなる"
+    "description": "+25%アルティメット・コスト減少率 〈グラビトン・サージ〉の基礎ダメージが30に増える。ダメージもエネルギーに応じて増えるが、持続時間は25%短くなる"
   },
   "dmon/minorPerks/assets/perks/dmon_minor_01_a49a4aa586ec9a0f.png": {
     "name": "野獣",
@@ -2425,7 +2417,7 @@
   },
   "dmon/majorPerks/assets/perks/dmon_major_01_b87f463706a6816a.png": {
     "name": "オーバーストライク",
-    "description": "〈サージング・ストライク〉に150%のライフ吸収効果が付く"
+    "description": "〈サージング・ストライク〉に125%のライフ吸収効果が付く"
   },
   "dmon/majorPerks/assets/perks/dmon_major_02_46d8466d7de4b04d.png": {
     "name": "ヘビー・フュージョン",
@@ -2441,10 +2433,34 @@
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png": {
     "name": "トランスフュージョン",
-    "description": "ダメージまたは回復を与えると、〈強化〉のクールダウンが減る"
+    "description": "ダメージを与えると、〈強化〉のクールダウンが減るようになる"
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png": {
     "name": "生命の代償",
     "description": "最大ライフが25減る代わりに〈エターナル・ステッキ〉の回復量が20%増える"
+  },
+  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png": {
+    "name": "底なしの頬袋",
+    "description": "ライフ・パックを拾った際の回復量が100増える"
+  },
+  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
+    "name": "スチームローラー",
+    "description": "タンクに対する転がり攻撃のダメージが125%増える"
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png": {
+    "name": "ストーム・プロテクション",
+    "description": "〈ウェザープルーフ〉の持続時間が1秒長くなる"
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_4ea131615c69dd3c.png": {
+    "name": "ワイヤタップ",
+    "description": "ライフ・パックのライフ回復量が30増えるほか、ライフ・パックを拾った敵の位置が明らかになる"
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_86414236a2cc3198.png": {
+    "name": "スタティック・リチャージ",
+    "description": "ライフを100、シールドに変換する。また〈ラフハウス〉命中時、シールドが2秒間かけて75回復するようになる"
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_ababb7ef23918d85.png": {
+    "name": "ノックアウト",
+    "description": "敵をキルすると、〈ラフハウス〉のクールダウンがリセットされるようになる"
   }
 }

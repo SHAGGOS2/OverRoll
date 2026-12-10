@@ -10,9 +10,10 @@ const read = (file) => fs.readFileSync(new URL('../src/' + file, import.meta.url
 const compile = (source) => ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2023, jsx: ts.JsxEmit.React } }).outputText
 const walk = (node) => React.isValidElement(node) ? [node, ...React.Children.toArray(node.props.children).flatMap(walk)] : []
 
-test('the entire App module initializes before and after a hero release without a temporal-dead-zone crash', () => {
+test('the entire App module initializes with the shipped roster regardless of the device clock', () => {
   const source = compile(read('App.tsx').replaceAll('import.meta.env.BASE_URL', "'/'"))
-  for (const [day, count] of [['2026-10-04', 53], ['2026-10-06', 54]]) {
+  const count = JSON.parse(fs.readFileSync(new URL('../public/data/heroes.json', import.meta.url))).heroes.length
+  for (const day of ['1990-01-01', '2026-12-10', '2030-01-01']) {
     class Clock extends Date { static now() { return Date.parse(day + 'T12:00:00Z') } }
     const exports = {}
     const games = vm.runInNewContext(source + ';gameModules', { exports, Date: Clock, require(name) {

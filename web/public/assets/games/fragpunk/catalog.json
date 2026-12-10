@@ -128,5 +128,11 @@
       "role": "lancer",
       "portrait": "zephyr.png"
     }
+  ],
+  "checked_at": "2026-12-09",
+  "verified_sources": [
+    "https://www.fragpunk.com/index.html",
+    "https://www.fragpunk.com/pc/gw/20240516114856/js/index_a39e18c0.js",
+    "https://www.fragpunk.com/news/update/20261202/40588_1321849.html"
   ]
 }

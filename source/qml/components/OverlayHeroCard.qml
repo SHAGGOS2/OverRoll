@@ -80,7 +80,7 @@ Rectangle {
             }
         }
 
-        Text {
+        Text { textFormat: Text.PlainText;
             Layout.fillWidth: true
             text: card.rolesOnly
                   ? card.roleName.toUpperCase()
@@ -130,7 +130,7 @@ Rectangle {
                             cache: true
                         }
 
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             Layout.fillWidth: true
                             text: card.localizer
                                   ? card.localizer.perkName(card.heroKey, card.perkName(index))

@@ -267,5 +267,10 @@
       "portrait": "yamato.png"
     }
   ],
-  "updated": "2026-10-23"
+  "updated": "2026-10-23",
+  "checked_at": "2026-12-10",
+  "verified_sources": [
+    "https://www.playdeadlock.com/cityneversleeps/",
+    "https://assets.deadlock-api.com/v2/heroes?language=english"
+  ]
 }

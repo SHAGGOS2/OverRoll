@@ -9,7 +9,7 @@
   },
   "anran/majorPerks/assets/perks/anran_major_01_short-fuse.webp": {
     "name": "易燃易爆",
-    "description": "怒炎冲击中敌人时，其冷却时间缩短1.5秒"
+    "description": "怒炎冲击中敌人时，其冷却时间缩短1秒。"
   },
   "anran/majorPerks/assets/perks/anran_major_02_hungering-blaze.webp": {
     "name": "噬心狂炎",
@@ -101,7 +101,7 @@
   },
   "cassidy/minorPerks/assets/perks/cassidy_minor_02_b0d48ad9c8bdf1ce.png": {
     "name": "驾！",
-    "description": "使用战术翻滚后，卡西迪的移动速度提高60%，但加速效果会在1.5秒内持续衰退"
+    "description": "使用战术翻滚后，卡西迪的移动速度提高45%，但加速效果会在2秒内持续衰退。"
   },
   "cassidy/majorPerks/assets/perks/cassidy_major_01_rollin--round-up.webp": {
     "name": "翻身愈合",
@@ -141,11 +141,11 @@
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_08_barrage-blastin.webp": {
     "name": "满堂红",
-    "description": "在快速击发期间第一次用尽子弹时，立刻装填子弹并持续射击，伤害降低60%"
+    "description": "在快速击发期间第一次用尽子弹时，立刻装填子弹并持续射击，伤害降低50%。"
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_major_02_silver-bullet.webp": {
     "name": "银弹",
-    "description": "快速击发替换为技能：射出一发会在2.5秒内造成50点额外伤害的穿刺维和者子弹。使用技能或小工具时重置冷却时间"
+    "description": "快速击发替换为技能：射出一发会在2.5秒内造成60点额外伤害的穿刺维和者子弹。使用技能或小工具时重置冷却时间。"
   },
   "cassidy/stadiumPowers/assets/perks/cassidy_stadium_10_buck-wild.webp": {
     "name": "脱缰野马",
@@ -173,7 +173,7 @@
   },
   "echo/majorPerks/assets/perks/echo_minor_01_focused-rush.webp": {
     "name": "专注猛冲",
-    "description": "聚焦光线的距离提高8米，且启动期间移动速度提高25%"
+    "description": "聚焦光线的距离提高8米，且启动期间移动速度提高20%。"
   },
   "emre/minorPerks/assets/perks/emre_minor_01_suppressive-security.webp": {
     "name": "压制安防",
@@ -181,7 +181,7 @@
   },
   "emre/minorPerks/assets/perks/emre_minor_02_enhanced-agility.webp": {
     "name": "敏捷强化",
-    "description": "未开枪时，虹吸爆能枪的移动速度加成提高20%"
+    "description": "未开枪时，虹吸爆能枪的移动速度加成提高15%。"
   },
   "emre/majorPerks/assets/perks/emre_major_01_heat-sink.webp": {
     "name": "散热装置",
@@ -241,7 +241,7 @@
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_09_lille-f-lde.webp": {
     "name": "小型缚索",
-    "description": "使用上升气流后位于空中时，下一次的瞄准射击会改为发射迷你流星索，不再拉近敌人，且效力降低40%"
+    "description": "使用上升气流后位于空中时，下一次的瞄准射击会改为发射迷你流星索，不再拉近敌人，且效力降低50%。"
   },
   "freja/stadiumPowers/assets/perks/freja_stadium_10_mighty-gust.webp": {
     "name": "狂风来袭",
@@ -285,7 +285,7 @@
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_04_wyrm-s-maw.webp": {
     "name": "巨龙之喉",
-    "description": "造成“镖”伤害后，下一次“影”的伤害提高10%且范围提高5%，最多可叠加5次"
+    "description": "造成“镖”伤害后，下一次“影”的伤害提高15%且范围提高5%，最多可叠加5次。"
   },
   "genji/stadiumPowers/assets/perks/genji_stadium_05_iaido-strike.webp": {
     "name": "居合斩",
@@ -401,7 +401,7 @@
   },
   "mei/minorPerks/assets/perks/mei_minor_01_skating-rink.webp": {
     "name": "冰上畅滑",
-    "description": "在暴雪内的队友移动速度提高25%，且每秒恢复50点生命值"
+    "description": "在暴雪内的队友移动速度提高20%，且每秒恢复50点生命值。"
   },
   "mei/minorPerks/assets/perks/mei_minor_02_glacial-propulsion.webp": {
     "name": "寒冰疾涌",
@@ -533,7 +533,7 @@
   },
   "reaper/minorPerks/assets/perks/reaper_minor_02_lingering-wraith.webp": {
     "name": "萦绕幽灵",
-    "description": "离开幽灵形态时，移动速度会提高30%，持续2秒"
+    "description": "离开幽灵形态时，移动速度提高20%，持续2秒。"
   },
   "reaper/majorPerks/assets/perks/reaper_major_01_shadow-blink.webp": {
     "name": "暗影闪现",
@@ -541,7 +541,7 @@
   },
   "reaper/majorPerks/assets/perks/reaper_major_02_trigger-finger.webp": {
     "name": "开火冲动",
-    "description": "使用技能或装填子弹时，会重置极恶扳机的冷却时间"
+    "description": "使用技能时，重置极恶扳机的冷却时间。"
   },
   "reaper/stadiumPowers/assets/perks/reaper_stadium_01_revolving-ruin.webp": {
     "name": "萦绕毁伤",
@@ -609,7 +609,7 @@
   },
   "sierra/minorPerks/assets/perks/sierra_minor_01_full-flight.webp": {
     "name": "全速飞行",
-    "description": "锚点无人机的飞行与钩索距离提高25%"
+    "description": "锚点无人机的飞行与钩索距离提高20%。"
   },
   "sierra/minorPerks/assets/perks/sierra_minor_02_tight-grip.webp": {
     "name": "紧盯不放",
@@ -637,7 +637,7 @@
   },
   "sojourn/majorPerks/assets/perks/sojourn_major_02_dual-thrusters.webp": {
     "name": "双重推进器",
-    "description": "机动滑铲额外获得一次使用次数，且跳跃高度转移至横向移动距离"
+    "description": "机动滑铲额外获得一次使用次数，且跳跃高度转移至横向移动距离。冷却时间延长2秒。"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_01_unconventional-tactics.webp": {
     "name": "非常规战术",
@@ -661,11 +661,11 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_06_drill-kick.webp": {
     "name": "荷枪实弹",
-    "description": "+50%机动滑铲速度 在机动滑铲期间，获得25%伤害减免，并对附近敌人造成75点伤害"
+    "description": "+50%机动滑铲速度。在机动滑铲期间，获得25%伤害减免，并对附近敌人造成85点伤害。"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_07_hard-stuck.webp": {
     "name": "牢固附着",
-    "description": "干扰弹可以黏在敌人身上。成功黏住的干扰弹所造成的伤害降低25%"
+    "description": "干扰弹可以黏在敌人身上。成功黏住的干扰弹所造成的伤害降低10%。"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_08_enhanced-targeting-system.webp": {
     "name": "强化锁定系统",
@@ -677,7 +677,7 @@
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_10_aftershock.webp": {
     "name": "爆破回响",
-    "description": "完全充能的充能射击或充能射击爆击时会爆炸，对附近其他敌人造成50%的伤害"
+    "description": "完全充能的充能射击或充能射击暴击时会爆炸，对附近其他敌人造成60%的伤害。"
   },
   "sojourn/stadiumPowers/assets/perks/sojourn_stadium_11_zoom-zoom-zoom.webp": {
     "name": "风驰电掣",
@@ -697,7 +697,7 @@
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_01_full-stride.webp": {
     "name": "全速疾奔",
-    "description": "疾跑的移动速度加成会在2秒内逐渐额外提高25%"
+    "description": "疾跑的移动速度加成会在1.5秒内逐渐额外提高20%。"
   },
   "soldier-76/majorPerks/assets/perks/soldier-76_major_02_stim-pack.webp": {
     "name": "强化药剂",
@@ -785,7 +785,7 @@
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_01_hammer-time.webp": {
     "name": "铁锤快抡",
-    "description": "装备锻造锤时移动速度提高20%"
+    "description": "装备锻造锤时移动速度提高15%。"
   },
   "torbjorn/minorPerks/assets/perks/torbjorn_minor_02_pre-heated.webp": {
     "name": "核心预热",
@@ -929,7 +929,7 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_01_rampant-onslaught.webp": {
     "name": "浓烈战意",
-    "description": "每2次击杀后，猛攻叠加上限提高1层，最多3层"
+    "description": "每3次消灭后，猛攻叠加上限提高1层，最多提高3层。"
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_02_undying-fury.webp": {
     "name": "无尽之战",
@@ -973,11 +973,11 @@
   },
   "vendetta/stadiumPowers/assets/perks/vendetta_stadium_12_apex-bloodlust.webp": {
     "name": "飞空英姿",
-    "description": "你每拥有一层猛攻，就获得4%生命窃取，且技能冷却速度提高3%"
+    "description": "你每拥有一层猛攻，就获得3%生命窃取，且技能冷却速度提高3%。"
   },
   "venture/minorPerks/assets/perks/venture_minor_01_deep-burrow.webp": {
     "name": "深岩掘地",
-    "description": "在钻地期间，钻头突刺的距离提高75%"
+    "description": "在钻地期间，钻头突刺的距离提高50%。"
   },
   "venture/minorPerks/assets/perks/venture_minor_02_excavation-exhilaration.webp": {
     "name": "轰轰钻机汹汹来袭",
@@ -1013,7 +1013,7 @@
   },
   "ana/minorPerks/assets/perks/ana_minor_02_speed-serum.webp": {
     "name": "加速血清",
-    "description": "纳米激素会使安娜以及其目标的移动速度提高30%"
+    "description": "纳米激素会使安娜以及其目标的移动速度提高25%。"
   },
   "ana/majorPerks/assets/perks/ana_major_01_biotic-bounce.webp": {
     "name": "弹跳手雷",
@@ -1021,7 +1021,7 @@
   },
   "ana/majorPerks/assets/perks/ana_major_02_headhunter.webp": {
     "name": "猎头精英",
-    "description": "生物步枪可以爆击敌人"
+    "description": "生物步枪的开镜射击可以暴击敌人。"
   },
   "ana/stadiumPowers/assets/perks/ana_stadium_01_no-scope-needed.webp": {
     "name": "无需开镜",
@@ -1097,7 +1097,7 @@
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_01_inspiring-strike.webp": {
     "name": "鼓舞盾击",
-    "description": "能量盾击可使移动速度提高30%，持续2秒。以能量盾击触发鼓舞士气时会立即治疗"
+    "description": "能量盾击使移动速度提高25%，持续2秒。以能量盾击触发鼓舞士气时会立即治疗。"
   },
   "brigitte/majorPerks/assets/perks/brigitte_major_02_whiplash.webp": {
     "name": "流星重鞭",
@@ -1169,7 +1169,7 @@
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_01_ulterior-motive.webp": {
     "name": "别有用心",
-    "description": "恢复燃料，其数值为生物猫爪弹治疗量的15%"
+    "description": "恢复燃料，其数值为生物猫爪弹治疗量的12%。"
   },
   "jetpack-cat/minorPerks/assets/perks/jetpack-cat_minor_02_transport-shielding.webp": {
     "name": "带盾运输",
@@ -1309,7 +1309,7 @@
   },
   "kiriko/majorPerks/assets/perks/kiriko_major_02_foxtrot.webp": {
     "name": "狐步漫舞",
-    "description": "“铃”会使队友的移动速度提高30%，持续4秒"
+    "description": "“铃”会使队友的移动速度提高25%，持续4秒。"
   },
   "kiriko/stadiumPowers/assets/perks/kiriko_stadium_01_foxy-fireworks.webp": {
     "name": "狡狐烟花",
@@ -1365,7 +1365,7 @@
   },
   "lifeweaver/minorPerks/assets/perks/lifeweaver_minor_02_dashing-escape.webp": {
     "name": "疾行脱身",
-    "description": "回春疾行的距离提高30%"
+    "description": "回春疾行的距离提高20%。"
   },
   "lifeweaver/majorPerks/assets/perks/lifeweaver_major_01_sow-the-seed.webp": {
     "name": "愈疗播种",
@@ -1445,7 +1445,7 @@
   },
   "mercy/minorPerks/assets/perks/mercy_minor_02_winged-reach.webp": {
     "name": "展翅",
-    "description": "守护天使的距离提高30%"
+    "description": "守护天使的距离提高20%。"
   },
   "mercy/majorPerks/assets/perks/mercy_major_01_chain-boost.webp": {
     "name": "连锁强化",
@@ -1517,7 +1517,7 @@
   },
   "mizuki/majorPerks/assets/perks/mizuki_major_02_quickstep.webp": {
     "name": "飞魂迅步",
-    "description": "在替魂纸人启动期间，在安魂灵气范围内的队友移动速度提高20%"
+    "description": "在替魂纸人启动期间，在安魂灵气范围内的队友移动速度提高15%。"
   },
   "moira/minorPerks/assets/perks/moira_minor_01_destruction-s-divide.webp": {
     "name": "毁灭分界",
@@ -1617,7 +1617,7 @@
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_05_bifurcation.webp": {
     "name": "手覆江翻",
-    "description": "使用技能后，主动养神泉会连接至上一个目标并以100%效果提供治疗，持续5秒。你可以额外施放一个被动养神泉"
+    "description": "使用技能或小工具后，主动养神泉会连接至上一个目标并以100%效果提供治疗，持续5秒。你可以额外施放一个被动养神泉。"
   },
   "wuyang/stadiumPowers/assets/perks/wuyang_stadium_06_tidal-save.webp": {
     "name": "浪翻乾坤",
@@ -1717,7 +1717,7 @@
   },
   "dva/minorPerks/assets/perks/dva_minor_02_extended-boosters.webp": {
     "name": "延时推进器",
-    "description": "推进器命中敌人时，所造成的伤害提高40%，且持续时间延长0.5秒"
+    "description": "推进器命中敌人时，所造成的伤害提高40%，且持续时间延长0.4秒。"
   },
   "dva/majorPerks/assets/perks/dva_major_01_shield-system.webp": {
     "name": "护盾系统",
@@ -1745,7 +1745,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_05_ignition-burst.webp": {
     "name": "引火爆发",
-    "description": "推进器会击退并燃烧敌人，在2秒内造成40点伤害"
+    "description": "推进器伤害使敌人燃烧，在2秒内造成30点伤害。"
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_06_meka-punch.webp": {
     "name": "机甲重拳",
@@ -1757,7 +1757,7 @@
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_08_facetanking.webp": {
     "name": "脸接伤害",
-    "description": "使用防御矩阵抵挡150点伤害时，为自己恢复相当于该伤害15%的生命值，并为6米内的所有其他盟友恢复相当于该伤害25%的生命值。"
+    "description": "使用防御矩阵抵挡150点伤害时，为自己恢复相当于该伤害10%的生命值，并为6米内的所有其他盟友恢复相当于该伤害25%的生命值。"
   },
   "dva/stadiumPowers/assets/perks/dva_stadium_09_stat-boost.webp": {
     "name": "速效推进",
@@ -2273,7 +2273,7 @@
   },
   "winston/minorPerks/assets/perks/winston_minor_01_electric-charge.webp": {
     "name": "电能快充",
-    "description": "温斯顿的特斯拉炮主要攻击每对一名敌人造成伤害，其移动速度就提高10%，最多30%"
+    "description": "温斯顿的特斯拉炮主要攻击每对一名敌人造成伤害，其移动速度就提高7%，最多30%。"
   },
   "winston/minorPerks/assets/perks/winston_minor_02_heavy-landing.webp": {
     "name": "天降巨猩",
@@ -2285,7 +2285,7 @@
   },
   "winston/majorPerks/assets/perks/winston_major_02_revitalizing-barrier.webp": {
     "name": "复苏屏障",
-    "description": "在屏障发射器内的队友每秒恢复35点生命值"
+    "description": "在屏障发射器内的队友每秒恢复30点生命值。"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_01_circuit-breaker.webp": {
     "name": "断路装置",
@@ -2321,11 +2321,11 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_09_tesla-field.webp": {
     "name": "特斯拉力场",
-    "description": "位于屏障发射器中的敌人每1秒受到40点电击伤害"
+    "description": "位于屏障发射器中的敌人每1秒受到30点电击伤害。"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_10_surge-protector.webp": {
     "name": "电涌防护",
-    "description": "位于屏障发射器中的队友每1秒治疗30点生命值"
+    "description": "位于屏障发射器中的队友每1秒治疗20点生命值。"
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_11_primal-slam.webp": {
     "name": "原始猛撞",
@@ -2333,11 +2333,7 @@
   },
   "winston/stadiumPowers/assets/perks/winston_stadium_12_lucheng-launchers.webp": {
     "name": "皮糙肉厚",
-    "description": "喷射背包的伤害变成电击伤害，并且在空中时最多可以提高75%。在原始暴怒效果期间，此伤害加倍"
-  },
-  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
-    "name": "重装压路机",
-    "description": "在动力铁球时，对肉盾造成的伤害提高100%"
+    "description": "喷射背包的伤害变成电击伤害，并且在空中时最多可以提高100%。在原始暴怒效果期间，此加成翻倍。"
   },
   "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minor_02_multi-ball.webp": {
     "name": "多重地雷",
@@ -2347,17 +2343,13 @@
     "name": "滞空时间",
     "description": "重力坠击落地前的时间延长了，可以在空中改变方向，且最多额外造成50%的伤害"
   },
-  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_major_02_adaptive-barrier.webp": {
-    "name": "感应屏障",
-    "description": "启动感应护盾时，会产生持续1秒的屏障"
-  },
   "zarya/minorPerks/assets/perks/zarya_minor_01_jump-ups.webp": {
     "name": "弹跳训练",
     "description": "次要攻击的自我击退距离提高75%"
   },
   "zarya/minorPerks/assets/perks/zarya_minor_02_spotter.webp": {
     "name": "前线哨兵",
-    "description": "投射屏障可启动队友生命值再生技能，并使其移动速度提高20%"
+    "description": "投射屏障可启动队友生命值再生技能，并使其移动速度提高15%。"
   },
   "zarya/majorPerks/assets/perks/zarya_major_01_extra-oomph.webp": {
     "name": "能量加码",
@@ -2425,7 +2417,7 @@
   },
   "dmon/majorPerks/assets/perks/dmon_major_01_b87f463706a6816a.png": {
     "name": "强袭打击",
-    "description": "突进刺击获得150%的生命窃取效果"
+    "description": "突进刺击获得125%的生命窃取效果。"
   },
   "dmon/majorPerks/assets/perks/dmon_major_02_46d8466d7de4b04d.png": {
     "name": "专注热核炮",
@@ -2441,10 +2433,34 @@
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_01_d4231c031993e68b.png": {
     "name": "输血",
-    "description": "造成伤害和治疗时，缩短灌注的冷却时间"
+    "description": "造成伤害时，缩短灌注的冷却时间。"
   },
   "doctrine/majorPerks/assets/perks/doctrine_major_02_1f60c2577f3709fe.png": {
     "name": "生命的代价",
     "description": "牺牲25点最大生命值。永生权杖治疗量提高20%"
+  },
+  "wrecking-ball/minorPerks/assets/perks/wrecking-ball_minorPerks_934d37c64e58e9b7.png": {
+    "name": "爱包之鼠",
+    "description": "急救包额外恢复100点生命值。"
+  },
+  "wrecking-ball/majorPerks/assets/perks/wrecking-ball_minor_01_steamroller.webp": {
+    "name": "重装压路机",
+    "description": "动力铁球对重装英雄造成的撞击伤害提高125%。"
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_460877a4b2a7b2e2.png": {
+    "name": "抵御风雪",
+    "description": "挡雨伞持续时间延长 1秒"
+  },
+  "hudson/minorPerks/assets/perks/hudson_minorPerks_4ea131615c69dd3c.png": {
+    "name": "隐秘监听",
+    "description": "急救包恢复的生命值提高30点,并使拾取急救包的敌人显示位置"
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_86414236a2cc3198.png": {
+    "name": "静电充能",
+    "description": "将100点生命值转化为护盾。大摆拳击中时，在2秒内恢复75点护盾"
+  },
+  "hudson/majorPerks/assets/perks/hudson_majorPerks_ababb7ef23918d85.png": {
+    "name": "一拳KO",
+    "description": "造成消灭会重置大摆拳的冷却时间"
   }
 }

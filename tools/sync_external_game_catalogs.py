@@ -22,11 +22,11 @@ PALADINS_ROLES = {
     ),
     "damage": (
         "Betty La Bomba", "Bomb King", "Cassie", "Dredge", "Drogoz", "Imani",
-        "Kasumi", "Kinessa", "Lian", "Omen", "Octavia", "Saati", "Sha Lin",
+        "Kinessa", "Lian", "Omen", "Octavia", "Saati", "Sha Lin",
         "Strix", "Tiberius", "Tyra", "Viktor", "Vivian", "Willo",
     ),
     "flank": (
-        "Androxus", "Buck", "Caspian", "Evie", "Koga", "Lex", "Maeve",
+        "Androxus", "Buck", "Caspian", "Evie", "Kasumi", "Koga", "Lex", "Maeve",
         "Skye", "Talus", "Vatu", "VII", "Vora", "Zhin",
     ),
     "support": (

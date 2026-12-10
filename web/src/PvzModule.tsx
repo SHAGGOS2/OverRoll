@@ -105,6 +105,7 @@ function PvzIcon({ name, size = 18 }: { name: PvzIconName; size?: number }) {
 function readStorage<T>(key: string, fallback: T): T {
   try {
     const raw = window.localStorage.getItem(key)
+    if (raw && raw.length > 2_000_000) return fallback
     if (!raw) return fallback
     return JSON.parse(raw) as T
   } catch {

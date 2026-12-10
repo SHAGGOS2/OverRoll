@@ -11,6 +11,18 @@ function visit(node){if(ts.isFunctionDeclaration(node)&&names.includes(node.name
 const code=ts.transpileModule(functions.join('\n'),{compilerOptions:{target:ts.ScriptTarget.ES2023}}).outputText
 function setup(globals){return vm.runInNewContext(`${code};({${names.join(',')}})`,globals)}
 const plain=(value)=>JSON.parse(JSON.stringify(value))
+test('stored profiles bound collections, discard unknown fields and repair duplicate or reserved IDs',()=>{
+ const node=tree.statements.find(node=>ts.isFunctionDeclaration(node)&&node.name?.text==='normalizeProfiles')
+ const compiled=ts.transpileModule(node.getText(tree),{compilerOptions:{target:ts.ScriptTarget.ES2023}}).outputText
+ const normalize=vm.runInNewContext(`${compiled};normalizeProfiles`,{sanitizePersonName,PROFILE_NAME_MAX_LENGTH:28,emptyProfileHeroes:()=>({main:[],played:[],practice:[],avoid:[]})})
+ const row={id:'__proto__',name:'Javo <img src=x>',isAdmin:true,heroes:{main:['hudson',null,'../a','hudson'],played:5,practice:Array(1000).fill('ana')}}
+ const rows=plain(normalize([row,...Array(110).fill({...row,id:'same'})]))
+ assert.equal(rows.length,100);assert.equal(new Set(rows.map(row=>row.id)).size,100)
+ assert.equal(rows[0].name,'Javo img srcx');assert.equal(rows[0].isAdmin,undefined)
+ assert.deepEqual(rows[0].heroes.main,['hudson']);assert.deepEqual(rows[0].heroes.played,[]);assert.deepEqual(rows[0].heroes.practice,['ana'])
+ const crafted=normalize([{id:'a'.repeat(80)},{id:'profile-recovered-2-1'},{id:'a'.repeat(80)}])
+ assert.equal(new Set(crafted.map(row=>row.id)).size,3)
+})
 test('bulk classification moves only visible heroes and preserves other profiles and buckets',()=>{
  let profiles=[{id:'a',heroes:{main:['hidden','shown'],played:['other'],practice:['visible2'],avoid:[]}},{id:'b',heroes:{main:['shown'],played:[],practice:[],avoid:[]}}]
  const helpers=setup({currentProfile:profiles[0],classifiedHeroes:[{key:'shown'},{key:'visible2'}],profileBuckets:['main','played','practice','avoid'],profileBulkBucket:'played',setProfiles(fn){profiles=fn(profiles)},playSound(){}})

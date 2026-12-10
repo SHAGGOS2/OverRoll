@@ -32,7 +32,7 @@ Rectangle {
                 Layout.preferredWidth: 27
                 Layout.fillHeight: true
                 color: row.accent
-                Text {
+                Text { textFormat: Text.PlainText;
                     anchors.centerIn: parent
                     text: String(row.playerIndex + 1).padStart(2, "0")
                     color: "#09111b"
@@ -75,7 +75,7 @@ Rectangle {
                 font.family: "Rajdhani"
                 font.pixelSize: 10
                 onActivated: row.manager.assignSlotProfile(row.playerIndex, currentValue)
-                contentItem: Text {
+                contentItem: Text { textFormat: Text.PlainText;
                     text: profileBox.displayText
                     color: row.slotData.profileId ? row.accent : "#a4bdd3"
                     font.family: "Rajdhani"
@@ -104,7 +104,7 @@ Rectangle {
             Layout.fillHeight: true
             spacing: 4
 
-            Text {
+            Text { textFormat: Text.PlainText;
                 Layout.preferredWidth: 43
                 text: row.optionTitle
                 color: "#6f91ad"
@@ -133,7 +133,7 @@ Rectangle {
                             fillMode: Image.PreserveAspectFit
                             opacity: optionButton.optionActive ? 1 : 0.35
                         }
-                        Text {
+                        Text { textFormat: Text.PlainText;
                             Layout.fillWidth: true
                             text: optionButton.modelData.label
                             color: optionButton.optionActive ? "#07121c" : "#8ca7bd"

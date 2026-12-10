@@ -1,3 +1,4 @@
+import { readCatalogJson, validateOverwatchCatalog } from './catalogSecurity'
 import { createPlayerId } from './playerIdentity'
 import { useOverwatchText } from './useOverwatchText'
 import { readPerkText, selectedPerkGroup, type PerkGroup } from './overwatchText'
@@ -136,18 +137,6 @@ type HeroData = {
   heroes: Hero[]
 }
 
-type OverFastHero = {
-  name: string
-  portrait?: string | null
-  role: Role
-  subrole: string
-  perks: {
-    minor: Perk[]
-    major: Perk[]
-  }
-  stadium_powers?: Perk[] | null
-}
-
 type UserProfile = {
   id: string
   name: string
@@ -277,10 +266,8 @@ const gameModuleIcons: Record<GameId, string> = {
   apex: 'assets/game-icons/apex.png',
 }
 
-const DOCTRINE_RELEASE_AT = Date.parse('2026-10-05T00:00:00-06:00')
-
 const gameModules: Array<{ id: GameId; name: string; status: string; accent: string; available: boolean; catalogLabel: string; icon: string }> = [
-  { id: 'overwatch', name: 'Overwatch', status: 'Disponible', accent: '#f5a623', available: true, catalogLabel: doctrineUnlocked() ? '54 héroes' : '53 héroes', icon: gameModuleIcons.overwatch },
+  { id: 'overwatch', name: 'Overwatch', status: 'Disponible', accent: '#f5a623', available: true, catalogLabel: '55 héroes', icon: gameModuleIcons.overwatch },
   { id: 'tf2', name: 'Team Fortress 2', status: 'Disponible', accent: '#e8a45b', available: true, catalogLabel: '9 clases', icon: gameModuleIcons.tf2 },
   { id: 'pvzgw2', name: 'PVZ GW2', status: 'Disponible', accent: '#79dc72', available: true, catalogLabel: '121 personajes', icon: gameModuleIcons.pvzgw2 },
   ...rosterGameDefinitions.map((game) => ({
@@ -517,18 +504,24 @@ function buildTf2Team(players: Tf2Player[], previous: Tf2Pick[], avoidRepeated: 
 
 function normalizeProfiles(raw: unknown): UserProfile[] {
   if (!Array.isArray(raw)) return []
-  return raw.flatMap((item, index) => {
-    if (!item || typeof item !== 'object') return []
+  const ids = new Set<string>()
+  const bucket = (value: unknown) => Array.isArray(value) ? [...new Set(value.slice(0, 256).filter((key): key is string => typeof key === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(key) && key.length <= 100))] : []
+  return raw.slice(0, 100).flatMap((item, index) => {
+    if (!item || typeof item !== 'object' || Array.isArray(item)) return []
     const source = item as Partial<UserProfile>
     const heroes = source.heroes && typeof source.heroes === 'object' ? source.heroes : emptyProfileHeroes()
+    let id = typeof source.id === 'string' && /^[a-zA-Z0-9_.-]{1,80}$/.test(source.id) && !['__proto__', 'constructor', 'prototype'].includes(source.id) ? source.id : `profile-recovered-${index}`
+    let collision = 0
+    while (ids.has(id)) id = `profile-recovered-${index}-${++collision}`
+    ids.add(id)
     return [{
-      id: typeof source.id === 'string' && source.id ? source.id : `profile-${Date.now()}-${index}`,
+      id,
       name: sanitizePersonName(source.name, PROFILE_NAME_MAX_LENGTH) || `Perfil${index + 1}`,
       heroes: {
-        main: Array.isArray(heroes.main) ? heroes.main.filter((key): key is string => typeof key === 'string') : [],
-        played: Array.isArray(heroes.played) ? heroes.played.filter((key): key is string => typeof key === 'string') : [],
-        practice: Array.isArray(heroes.practice) ? heroes.practice.filter((key): key is string => typeof key === 'string') : [],
-        avoid: Array.isArray(heroes.avoid) ? heroes.avoid.filter((key): key is string => typeof key === 'string') : [],
+        main: bucket(heroes.main),
+        played: bucket(heroes.played),
+        practice: bucket(heroes.practice),
+        avoid: bucket(heroes.avoid),
       },
     }]
   })
@@ -543,76 +536,6 @@ function shuffleArray<T>(items: readonly T[]): T[] {
     output[swapIndex] = current
   }
   return output
-}
-
-const DOCTRINE_FALLBACK_PORTRAIT = 'assets/heroes/doctrine.png'
-const OVERFAST_DOCTRINE_URL = 'https://overfast-api.tekrop.fr/heroes/doctrine?locale=es-mx'
-
-function doctrineUnlocked(): boolean {
-  return Date.now() >= DOCTRINE_RELEASE_AT
-}
-
-function doctrineFallbackHero(): Hero {
-  return {
-    key: 'doctrine',
-    name: 'Doctrine',
-    role: 'support',
-    subrole: 'survivor',
-    portrait: DOCTRINE_FALLBACK_PORTRAIT,
-    gamemodes: ['quickplay'],
-    minorPerks: [
-      {
-        name: 'Gracia salvadora',
-        description: 'Drones vigorizantes sana 40 de salud al aplicarse.',
-        icon: '',
-      },
-      {
-        name: 'Sifón sanguíneo',
-        description: 'Te sana un 50% del daño infligido con Cetro eterno infundido.',
-        icon: '',
-      },
-    ],
-    majorPerks: [
-      {
-        name: 'Transfusión',
-        description: 'Reduce el tiempo de reutilización de Infundir según el daño y la sanación realizados.',
-        icon: '',
-      },
-      {
-        name: 'Costo de vida',
-        description: 'Sacrifica 25 de salud máxima y aumenta un 20% la sanación de Cetro eterno.',
-        icon: '',
-      },
-    ],
-    stadiumPowers: [],
-  }
-}
-
-function mapOverFastDoctrine(hero: OverFastHero, fallback: Hero): Hero {
-  const stadiumPowers = Array.isArray(hero.stadium_powers) ? hero.stadium_powers : []
-  return {
-    key: 'doctrine',
-    name: hero.name || fallback.name,
-    role: 'support',
-    subrole: hero.subrole || fallback.subrole,
-    portrait: hero.portrait || fallback.portrait,
-    gamemodes: stadiumPowers.length ? ['quickplay', 'stadium'] : ['quickplay'],
-    minorPerks: Array.isArray(hero.perks?.minor) && hero.perks.minor.length ? hero.perks.minor : fallback.minorPerks,
-    majorPerks: Array.isArray(hero.perks?.major) && hero.perks.major.length ? hero.perks.major : fallback.majorPerks,
-    stadiumPowers,
-  }
-}
-
-async function fetchDoctrineFromOverFast(signal: AbortSignal): Promise<Hero> {
-  const response = await fetch(OVERFAST_DOCTRINE_URL, {
-    cache: 'no-store',
-    credentials: 'omit',
-    mode: 'cors',
-    signal,
-  })
-  if (!response.ok) throw new Error(`OverFast Doctrine HTTP ${response.status}`)
-  const payload = await response.json() as OverFastHero
-  return mapOverFastDoctrine(payload, doctrineFallbackHero())
 }
 
 function secureRandomIndex(length: number): number {
@@ -719,6 +642,7 @@ function rollPerks(hero: Hero | null, enabled: boolean, stadium: boolean): Perk[
 function readStorage<T>(key: string, fallback: T): T {
   try {
     const raw = window.localStorage.getItem(key)
+    if (raw && raw.length > 2_000_000) return fallback
     return raw ? JSON.parse(raw) as T : fallback
   } catch {
     return fallback
@@ -1019,9 +943,9 @@ function App() {
   useEffect(() => {
     let cancelled = false
     const controller = new AbortController()
-    const apiTimeout = window.setTimeout(() => controller.abort(), 6000)
+    const apiTimeout = window.setTimeout(() => controller.abort(), 10000)
 
-    const applyLoadedHeroes = (loaded: HeroData, doctrineSynced: boolean) => {
+    const applyLoadedHeroes = (loaded: HeroData) => {
       if (cancelled) return
       const pool = loaded.heroes.filter((hero) => stadium ? hero.stadiumPowers.length > 0 : hero.gamemodes.includes('quickplay'))
       setData(loaded)
@@ -1038,56 +962,17 @@ function App() {
         profiles,
         profileMode,
       }))
-      setStatus(`${pool.length} héroes listos${doctrineSynced ? ' · Doctrine sincronizado' : ''}`)
+      setStatus(`${pool.length} héroes listos`)
       setGenerationRevision((value) => value + 1)
     }
 
-    fetch(`${baseUrl}data/heroes.json`, { cache: 'no-store' })
-      .then((response) => {
-        if (!response.ok) throw new Error('No se pudo abrir el catálogo de héroes.')
-        return response.json() as Promise<HeroData>
-      })
-      .then(async (localData) => {
-        let localHeroes = localData.heroes
-
-        if (doctrineUnlocked() && !localHeroes.some((hero) => hero.key === 'doctrine')) {
-          localHeroes = [...localHeroes, doctrineFallbackHero()]
-        }
-
-        const localSnapshot: HeroData = {
-          ...localData,
-          heroes: localHeroes,
-        }
-
-        // Todos los héroes publicados, incluida D.Mon, se pintan completos desde el snapshot local.
-        applyLoadedHeroes(localSnapshot, false)
-
-        // A published snapshot already contains Doctrine's current perks and local artwork.
-        // Only synchronize legacy snapshots that still lack the released hero.
-        if (!doctrineUnlocked() || localData.heroes.some((hero) => hero.key === 'doctrine')) return
-
-        try {
-          const doctrine = await fetchDoctrineFromOverFast(controller.signal)
-          if (cancelled) return
-
-          const merged: HeroData = {
-            source: `${localData.source} + OverFast API (Doctrine)`,
-            updatedAt: new Date().toISOString(),
-            heroes: localHeroes.map((hero) => hero.key === 'doctrine' ? doctrine : hero),
-          }
-          setData(merged)
-          warmImageCache([asset(doctrine.portrait)], 1)
-          setPicks((current) => current.map((pick) => (
-            pick.hero?.key === 'doctrine' ? { ...pick, hero: doctrine } : pick
-          )))
-          setStatus(`${merged.heroes.filter((hero) => stadium ? hero.stadiumPowers.length > 0 : hero.gamemodes.includes('quickplay')).length} héroes listos · Doctrine sincronizado`)
-        } catch (error) {
-          if (!controller.signal.aborted) console.warn('Doctrine: no se pudo sincronizar OverFast; se usa el respaldo preparado.', error)
-        }
-      })
-      .catch((error: Error) => {
+    fetch(`${baseUrl}data/heroes.json`, { cache: 'no-store', signal: controller.signal })
+      .then(readCatalogJson)
+      .then(validateOverwatchCatalog)
+      .then(applyLoadedHeroes)
+      .catch(() => {
         if (cancelled) return
-        setLoadError(error.message)
+        setLoadError('No se pudo abrir el catálogo de héroes.')
         setStatus('Error al cargar los datos')
       })
       .finally(() => window.clearTimeout(apiTimeout))

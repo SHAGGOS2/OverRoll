@@ -14,17 +14,22 @@ type Props = { gameId: string; title: string; items: RouletteItem[]; roles: Roul
 type Saved = { selected: string[]; weights: Record<string, number>; catalog: string[] }
 
 function readSaved(prefix: string, legacyKey: string | undefined, items: RouletteItem[]): Saved {
+  const readJson = (key: string) => {
+    const value = localStorage.getItem(key)
+    if (value && value.length > 2_000_000) throw new Error('Saved data too large')
+    return JSON.parse(value ?? 'null') as unknown
+  }
   try {
-    const raw = JSON.parse(localStorage.getItem(`${prefix}.wheel`) ?? 'null')
-    const legacy = JSON.parse(localStorage.getItem(`${prefix}.${legacyKey ?? 'rouletteSelected'}`) ?? 'null')
-    const weights = JSON.parse(localStorage.getItem(`${prefix}.rouletteWeights`) ?? '{}')
+    const raw = readJson(`${prefix}.wheel`)
+    const legacy = readJson(`${prefix}.${legacyKey ?? 'rouletteSelected'}`)
+    const weights = readJson(`${prefix}.rouletteWeights`)
     let legacyRoles: Record<string, unknown> | undefined
     if (!raw && prefix === 'overroll.web') {
-      const roles = JSON.parse(localStorage.getItem(`${prefix}.rouletteRolesEnabled`) ?? 'null')
-      if (roles && typeof roles === 'object' && !Array.isArray(roles)) legacyRoles = roles
+      const roles = readJson(`${prefix}.rouletteRolesEnabled`)
+      if (roles && typeof roles === 'object' && !Array.isArray(roles)) legacyRoles = roles as Record<string, unknown>
     }
     if (!raw && prefix === 'overroll.web.pvz') {
-      const side = JSON.parse(localStorage.getItem(`${prefix}.rouletteSide`) ?? 'null')
+      const side = readJson(`${prefix}.rouletteSide`)
       if (side === 'plants' || side === 'zombies') legacyRoles = { plants: side === 'plants', zombies: side === 'zombies' }
     }
     return restoreRouletteState(items, raw, legacy, weights, legacyRoles)

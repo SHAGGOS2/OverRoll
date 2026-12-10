@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "source": "Marvel Rivals official roster; Season 10 / Gorr reference: https://www.marvelrivals.com/m/gameupdate/20260909/41548_1313441.html",
-  "updated": "2026-09-18",
+  "source": "Marvel Rivals official roster: https://www.marvelrivals.com/heroes/ ; Season 11 / Nightcrawler: https://www.marvelrivals.com/gameupdate/20261111/41548_1319332.html",
+  "updated": "2026-12-09",
   "heroes": [
+    {
+      "key": "rivals-nightcrawler",
+      "name": "Nightcrawler",
+      "role": "strategist",
+      "portrait": "nightcrawler.png",
+      "real_name": "Kurt Wagner",
+      "reference": "https://www.marvelrivals.com/heroes/2mpwiwa9ct6hn/",
+      "portrait_source": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/2mpwiwa9ct6hn/card-image_4f49e4f5.png"
+    },
     {
       "key": "rivals-gorr-the-god-butcher",
       "name": "Gorr the God Butcher",

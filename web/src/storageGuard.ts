@@ -19,7 +19,7 @@ function isRecord(value: unknown): value is JsonRecord {
 function readValue(key: string): unknown {
   try {
     const raw = window.localStorage.getItem(key)
-    if (raw === null) return undefined
+    if (raw === null || raw.length > 2_000_000) return undefined
     return JSON.parse(raw) as unknown
   } catch {
     return undefined
